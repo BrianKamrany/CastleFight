@@ -1,0 +1,504 @@
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Array.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Boolean.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Char.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Dictionary.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\EqualityComparer.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\HashSet.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\LinkedList.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Linq.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\List.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Queue.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\SortedSet.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Stack.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Common.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Console.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Convert.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Core.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\DateTime.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Delegate.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Enum.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Exception.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Globalization\Globalization.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\IO\File.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Interfaces.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Math.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Natives.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Number.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Complex.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\HashCodeHelper.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Matrix3x2.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Matrix4x4.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Plane.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Quaternion.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector2.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector3.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector4.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Random.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Reflection\Assembly.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\String.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Text\StringBuilder.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Task.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Thread.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Timer.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\TimeSpan.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Type.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Utilities.lua
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.exe
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.deps.json
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.runtimeconfig.json
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.runtimeconfig.dev.json
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ref\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.pdb
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Core.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Incubator.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\DotNetZip.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Humanizer.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ICSharpCode.Decompiler.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.CodeAnalysis.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.Win32.SystemEvents.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Newtonsoft.Json.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Configuration.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Frameworks.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Packaging.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Versioning.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Pidgin.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Drawing.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Security.Permissions.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Windows.Extensions.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Api.Blizzard.Legacy.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Api.Common.Legacy.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Build.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Build.Core.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.CodeAnalysis.Jass.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.CodeAnalysis.Transpilers.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CSharp.lua.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CSharp.lua.CoreSystem.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.IO.Compression.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.IO.Mpq.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\unix\lib\netstandard1.3\System.Security.Cryptography.ProtectedData.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netstandard1.3\System.Security.Cryptography.ProtectedData.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Common.pdb
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csprojAssemblyReference.cache
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.GeneratedMSBuildEditorConfig.editorconfig
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.AssemblyInfoInputs.cache
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.AssemblyInfo.cs
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csproj.CoreCompileInputs.cache
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csproj.CopyComplete
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\ref\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.pdb
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.genruntimeconfig.cache
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Array.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Boolean.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Char.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Dictionary.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\EqualityComparer.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\HashSet.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\LinkedList.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Linq.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\List.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Queue.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\SortedSet.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Stack.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Common.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Console.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Convert.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Core.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\DateTime.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Delegate.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Enum.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Exception.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Globalization\Globalization.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\IO\File.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Interfaces.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Math.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Natives.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Number.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Complex.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\HashCodeHelper.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Matrix3x2.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Matrix4x4.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Plane.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Quaternion.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector2.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector3.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector4.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Random.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Reflection\Assembly.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\String.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Text\StringBuilder.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Task.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Thread.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Timer.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\TimeSpan.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Type.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Utilities.lua
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.exe
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.deps.json
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.runtimeconfig.json
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.runtimeconfig.dev.json
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ref\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.pdb
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Core.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Incubator.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\DotNetZip.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Humanizer.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ICSharpCode.Decompiler.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.CodeAnalysis.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.Win32.SystemEvents.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Newtonsoft.Json.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Configuration.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Frameworks.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Packaging.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Versioning.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\Pidgin.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Drawing.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Security.Permissions.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Windows.Extensions.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Build.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Build.Core.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.CodeAnalysis.Jass.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.CodeAnalysis.Transpilers.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CSharp.lua.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\CSharp.lua.CoreSystem.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.IO.Compression.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.IO.Mpq.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\unix\lib\netstandard1.3\System.Security.Cryptography.ProtectedData.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netstandard1.3\System.Security.Cryptography.ProtectedData.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Common.pdb
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csprojAssemblyReference.cache
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.GeneratedMSBuildEditorConfig.editorconfig
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.AssemblyInfoInputs.cache
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.AssemblyInfo.cs
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csproj.CoreCompileInputs.cache
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csproj.CopyComplete
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\ref\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.pdb
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.genruntimeconfig.cache
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Api.Blizzard.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Api.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Array.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Boolean.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Char.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Dictionary.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\EqualityComparer.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\HashSet.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\LinkedList.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Linq.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\List.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Queue.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\SortedSet.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Stack.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Common.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Console.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Convert.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Core.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\DateTime.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Delegate.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Enum.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Exception.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Globalization\Globalization.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\IO\File.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Interfaces.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Math.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Natives.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Number.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Complex.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\HashCodeHelper.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Matrix3x2.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Matrix4x4.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Plane.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Quaternion.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector2.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector3.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector4.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Random.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Reflection\Assembly.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\String.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Text\StringBuilder.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Task.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Thread.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Timer.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\TimeSpan.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Type.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Utilities.lua
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.exe
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.deps.json
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.runtimeconfig.json
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.runtimeconfig.dev.json
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ref\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.pdb
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Core.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Incubator.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\DotNetZip.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Humanizer.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ICSharpCode.Decompiler.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.CodeAnalysis.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.Win32.SystemEvents.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Newtonsoft.Json.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Configuration.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Frameworks.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Packaging.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Versioning.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Pidgin.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Drawing.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Security.Permissions.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Windows.Extensions.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Api.Blizzard.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Api.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Build.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Build.Core.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.CodeAnalysis.Jass.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.CodeAnalysis.Transpilers.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CSharp.lua.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CSharp.lua.CoreSystem.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.IO.Compression.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.IO.Mpq.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\unix\lib\netstandard1.3\System.Security.Cryptography.ProtectedData.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netstandard1.3\System.Security.Cryptography.ProtectedData.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Common.pdb
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csprojAssemblyReference.cache
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.GeneratedMSBuildEditorConfig.editorconfig
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.AssemblyInfoInputs.cache
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.AssemblyInfo.cs
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csproj.CoreCompileInputs.cache
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csproj.CopyComplete
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\ref\War3Map.Template.Launcher.dll
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.pdb
+D:\Archiv\Spiele\WarCraftIII\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.genruntimeconfig.cache
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Array.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Boolean.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Char.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Dictionary.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\EqualityComparer.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\HashSet.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\LinkedList.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Linq.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\List.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Queue.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\SortedSet.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Collections\Stack.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Common.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Console.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Convert.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Core.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\DateTime.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Delegate.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Enum.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Exception.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Globalization\Globalization.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\IO\File.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Interfaces.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Math.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Natives.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Number.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Complex.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\HashCodeHelper.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Matrix3x2.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Matrix4x4.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Plane.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Quaternion.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector2.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector3.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Numerics\Vector4.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Random.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Reflection\Assembly.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\String.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Text\StringBuilder.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Task.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Thread.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Threading\Timer.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\TimeSpan.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Type.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CoreSystem\Utilities.lua
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.exe
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.deps.json
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.runtimeconfig.json
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.runtimeconfig.dev.json
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Launcher.pdb
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Common.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Core.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Cake.Incubator.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\DotNetZip.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Humanizer.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ICSharpCode.Decompiler.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.CodeAnalysis.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Microsoft.Win32.SystemEvents.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Newtonsoft.Json.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Common.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Configuration.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Frameworks.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Packaging.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\NuGet.Versioning.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\Pidgin.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Drawing.Common.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Security.Permissions.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\System.Windows.Extensions.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Api.Blizzard.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Api.Common.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Build.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Build.Core.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.CodeAnalysis.Jass.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.CodeAnalysis.Transpilers.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.Common.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CSharp.lua.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\CSharp.lua.CoreSystem.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.IO.Compression.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Net.IO.Mpq.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\unix\lib\netstandard1.3\System.Security.Cryptography.ProtectedData.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netstandard1.3\System.Security.Cryptography.ProtectedData.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Common.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\bin\Debug\net5.0\War3Map.Template.Common.pdb
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csproj.AssemblyReference.cache
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.AssemblyInfoInputs.cache
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.AssemblyInfo.cs
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csproj.CoreCompileInputs.cache
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.csproj.CopyComplete
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\refint\War3Map.Template.Launcher.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.pdb
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\War3Map.Template.Launcher.genruntimeconfig.cache
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Launcher\obj\Debug\net5.0\ref\War3Map.Template.Launcher.dll

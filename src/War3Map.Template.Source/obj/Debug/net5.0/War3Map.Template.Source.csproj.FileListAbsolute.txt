@@ -1,0 +1,17 @@
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\bin\Debug\net5.0\War3Map.Template.Source.deps.json
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\bin\Debug\net5.0\War3Map.Template.Source.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\bin\Debug\net5.0\War3Map.Template.Source.pdb
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\bin\Debug\net5.0\War3Map.Template.Common.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\bin\Debug\net5.0\War3Map.Template.Generated.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\bin\Debug\net5.0\War3Map.Template.Common.pdb
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\bin\Debug\net5.0\War3Map.Template.Generated.pdb
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\obj\Debug\net5.0\War3Map.Template.Source.csproj.AssemblyReference.cache
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\obj\Debug\net5.0\War3Map.Template.Source.GeneratedMSBuildEditorConfig.editorconfig
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\obj\Debug\net5.0\War3Map.Template.Source.AssemblyInfoInputs.cache
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\obj\Debug\net5.0\War3Map.Template.Source.AssemblyInfo.cs
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\obj\Debug\net5.0\War3Map.Template.Source.csproj.CoreCompileInputs.cache
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\obj\Debug\net5.0\War3Map.Template.Source.csproj.CopyComplete
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\obj\Debug\net5.0\War3Map.Template.Source.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\obj\Debug\net5.0\refint\War3Map.Template.Source.dll
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\obj\Debug\net5.0\War3Map.Template.Source.pdb
+C:\Data\Repositories\CastleFight\src\War3Map.Template.Source\obj\Debug\net5.0\ref\War3Map.Template.Source.dll

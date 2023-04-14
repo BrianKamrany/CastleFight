@@ -1,0 +1,23 @@
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\bin\Release\net5.0\War3Map.Template.Common.deps.json
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\bin\Release\net5.0\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\bin\Release\net5.0\ref\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\bin\Release\net5.0\War3Map.Template.Common.pdb
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.AssemblyInfoInputs.cache
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.AssemblyInfo.cs
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.csproj.CoreCompileInputs.cache
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\ref\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraft III\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.pdb
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\bin\Release\net5.0\War3Map.Template.Common.deps.json
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\bin\Release\net5.0\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\bin\Release\net5.0\ref\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\bin\Release\net5.0\War3Map.Template.Common.pdb
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.csprojAssemblyReference.cache
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.AssemblyInfoInputs.cache
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.AssemblyInfo.cs
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.csproj.CoreCompileInputs.cache
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\ref\War3Map.Template.Common.dll
+D:\Archiv\Spiele\WarCraftIII\CityOfTerrorIII\src\War3Map.Template.Common\obj\Release\net5.0\War3Map.Template.Common.pdb

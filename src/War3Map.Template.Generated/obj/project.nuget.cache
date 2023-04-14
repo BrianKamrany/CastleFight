@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "HYALdfJfbIGwtLC0SE78qg3Si/O3rW/hJ0b3loh3XkUVgaaTL+SJAIDpYbGj1NRSHZz8bqSRr+r7T+9vIv34iQ==",
+  "success": true,
+  "projectFilePath": "C:\\Data\\Repositories\\CastleFight\\src\\War3Map.Template.Generated\\War3Map.Template.Generated.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Brian\\.nuget\\packages\\war3api.common\\1.32.9\\war3api.common.1.32.9.nupkg.sha512",
+    "C:\\Users\\Brian\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\5.0.0\\microsoft.windowsdesktop.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\Brian\\.nuget\\packages\\microsoft.netcore.app.ref\\5.0.0\\microsoft.netcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\Brian\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\5.0.0\\microsoft.aspnetcore.app.ref.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

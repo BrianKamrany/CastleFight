@@ -1,0 +1,272 @@
+﻿using System.Collections.Generic;
+using static War3Api.Common;
+using static War3Api.Blizzard;
+using War3Map.Template.Common.Constants;
+
+namespace War3Map.Template.Source
+{
+    class ChatHandler : TriggerCollection
+    {
+        static protected timer t = null;
+
+
+        public ChatHandler()
+        {
+            var trg = CreateTrigger();
+            foreach (var p in PlayerInfo.Players)
+            {
+                TriggerRegisterPlayerChatEvent(trg, p.BlzPlayer, "", false);
+            }
+            TriggerAddAction(trg, PlayerChatMsg);
+        }
+
+        public void PlayerChatMsg()
+        {
+            string s = GetEventPlayerChatString();
+
+            if (s == "-afk")
+            {
+                PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(GetTriggerPlayer());
+                if (!pInfo.AFK)
+                {
+                    pInfo.AFK = true;
+                    General.MsgAll(pInfo.PlayerColor + pInfo.Name + "|r is AFK. Allies took control over his builder.", 3f);
+                    if (pInfo.BlzBuilder != null)
+                    {
+                        UnitAddAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
+                    }
+                    pInfo.UpdateAllyControl(true);
+                    Board.Restore();
+                }
+            }
+            else if (s == "-sync")
+            {
+                PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(GetTriggerPlayer());
+                pInfo.DisplaySyncMsg = !pInfo.DisplaySyncMsg;
+                if (pInfo.DisplaySyncMsg)
+                {
+                    General.MsgPlayer(pInfo.BlzPlayer, "You will see sync messages from now on.", 3f);
+                }
+                else
+                {
+                    General.MsgPlayer(pInfo.BlzPlayer, "You will no longer see sync messages.", 3f);
+                }
+            }
+            else if (s == "-xr" || s == "-agree")
+            {
+                PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(GetTriggerPlayer());
+                if (Modes.NumRounds < 9)
+                {
+                    if (!pInfo.VotedXR)
+                    {
+                        General.MsgAll(pInfo.PlayerColor + pInfo.Name + "|r voted for an extra round. (-xr)", 7f);
+                    }
+                    pInfo.VotedXR = true;
+                    bool applyXR = true;
+                    for (int i = 0; i < PlayerInfo.NumPlayers; i++)
+                    {
+                        if (PlayerInfo.Players[i].Active && !PlayerInfo.Players[i].VotedXR)
+                        {
+                            applyXR = false;
+                            break;
+                        }
+                    }
+                    if (applyXR)
+                    {
+                        Round.Instance.ApplyXR();
+                    }
+                }
+                else
+                {
+                    General.MsgPlayer(pInfo.BlzPlayer, "Already reached the maximum number of rounds (9).", 3f);
+                }
+            }
+            else if (s == "-draw")
+            {
+                PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(GetTriggerPlayer());
+                if (!Round.Instance.BattleEnded)
+                {
+                    if (!pInfo.VotedDraw)
+                    {
+                        General.MsgAll(pInfo.PlayerColor + pInfo.Name + "|r voted for draw. (-draw)", 7f);
+                        pInfo.VotedDraw = true;
+                    }
+                    bool applyDraw = true;
+                    for (int i = 0; i < PlayerInfo.NumPlayers; i++)
+                    {
+                        if (PlayerInfo.Players[i].Active && !PlayerInfo.Players[i].VotedDraw)
+                        {
+                            applyDraw = false;
+                            break;
+                        }
+                    }
+                    if (applyDraw)
+                    {
+                        Round.Instance.ApplyDraw();
+                    }
+                }
+                else
+                {
+                    General.MsgPlayer(pInfo.BlzPlayer, "No round currently active.", 3f);
+                }
+            }
+            else if(s.StartsWith("-cam"))
+            {
+                PlayerInfo p = PlayerInfo.FromBlzPlayer(GetTriggerPlayer());
+                string numberAsStr = s.Remove(0, 4).Trim();
+                int temp;
+                if (int.TryParse(numberAsStr, out temp) && temp > 0)
+                {
+                    if (temp > 4500)
+                    {
+                        temp = 4500;
+                    }
+                    else if (temp < 500)
+                    {
+                        temp = 500;
+                    }
+                    p.ResetCamDistance((float)temp);
+                }
+                else
+                {
+                    p.ResetCamDistance();
+                }
+            }
+            else if (s.StartsWith("-zoom"))
+            {
+                PlayerInfo p = PlayerInfo.FromBlzPlayer(GetTriggerPlayer());
+                string numberAsStr = s.Remove(0, 5).Trim();
+                int temp;
+                if (int.TryParse(numberAsStr, out temp) && temp > 0)
+                {
+                    if (temp > 4500)
+                    {
+                        temp = 4500;
+                    }
+                    else if (temp < 500)
+                    {
+                        temp = 500;
+                    }
+                    p.ResetCamDistance((float)temp);
+                }
+                else
+                {
+                    p.ResetCamDistance();
+                }
+            }
+            else
+            {
+                if (Modes.Active && s[0] == '-' && GetTriggerPlayer() == Modes.ModeSelectionPlayer.BlzPlayer)
+                {
+                    var blzPlayer = GetTriggerPlayer();
+                    for (int pid = 0; pid < PlayerInfo.NumPlayers; pid++)
+                    {
+                        PlayerInfo p = PlayerInfo.Players[pid];
+                        if (p.BlzPlayer == blzPlayer)
+                        {
+                            Modes.ParseModes(s);
+                            break;
+                        }
+                        else
+                        {
+                            if (p.Active)
+                            {
+                                return;
+                            }
+                        }
+                    }
+                }
+            }
+
+            if (General.DebugMode)
+            {
+                if (s == "-debuglogs")
+                {
+                    UnitLifetimeHandler.DebugLogs = !UnitLifetimeHandler.DebugLogs;
+                }
+                else if (s == "-debugnewround")
+                {
+                    Round.Instance.StartNextRound();
+                }
+                else if (s == "-sac0")
+                {
+                    Sacrifice.DebugAddCharge(0);
+                }
+                else if (s == "-sac1")
+                {
+                    Sacrifice.DebugAddCharge(1);
+                }
+                else if (s == "-sac2")
+                {
+                    Sacrifice.DebugAddCharge(2);
+                    for (int i = 0; i < PlayerInfo.NumPlayers; i++)
+                    {
+                        SetPlayerTechResearched(PlayerInfo.Players[i].BlzPlayer, ID2.Upgrade15MinRoundTime, 1);
+                    }
+                }
+                else if (s == "-sac3")
+                {
+                    Sacrifice.DebugAddCharge(3);
+                }
+                else if (s == "-sac4")
+                {
+                    Sacrifice.DebugAddCharge(4);
+                }
+                else if (s == "-spawnall")
+                {
+                    List<float> posx = new List<float>();
+                    List<float> posy = new List<float>();
+                    for (int x = 2170; x < 5900; x += 128)
+                    {
+                        for (int y = 1900; y > -1900; y -= 128)
+                        {
+                            if (y < -430 || y > 430)
+                            {
+                                posx.Add(x);
+                                posy.Add(y);
+                            }
+                            if (posx.Count > ID.StructureTrainUnit.Count + 20)
+                            {
+                                break;
+                            }
+                        }
+                        if (posx.Count > ID.StructureTrainUnit.Count + 20)
+                        {
+                            break;
+                        }
+                    }
+                    int i = 0;
+
+                    foreach (var pair in ID.StructureTrainUnit)
+                    {
+                        General.Debug(i+" Spawning |r" + pair.Key + " -> " + pair.Value, 5f);
+                        unit u = CreateUnit(PlayerInfo.Players[3].BlzPlayer, pair.Key, posx[i], posy[i], 0f);
+                        i++;
+                        IssueImmediateOrderById(u, pair.Value);
+                    }
+
+                    General.Debug(i + " Spawning extra ", 5f);
+                    CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.HeroicShrine, posx[i], posy[i], 0f); i++;
+                    CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.ShrineOfJustice, posx[i], posy[i], 0f); i++;
+                    CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.ShrineOfDestruction, posx[i], posy[i], 0f); i++;
+                    CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID2.FrostLauncher1, posx[i], posy[i], 0f); i++;
+                    CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID2.FrostLauncher2, posx[i], posy[i], 0f); i++;
+                    CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.SilverGlade, posx[i], posy[i], 0f); i++;
+                    CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.SerpentRock, posx[i], posy[i], 0f); i++;
+
+                    CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.CeremonialTotem, posx[i], posy[i], 0f); i++;
+                    General.Debug(i + " Spawned extra ", 5f);
+                    //CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.ObeliskOfWilderness, posx[i], posy[i], 0f); i++;
+                    //CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.TowerRuin, posx[i], posy[i], 0f); i++;
+                    //CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID2.ForgottenOne, posx[i], posy[i], 0f); i++;
+                    //CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID2.WellOfPain, posx[i], posy[i], 0f); i++;
+                    //CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.CityOfMagic, posx[i], posy[i], 0f); i++;
+                    //CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.ObeliskOfElements, posx[i], posy[i], 0f); i++;
+                    //CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.BooksConjurationMeteor, posx[i], posy[i], 0f); i++;
+                    //CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.BooksConjurationRain, posx[i], posy[i], 0f); i++;
+
+                }
+            }
+        }
+    }
+}
