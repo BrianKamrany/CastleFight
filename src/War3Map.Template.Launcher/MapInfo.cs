@@ -37,13 +37,13 @@ namespace War3Map.Template.Launcher
                 throw new NotSupportedException();
             }
 
-            var info = new MapInfo(MapInfoFormatVersion.Lua)
+            var info = new MapInfo(MapInfoFormatVersion.v28)
             {
             };
 
             info.MapVersion = 1;
-            info.EditorVersion = 6112;
-            info.GameVersion = gamePatch.ToVersion();
+            info.EditorVersion = EditorVersion.v6115;
+            info.GameVersion = new Version(1, 31, 1, 1);
 
             info.MapName = "|cfffc7500"+ MapName + "|r "+ MapVersion;
             info.MapAuthor = "gex & others";
@@ -149,7 +149,7 @@ namespace War3Map.Template.Launcher
             var mapWidth = (uint)(mapInfo.PlayableMapAreaWidth + mapInfo.CameraBoundsComplements.Left + mapInfo.CameraBoundsComplements.Right);
             var mapHeight = (uint)(mapInfo.PlayableMapAreaHeight + mapInfo.CameraBoundsComplements.Bottom + mapInfo.CameraBoundsComplements.Top);
 
-            var environment = new MapEnvironment(MapEnvironmentFormatVersion.Normal)
+            var environment = new MapEnvironment(MapEnvironmentFormatVersion.v11)
             {
                 Tileset = tileset,
                 TerrainTypes = TerrainTypeProvider.GetTerrainTypes(tileset).ToList(),
