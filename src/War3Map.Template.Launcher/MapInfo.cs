@@ -13,9 +13,8 @@ namespace War3Map.Template.Launcher
 {
     internal static class Info
     {
-        public const string MapName = "Castle Fight Corrupted";
-        public const string MapVersion = "0.72";
-        public const string MapDate = "2022-02";
+        public const string MapName = "Castle Fight X";
+        public const string MapVersion = "v0.0.1";
 
         public static MapInfo GetMapInfo()
         {
@@ -45,10 +44,12 @@ namespace War3Map.Template.Launcher
             info.EditorVersion = EditorVersion.v6115;
             info.GameVersion = new Version(1, 31, 1, 1);
 
-            info.MapName = "|cfffc7500"+ MapName + "|r "+ MapVersion;
-            info.MapAuthor = "gex & others";
-            info.MapDescription = "The two opposed castles have been struck by a strange corruption, that influences the land in many ways.\nwww.christopherhauck.de\n"+ MapDate;
-            info.RecommendedPlayers = "6";
+            //info.MapName = "|cffFFD701Castle Fight EU v2.0.49";
+            //info.MapName = MapName + " - " + MapVersion;
+            info.MapName = "|cffFFD701" + MapName + " " + MapVersion + "|r ";
+            info.MapAuthor = "Brian Kamrany";
+            info.MapDescription = "A modern version of Castle Fight created in 2023.";
+            info.RecommendedPlayers = "3v3";
 
             const int DefaultLeftComplement = 6;
             const int DefaultRightComplement = 6;
