@@ -44,11 +44,11 @@ namespace War3Map.Template.Launcher
             info.EditorVersion = EditorVersion.v6115;
             info.GameVersion = new Version(1, 31, 1, 1);
 
-            //info.MapName = "|cffFFD701Castle Fight EU v2.0.49";
-            //info.MapName = MapName + " - " + MapVersion;
             info.MapName = "|cffFFD701" + MapName + " " + MapVersion + "|r ";
             info.MapAuthor = "Brian Kamrany";
-            info.MapDescription = "A modern version of Castle Fight created in 2023.";
+            string discordDescription = "Discord: Castle Fight Union\r\nhttps://discord.gg/3FHHHEE\r\n\r\nFor tournaments and balance discussions, join us in the discord.";
+            string description = "Released: April 2023" + "\r\n" + discordDescription;
+            info.MapDescription = description;
             info.RecommendedPlayers = "3v3";
 
             const int DefaultLeftComplement = 6;
@@ -79,18 +79,12 @@ namespace War3Map.Template.Launcher
 
             info.Tileset = tileset;
 
-            info.LoadingScreenBackgroundNumber = -1;//-1;
-            info.LoadingScreenPath = "LoadingScreen.mdx";//string.Empty;
-            info.LoadingScreenText = string.Empty;
-            info.LoadingScreenTitle = string.Empty;
-            info.LoadingScreenSubtitle = string.Empty;
+            int worldMapLoadingScreen = 99;
+            info.LoadingScreenBackgroundNumber = worldMapLoadingScreen;
+
+            info.LoadingScreenText = "\r\n\r\n\r\n\r\n\r\n" + "\r\n\r\n\r\n\r\n\r\n" + "\r\n" + discordDescription;
 
             info.GameDataSet = GameDataSet.Unset;
-
-            info.PrologueScreenPath = string.Empty;
-            info.PrologueScreenText = string.Empty;
-            info.PrologueScreenTitle = string.Empty;
-            info.PrologueScreenSubtitle = string.Empty;
 
             info.FogStyle = FogStyle.Linear;
             info.FogStartZ = 10000f;
