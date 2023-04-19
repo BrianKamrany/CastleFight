@@ -129,16 +129,16 @@ namespace War3Map.Template.Source
             this.Name = GetPlayerName(BlzPlayer);
         }
 
-        static public void ResetCamForAllPlayers(float? OverrideX = null, float? OverrideY = null)
+        /*static public void ResetCamForAllPlayers(float? OverrideX = null, float? OverrideY = null)
         {
             if (OverrideX.HasValue && OverrideY.HasValue)
             {
                 SetCameraPosition(OverrideX.Value, OverrideY.Value);
             }
-            SetCameraField(CAMERA_FIELD_TARGET_DISTANCE, 2800f, 0f);
-        }
+            SetCameraField(CAMERA_FIELD_TARGET_DISTANCE, 2000f, 0f);
+        }*/
 
-        public void ResetCamDistance(float distance = 2800f)
+        public void ResetCamDistance(float distance = 2000f)
         {
             SetCameraFieldForPlayer(BlzPlayer, CAMERA_FIELD_TARGET_DISTANCE, distance, 0f);
         }
