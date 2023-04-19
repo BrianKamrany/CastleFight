@@ -51,7 +51,6 @@ namespace War3Map.Template.Source
             }
             if (NumRaceBans > 0) s += "|cffffcc00" + NumRaceBans + "|r race bans|n";
             if (UniqueRaces) s += "Unique races|n";
-            if (!Taxes) s += "No taxes|n";
             if (!Statues) s += "No statues|n";
             if (NoArtillery) s += "No artillery|n";
             if (TimeLimit < 10000) s += "Time limit: |cffFF0303" + ((int)TimeLimit) / 60 + "|r minutes|n";
@@ -83,7 +82,6 @@ namespace War3Map.Template.Source
             if (NumRaceBans > 0) s += " ban" + NumRaceBans;
             if (UniqueRaces) s += " ur";
             if (NoArtillery) s += " na";
-            if (!Taxes) s += " notax";
             if (!Statues) s += " classic";
             if (!KnownUlti) s += " hu";
             if (TimeLimit < 10000) s += " gld" + ((int)TimeLimit) / 60;
@@ -152,12 +150,6 @@ namespace War3Map.Template.Source
                 {
                     General.MsgAll("Mode: " + col + "No treasure boxes|r");
                     NoTreasureBox = true;
-                    AnyModesEntered = true;
-                }
-                else if (tokens[i] == "notax")
-                {
-                    General.MsgAll("Mode: " + col + "No taxes|r");
-                    Taxes = false;
                     AnyModesEntered = true;
                 }
                 else if (tokens[i] == "classic")

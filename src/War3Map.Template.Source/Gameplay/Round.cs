@@ -757,16 +757,9 @@ namespace War3Map.Template.Source
                 }
                 int incomeInt = R2I(finalIncome);
                 int incomeTaxed = incomeInt;
-                if (Modes.Taxes)
-                {
-                    int taxToPayInt = R2I(incomeInt * Round.Instance.CurrentTaxFactor / 100f);
-                    incomeTaxed -= taxToPayInt;
-                    AdjustPlayerStateBJ(incomeInt, PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_RESOURCE_GOLD);
-                }
-                else
-                {
-                    AdjustPlayerStateBJ(incomeInt, PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_RESOURCE_GOLD);
-                }
+                int taxToPayInt = R2I(incomeInt * Round.Instance.CurrentTaxFactor / 100f);
+                incomeTaxed -= taxToPayInt;
+                AdjustPlayerStateBJ(incomeInt, PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_RESOURCE_GOLD);
                 PlayerInfo.Players[i].LastIncomeUntaxed = incomeInt;
                 PlayerInfo.Players[i].LastIncomeTaxed = incomeTaxed;
                 General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, "Income: |cffffcc00" + incomeTaxed + "|r", 3f);
