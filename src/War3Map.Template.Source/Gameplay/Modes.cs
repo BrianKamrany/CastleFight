@@ -29,7 +29,7 @@ namespace War3Map.Template.Source
         static public int StartFood = 1;
         static public int ExtraPlayersWest = 0;
         static public int ExtraPlayersEast = 0;
-        static public float IncomeInterval = 7f;
+        static public float IncomeInterval = 10f;
         static public float TimeLimit = 10000f;
 
         public Modes()
