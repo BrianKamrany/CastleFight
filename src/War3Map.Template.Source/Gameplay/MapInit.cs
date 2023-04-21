@@ -79,7 +79,7 @@ namespace War3Map.Template.Source
                 "- Bear Hibernation: Becomes invulnerable, casts Howl when escaping.\n" +
                 "- Removed Power of Earth and Energy Burst abilities, instead +10 damage/sec.\n" +
                 "- Power plant adds 50% spell damage reduction to nearby structures instead of buff immunity.\n" +
-                "- Taxes are calculated differently, and are very high in late game (87.5% after 35 min). Taxes apply to bounty as well.\n" +
+                "- Taxes are calculated differently.\n" +
                 "- You can upgrade structures with hotkeys, even if they are currently training.\n" +
                 "");
 

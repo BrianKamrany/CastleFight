@@ -246,7 +246,7 @@ namespace War3Map.Template.Source
             int id = GetUnitTypeId(u);
             int goldCost = GetUnitGoldCost(id);
             TryGiveLumber(u, p, goldCost, id);
-            pInfo.income += goldCost / IncIncreaseGoldCostThreshold;
+            pInfo.income += (float) goldCost / IncIncreaseGoldCostThreshold;
 
             int trainId;
             if (ID.StructureTrainUnit.TryGetValue(id, out trainId) && trainId > 0)
@@ -328,7 +328,7 @@ namespace War3Map.Template.Source
             int goldCost = GetUnitGoldCost(id);
             TryGiveLumber(u, p, goldCost, id);
             PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
-            pInfo.income += goldCost / IncIncreaseGoldCostThreshold;
+            pInfo.income += (float) goldCost / IncIncreaseGoldCostThreshold;
 
             int trainId;
             if (ID.StructureTrainUnit.TryGetValue(GetUnitTypeId(u), out trainId) && trainId > 0)

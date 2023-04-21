@@ -46,6 +46,7 @@ namespace War3Map.Template.Source
         {
             if (RegisterUnitsEnabled)
             {
+                //General.MsgAll("");
                 unit u = GetDyingUnit();
                 if (!General.IsUnitMissleOrDummy(u))
                 {

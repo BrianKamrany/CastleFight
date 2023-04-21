@@ -17,7 +17,4 @@ namespace War3Map.Template.Source
             new MapInit();
         }
     }
-
-    
-
 }

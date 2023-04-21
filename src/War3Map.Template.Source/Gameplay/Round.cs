@@ -703,10 +703,10 @@ namespace War3Map.Template.Source
             }
 
             //Start income +timer
-            PlayerInfo.TaxCurrentlyActive = false;
+            //PlayerInfo.TaxCurrentlyActive = false;
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
-                PlayerInfo.Players[i].income = 5;
+                PlayerInfo.Players[i].income = 5f;
                 PlayerInfo.Players[i].NumTreasureBoxes = 0;
                 SetPlayerState(PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_RESOURCE_GOLD, Modes.StartGold);
                 SetPlayerState(PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_RESOURCE_LUMBER, Modes.StartLumber);
@@ -714,7 +714,7 @@ namespace War3Map.Template.Source
                 SetPlayerState(PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_FOOD_CAP_CEILING, 9);
                 SetPlayerState(PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_RESOURCE_FOOD_CAP, Modes.StartFood);
             }
-            PlayerInfo.TaxCurrentlyActive = true;
+            //PlayerInfo.TaxCurrentlyActive = true;
             IncomeTimer = CreateTimer();
             TimerStart(IncomeTimer, Modes.IncomeInterval, true, () => { Income(); });
 
@@ -736,13 +736,13 @@ namespace War3Map.Template.Source
 
         protected void Income()
         {
-            PlayerInfo.CurrentlyReceivingIncome = true;
+            //PlayerInfo.CurrentlyReceivingIncome = true;
             float gameTime = General.GetGameTime();
-            CurrentTaxFactor = 2.5f * Round.Instance.GetRoundTime() / 60f;
+            /*CurrentTaxFactor = 2.5f * Round.Instance.GetRoundTime() / 60f;
             if (CurrentTaxFactor > 95f)
             {
                 CurrentTaxFactor = 95f;
-            }
+            }*/
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
                 float finalIncome = PlayerInfo.Players[i].income;
@@ -755,12 +755,12 @@ namespace War3Map.Template.Source
                     }
                     finalIncome *= 1f + Structures.TreasureBoxIncreasedIncome[relevantTreasureBoxes - 1];
                 }
-                int incomeInt = R2I(finalIncome);
-                int incomeTaxed = incomeInt;
-                int taxToPayInt = R2I(incomeInt * Round.Instance.CurrentTaxFactor / 100f);
-                incomeTaxed -= taxToPayInt;
-                AdjustPlayerStateBJ(incomeInt, PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_RESOURCE_GOLD);
-                PlayerInfo.Players[i].LastIncomeUntaxed = incomeInt;
+                //int incomeInt = R2I(finalIncome);
+                int incomeTaxed = CalculateProgressiveTax(finalIncome);
+                //int taxToPayInt = R2I(incomeInt * Round.Instance.CurrentTaxFactor / 100f);
+                //incomeTaxed -= taxToPayInt;
+                AdjustPlayerStateBJ(incomeTaxed, PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_RESOURCE_GOLD);
+                //PlayerInfo.Players[i].LastIncomeUntaxed = incomeInt;
                 PlayerInfo.Players[i].LastIncomeTaxed = incomeTaxed;
                 General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, "Income: |cffffcc00" + incomeTaxed + "|r", 3f);
 
@@ -780,8 +780,27 @@ namespace War3Map.Template.Source
                     }
                 }
             }
-            PlayerInfo.CurrentlyReceivingIncome = false;
+            //PlayerInfo.CurrentlyReceivingIncome = false;
             UpdateIncomeText();
+        }
+
+
+
+        // https://stackoverflow.com/questions/29322416/basic-java-income-tax
+        private static int CalculateProgressiveTax(double income)
+        {
+            double[] max = { 0, 15, 45, 75, 105, 135, 165, 205, 4000 };
+            double[] rate = { 0, 0.05, 0.1, 0.15, 0.25, 0.45, 0.5, 0.60, 0.70 };
+            double left = income;
+            double tax = 0.0d;
+            for (int i = 1; i < max.Length && left > 0; i++)
+            {
+                double df = Math.Min(max[i] - max[i - 1], left);
+                tax += rate[i] * df;
+                left -= df;
+            }
+
+            return (int) Math.Round(income - tax);
         }
 
         public void On15MinRoundTime()
@@ -844,7 +863,7 @@ namespace War3Map.Template.Source
             int playersEast = 0;
             int avgWest = 0;
             int avgEast = 0;
-            int tax = R2I(CurrentTaxFactor);
+            //int tax = R2I(CurrentTaxFactor);
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
                 if (PlayerInfo.Players[i].Involved)
@@ -869,7 +888,7 @@ namespace War3Map.Template.Source
             {
                 avgEast /= playersEast;
             }
-            string s = "Avg. inc. West: |cffffcc00" + avgWest + "|r   East: |cffffcc00" + avgEast + "|r|nTax level: |cffffcc00" + tax + "|r%";
+            string s = "Avg. inc. West: |cffffcc00" + avgWest + "|r   East: |cffffcc00" + avgEast + "|r|nr%";
             SetTextTagText(IncomeTexttag, s, 0.0276f);
         }
 

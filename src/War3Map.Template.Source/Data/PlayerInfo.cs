@@ -5,15 +5,14 @@ using System.Collections.Generic;
 
 namespace War3Map.Template.Source
 {
-    /* Additional player info. */
     class PlayerInfo
     {
         static public int NumPlayers = 0;
         static public int NumActivePlayers = 0;
         static public int NumInvolvedPlayers = 0;
         static public PlayerInfo[] Players;
-        static public bool TaxCurrentlyActive = false;
-        static public bool CurrentlyReceivingIncome = false;
+        //static public bool TaxCurrentlyActive = false;
+        //static public bool CurrentlyReceivingIncome = false;
         static protected trigger TriggerGoldChanged;
         static public float AFKTimeoutSeconds = 120f;
 
@@ -33,9 +32,9 @@ namespace War3Map.Template.Source
         public int PlayerColorR;
         public int PlayerColorG;
         public int PlayerColorB;
-        public int LastIncomeUntaxed = 0;
+        //public int LastIncomeUntaxed = 0;
         public int LastIncomeTaxed = 0;
-        protected int PreviousGoldState = 0;
+        //protected int PreviousGoldState = 0;
 
         public int BuilderSelected = 0;
         public unit BlzBuilder = null;
@@ -71,7 +70,7 @@ namespace War3Map.Template.Source
                 //    SetPlayerController(Players[pid].BlzPlayer, MAP_CONTROL_USER);
                 //}
             }
-            TriggerAddAction(TriggerGoldChanged, OnPlayerReceivedGold);
+            //TriggerAddAction(TriggerGoldChanged, OnPlayerReceivedGold);
 
             Players[0].PlayerColor = "|cffFF0303";
             Players[1].PlayerColor = "|c005555FF";
@@ -202,16 +201,16 @@ namespace War3Map.Template.Source
             }
         }
 
-        static public void OnPlayerReceivedGold()
+        /*static public void OnPlayerReceivedGold()
         {
             DisableTrigger(TriggerGoldChanged);
             player blzp = GetTriggerPlayer();
             PlayerInfo p = FromBlzPlayer(blzp);
             int newGoldState = GetPlayerState(blzp, PLAYER_STATE_RESOURCE_GOLD);
-            int diff = newGoldState - p.PreviousGoldState;
-            //When diff is >= 100, construction was aborted, which should not be taxed!
-            //TODO: Rescue strike can also provide more than 100 bounty - add temporary exception during RS cast
-            if (TaxCurrentlyActive && diff > 0 && Modes.Taxes && (diff < 100 || CurrentlyReceivingIncome))
+            //int diff = newGoldState - p.PreviousGoldState;
+            //When diff is >= 10, construction was aborted, which should not be taxed!
+            //TODO: Rescue strike can also provide more than 10 bounty - add temporary exception during RS cast
+            if (TaxCurrentlyActive && diff > 0 && Modes.Taxes && (diff < 10 || CurrentlyReceivingIncome))
             {
                 int taxToPayInt = R2I(diff * Round.Instance.CurrentTaxFactor / 100f);
                 //General.Debug("tax paid: |cffffcc00" + taxToPayInt + "|r on income of |cffffcc00" + diff, 3f);
@@ -219,6 +218,6 @@ namespace War3Map.Template.Source
             }
             p.PreviousGoldState = newGoldState;
             EnableTrigger(TriggerGoldChanged);
-        }
+        }*/
     }
 }
