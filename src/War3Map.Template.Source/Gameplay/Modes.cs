@@ -17,7 +17,7 @@ namespace War3Map.Template.Source
         static public bool NoTreasureBox = false;
         static public bool RandomRaces = true;
         static public bool UniqueRaces = false;
-        static public bool Taxes = true;
+        //static public bool Taxes = true;
         static public bool Statues = true;
         static public bool AllUlti = false;
         static public bool KnownUlti = true;

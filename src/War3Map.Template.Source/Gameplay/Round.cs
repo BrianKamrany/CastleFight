@@ -784,8 +784,6 @@ namespace War3Map.Template.Source
             UpdateIncomeText();
         }
 
-
-
         // https://stackoverflow.com/questions/29322416/basic-java-income-tax
         private static int CalculateProgressiveTax(double income)
         {
@@ -801,6 +799,22 @@ namespace War3Map.Template.Source
             }
 
             return (int) Math.Round(income - tax);
+        }
+
+        public static int CalculateBountyTax(int bounty)
+        {
+            if (bounty == 1)
+                return 1;
+
+            double taxedBounty;
+            if (bounty <= 9)
+                taxedBounty = (1 - 0.6) * bounty;
+            else if (bounty <= 16)
+                taxedBounty = (1 - 0.2) * bounty;
+            else
+                taxedBounty = bounty;
+
+            return (int) Math.Round(taxedBounty);
         }
 
         public void On15MinRoundTime()

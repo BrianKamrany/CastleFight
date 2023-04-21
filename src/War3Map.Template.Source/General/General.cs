@@ -37,8 +37,9 @@ namespace War3Map.Template.Source
         public static float FriendlyFireDmgFactor = 0.1f;
         public static bool ErrorHappenedDisplayed = false;
         public static int ErrorFloatingTextNumber = 0;
-        
+
         public static bool DebugMode = false;
+        //public static bool DebugMode = true;
 
 
         //static private Random Rand = new Random(); //Random desyncs the game

@@ -1,5 +1,7 @@
 ﻿using static War3Api.Common;
+using static War3Api.Blizzard;
 using System.Collections.Generic;
+using System;
 
 namespace War3Map.Template.Source
 {
@@ -46,12 +48,28 @@ namespace War3Map.Template.Source
         {
             if (RegisterUnitsEnabled)
             {
-                //General.MsgAll("");
                 unit u = GetDyingUnit();
-                if (!General.IsUnitMissleOrDummy(u))
+                if (!General.IsUnitMissleOrDummy(u) && !IsUnitType(u, UNIT_TYPE_STRUCTURE))
                 {
                     unit uKiller = GetKillingUnit();
                     UnitInfo.RegisterUnitDied(u, uKiller);
+
+                    int bountyBase = BlzGetUnitIntegerField(u, UNIT_IF_GOLD_BOUNTY_AWARDED_BASE);
+                    int dice = BlzGetUnitIntegerField(u, UNIT_IF_GOLD_BOUNTY_AWARDED_NUMBER_OF_DICE);
+                    int sides = BlzGetUnitIntegerField(u, UNIT_IF_GOLD_BOUNTY_AWARDED_SIDES_PER_DIE);
+                    int bounty = bountyBase + dice * sides;
+                    int taxedBounty = Round.CalculateBountyTax(bounty);
+                    int adjustment = -1 * (bounty - taxedBounty);
+                    if (adjustment != 0)
+                    {
+                        //General.MsgAll("Unit has died: " + bounty + " : " + adjustment);
+                        player blzp = GetOwningPlayer(uKiller);
+                        AdjustPlayerStateBJ(adjustment, blzp, PLAYER_STATE_RESOURCE_GOLD);
+                    }
+                    //PlayerInfo p = PlayerInfo.FromBlzPlayer(blzp);
+                    //int taxToPayInt = 1;
+                    //General.Debug("tax paid: |cffffcc00" + taxToPayInt + "|r on income of |cffffcc00" + diff, 3f);
+                    
                 }
                 else if (GetUnitTypeId(u) == ID.AncientWondersWisp)
                 {
