@@ -20,6 +20,9 @@ namespace War3Map.Template.Source
 
     class General
     {
+        public static bool DebugMode = false;
+        //public static bool DebugMode = true;
+
         public static readonly float CliffHeight = 128f;
         public static readonly float PI = (float)System.Math.PI;
         public static readonly float TWOPI = (float)System.Math.PI * 2f;
@@ -37,10 +40,6 @@ namespace War3Map.Template.Source
         public static float FriendlyFireDmgFactor = 0.1f;
         public static bool ErrorHappenedDisplayed = false;
         public static int ErrorFloatingTextNumber = 0;
-
-        public static bool DebugMode = false;
-        //public static bool DebugMode = true;
-
 
         //static private Random Rand = new Random(); //Random desyncs the game
         static private float[] SinTable;
