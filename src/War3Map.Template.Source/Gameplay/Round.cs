@@ -787,10 +787,8 @@ namespace War3Map.Template.Source
         // https://stackoverflow.com/questions/29322416/basic-java-income-tax
         private static int CalculateProgressiveTax(double income)
         {
-            //double[] max = { 0, 15, 50, 75, 110, 175, 4000 };
-            //double[] rate = { 0, 0.05, 0.1, 0.5, 0.55, 0.6, 0.6 };
-            double[] max = { 0, 15, 50, 75, 110, 175, 275, 425, 4000 };
-            double[] rate = { 0, 0.05, 0.1, 0.5, 0.55, 0.8, 0.85, 0.9, 0.95 };
+            double[] max = { 0, 15, 30, 50, 75, 110, 175, 275, 425, 675, 9000 };
+            double[] rate = { 0, -.10, .05, .23, .30, .45, .50, .80, .89, .94, .95 };
             double left = income;
             double tax = 0.0d;
             for (int i = 1; i < max.Length && left > 0; i++)
