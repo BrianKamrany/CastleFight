@@ -20,7 +20,9 @@ namespace War3Map.Template.Source
             {
                 if (p.BlzPlayer == GetTriggerPlayer())
                 {
-                    General.MsgAll("Player " + p.PlayerColor + p.Name + " |rleft the game! Allies have control over his builder.");
+                    General.MsgAll(p.PlayerColor + p.Name + " |r" + leaverRed(" has left the game!"));
+                    General.MsgAll(p.PlayerColor + p.Name + " |r" + " has left the game!");
+                    General.MsgAll(p.PlayerColor + p.Name + " |r" + " has left the game!");
                     p.Active = false;
                     p.UpdateAllyControl(true);
                     if (p.BlzBuilder != null)
@@ -32,6 +34,11 @@ namespace War3Map.Template.Source
             }
             PlayerInfo.UpdateNumActivePlayers();
             Board.Restore();
+        }
+
+        public string leaverRed(string text)
+        {
+            return "|cffC10000" + text + "|r";
         }
 
     }
