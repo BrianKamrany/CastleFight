@@ -68,23 +68,33 @@ namespace War3Map.Template.Source
 
         static public void SyncBuilding(unit u, unit targ)
         {
+            if (u == null || targ == null)
+                return;
+
             bool msg = false;
-            if (targ == u)
+            if (targ == u || GetUnitTypeId(targ) == ID.Castle)
             {
                 msg = true;
                 SyncTargetPerStructure.Remove(u);
                 DestroyEffect(AddSpecialEffect(Models.AncestralMissile, GetUnitX(u), GetUnitY(u)));
                 ReleasePreviouslyTrainedUnits(u);
             }
-            else if (targ != null && GetUnitTypeId(targ) != ID.Castle && IsUnitType(targ, UNIT_TYPE_STRUCTURE))
+            else if (IsUnitType(targ, UNIT_TYPE_STRUCTURE))
             {
-                msg = true;
-                SyncTargetPerStructure[u] = targ;
-                lightning l = AddLightning(LightningCode.AerialShackles, true, GetUnitX(u), GetUnitY(u), GetUnitX(targ), GetUnitY(targ));
-                General.InvokeDelayed(() =>
+                float targMaxMana = GetUnitState(targ, UNIT_STATE_MAX_MANA);
+                float uMaxMana = GetUnitState(u, UNIT_STATE_MAX_MANA);
+                //General.MsgAll("Brian Syncing: " + uMaxMana + " --> " + targMaxMana);
+
+                if (uMaxMana < targMaxMana + 1)
                 {
-                    DestroyLightning(l);
-                }, 0.9f);
+                    msg = true;
+                    SyncTargetPerStructure[u] = targ;
+                    lightning l = AddLightning(LightningCode.AerialShackles, true, GetUnitX(u), GetUnitY(u), GetUnitX(targ), GetUnitY(targ));
+                    General.InvokeDelayed(() =>
+                    {
+                        DestroyLightning(l);
+                    }, 0.9f);
+                }
             }
 
             //Sync message
