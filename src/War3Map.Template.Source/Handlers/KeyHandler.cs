@@ -24,7 +24,7 @@ namespace War3Map.Template.Source
                 BlzTriggerRegisterPlayerKeyEvent(trgKey_E, p.BlzPlayer, OSKEY_E, 0, true);
                 BlzTriggerRegisterPlayerKeyEvent(trgKey_R, p.BlzPlayer, OSKEY_R, 0, true);
             }
-            TriggerAddAction(trgKey_Space, PlayerKeyDown_Space);
+            //TriggerAddAction(trgKey_Space, PlayerKeyDown_Space);
             TriggerAddAction(trgKey_ESC, PlayerKeyDown_ESC);
             TriggerAddAction(trgKey_Q, PlayerKeyDown_Q);
             TriggerAddAction(trgKey_W, PlayerKeyDown_W);
@@ -82,7 +82,7 @@ namespace War3Map.Template.Source
             DestroyGroup(g);
         }
 
-        public void PlayerKeyDown_Space()
+        /*public void PlayerKeyDown_Space()
         {
             if (!MapInit.InitDone) return;
             var p = GetTriggerPlayer();
@@ -95,7 +95,7 @@ namespace War3Map.Template.Source
                 SetCameraQuickPositionForPlayer(p, GetUnitX(pInfo.BlzBuilder), GetUnitY(pInfo.BlzBuilder));
                 SetCameraPositionForPlayer(p, GetUnitX(pInfo.BlzBuilder), GetUnitY(pInfo.BlzBuilder));
             }
-        }
+        }*/
 
         public void PlayerKeyDown_ESC()
         {
