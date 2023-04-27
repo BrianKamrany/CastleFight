@@ -648,7 +648,9 @@ namespace War3Map.Template.Source
                 if (PlayerInfo.Players[i].Involved)
                 {
                     float x = PlayerInfo.Players[i].TeamWest ? PlayerConstants.SpawnWest.X : PlayerConstants.SpawnEast.X;
-                    float y = PlayerInfo.Players[i].TeamWest ? PlayerConstants.SpawnWest.Y : PlayerConstants.SpawnEast.Y;
+                    float yMiddle = PlayerInfo.Players[i].TeamWest ? PlayerConstants.SpawnWest.Y : PlayerConstants.SpawnEast.Y;
+
+                    float y = yMiddle + 250 - 125 * (i % 3);
                     PlayerInfo.Players[i].BlzBuilder = CreateUnit(PlayerInfo.Players[i].BlzPlayer, PlayerInfo.Players[i].BuilderSelected, x, y, 0f);
                     SelectUnitForPlayerSingle(PlayerInfo.Players[i].BlzBuilder, PlayerInfo.Players[i].BlzPlayer);
                     SetCameraPositionForPlayer(PlayerInfo.Players[i].BlzPlayer, x, y);
@@ -787,6 +789,9 @@ namespace War3Map.Template.Source
         // https://stackoverflow.com/questions/29322416/basic-java-income-tax
         private static int CalculateProgressiveTax(double income)
         {
+            if (income == 5)
+                return 5;
+
             double[] max = { 0, 15, 30, 50, 75, 110, 175, 275, 425, 675, 9000 };
             double[] rate = { 0, -.10, .05, .23, .30, .45, .50, .80, .89, .94, .95 };
             double left = income;
