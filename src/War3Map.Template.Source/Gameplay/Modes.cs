@@ -18,7 +18,7 @@ namespace War3Map.Template.Source
         static public bool RandomRaces = true;
         static public bool UniqueRaces = false;
         //static public bool Taxes = true;
-        static public bool Statues = true;
+        static public bool Statues = false;
         static public bool AllUlti = false;
         static public bool KnownUlti = true;
         static public int NumRounds = 1;
@@ -51,7 +51,7 @@ namespace War3Map.Template.Source
             }
             if (NumRaceBans > 0) s += "|cffffcc00" + NumRaceBans + "|r race bans|n";
             if (UniqueRaces) s += "Unique races|n";
-            if (!Statues) s += "No statues|n";
+            if (Statues) s += "Sacrificial statues|n";
             if (NoArtillery) s += "No artillery|n";
             if (TimeLimit < 10000) s += "Time limit: |cffFF0303" + ((int)TimeLimit) / 60 + "|r minutes|n";
             s += "Starting resources: |cffffcc00" + StartGold + "|r / |c0000c850" + StartLumber + "|r|n";
@@ -82,7 +82,7 @@ namespace War3Map.Template.Source
             if (NumRaceBans > 0) s += " ban" + NumRaceBans;
             if (UniqueRaces) s += " ur";
             if (NoArtillery) s += " na";
-            if (!Statues) s += " classic";
+            if (Statues) s += " statues";
             if (!KnownUlti) s += " hu";
             if (TimeLimit < 10000) s += " gld" + ((int)TimeLimit) / 60;
             return s;
@@ -152,10 +152,10 @@ namespace War3Map.Template.Source
                     NoTreasureBox = true;
                     AnyModesEntered = true;
                 }
-                else if (tokens[i] == "classic")
+                else if (tokens[i] == "statues")
                 {
-                    General.MsgAll("Mode: " + col + "Classic: No sacrificial statues|r");
-                    Statues = false;
+                    General.MsgAll("Mode: " + col + "Sacrificial statues|r");
+                    Statues = true;
                     AnyModesEntered = true;
                 }
                 else if (tokens[i] == "hu")

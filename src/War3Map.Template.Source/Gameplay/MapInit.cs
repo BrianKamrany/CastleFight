@@ -92,7 +92,7 @@ namespace War3Map.Template.Source
                 "|cffffcc00-ur|r: Unique races.\n" +
                 "|cffffcc00-na|r: No artillery, frost launcher & shrine of destruction.\n" +
                 "|cffffcc00-ntb|r: No treasure box.\n" +
-                "|cffffcc00-classic|r: No sacrificial statues.\n" +
+                "|cffffcc00-statues|r: Sacrificial statues.\n" +
                 "|cffffcc00-banX|r: Players can ban races. X bans per side.\n" +
                 "|cffffcc00-gldXX|r: Round-time limit. XX = minutes.\n" +
                 "|cffffcc00-itXX|r: Income interval. XX = seconds.\n" +
