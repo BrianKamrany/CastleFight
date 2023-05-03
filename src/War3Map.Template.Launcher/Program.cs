@@ -28,7 +28,7 @@ namespace War3Map.Template.Launcher
         private const string BaseMapPath = @"C:\Data\Repositories\CastleFight\BaseMap.w3x";
 
         // Output
-        private const string OutputFolderPath = @"..\..\..\..\artifacts";
+        private const string OutputFolderPath = @"C:\Data\Repositories\CastleFight\versions";
         private const string OutputMapName = Info.MapName + " " + Info.MapVersion+".w3x";
 
         // Warcraft III
