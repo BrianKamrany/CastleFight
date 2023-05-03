@@ -8,13 +8,14 @@ using War3Net.Build.Environment;
 using War3Net.Build.Extensions;
 using War3Net.Build.Info;
 using War3Net.Build.Providers;
+using static War3Api.Common;
 
 namespace War3Map.Template.Launcher
 {
     internal static class Info
     {
         public const string MapName = "Castle Fight X";
-        public const string MapVersion = "v0.1.0";
+        public const string MapVersion = "v0.1.1";
 
         public static MapInfo GetMapInfo()
         {
@@ -51,24 +52,28 @@ namespace War3Map.Template.Launcher
             info.MapDescription = description;
             info.RecommendedPlayers = "3v3";
 
-            const int DefaultLeftComplement = 6;
+            /*const int DefaultLeftComplement = 6;
             const int DefaultRightComplement = 6;
             const int DefaultBottomComplement = 4;
             const int DefaultTopComplement = 8;
             const int DefaultHorizontalBoundsOffset = 4;
-            const int DefaultVerticalBoundsOffset = 2;
+            const int DefaultVerticalBoundsOffset = 2;*/
 
             var horizontalOffset = (int)mapWidth / 2;
             var verticalOffset = (int)mapWidth / 2;
 
-            info.CameraBounds = new Quadrilateral(
-                -TerrainTile.TileWidth * (horizontalOffset - DefaultLeftComplement - DefaultHorizontalBoundsOffset),
-                TerrainTile.TileWidth * (horizontalOffset - DefaultRightComplement - DefaultHorizontalBoundsOffset),
-                TerrainTile.TileHeight * (verticalOffset - DefaultTopComplement - DefaultVerticalBoundsOffset),
-                -TerrainTile.TileHeight * (verticalOffset - DefaultBottomComplement - DefaultVerticalBoundsOffset));
-            info.CameraBoundsComplements = new RectangleMargins(DefaultLeftComplement, DefaultRightComplement, DefaultBottomComplement, DefaultTopComplement);
-            info.PlayableMapAreaWidth = (int)mapWidth - info.CameraBoundsComplements.Left - info.CameraBoundsComplements.Right;
-            info.PlayableMapAreaHeight = (int)mapHeight - info.CameraBoundsComplements.Bottom - info.CameraBoundsComplements.Top;
+            var bottomLeft = new Vector2(-5632, -3328);
+            var bottomRight = new Vector2(5504, -3328);
+            var topLeft = new Vector2(-5632, 3328);
+            var topRight = new Vector2(5504, 3328);
+            info.CameraBounds = new Quadrilateral(bottomLeft, topRight, topLeft, bottomRight);
+            int left = 16;
+            int right = 17;
+            int bottom = 4;
+            int top = 4;
+            info.CameraBoundsComplements = new RectangleMargins(left, right, bottom, top);
+            info.PlayableMapAreaWidth = 95;
+            info.PlayableMapAreaHeight = 56;
 
             info.MapFlags
                 = MapFlags.UseItemClassificationSystem
@@ -141,21 +146,18 @@ namespace War3Map.Template.Launcher
                 initialTile = TerrainTypeProvider.GetDefaultTerrainType(tileset);
             }
 
-            var mapWidth = (uint)(mapInfo.PlayableMapAreaWidth + mapInfo.CameraBoundsComplements.Left + mapInfo.CameraBoundsComplements.Right);
-            var mapHeight = (uint)(mapInfo.PlayableMapAreaHeight + mapInfo.CameraBoundsComplements.Bottom + mapInfo.CameraBoundsComplements.Top);
-
             var environment = new MapEnvironment(MapEnvironmentFormatVersion.v11)
             {
                 Tileset = tileset,
                 TerrainTypes = TerrainTypeProvider.GetTerrainTypes(tileset).ToList(),
                 CliffTypes = TerrainTypeProvider.GetCliffTypes(tileset).ToList(),
-                Width = mapWidth,
-                Height = mapHeight,
-                Left = (TerrainTile.TileWidth * mapWidth) / -2f,
-                Bottom = (TerrainTile.TileHeight * mapHeight) / -2f,
+                Width = 128,
+                Height = 64,
+                //Left = (TerrainTile.TileWidth * mapWidth) / -2f,
+                //Bottom = (TerrainTile.TileHeight * mapHeight) / -2f,
             };
 
-            var initialTileTexture = environment.TerrainTypes.IndexOf(initialTile.Value);
+            /*var initialTileTexture = environment.TerrainTypes.IndexOf(initialTile.Value);
 
             var edgeLeft = mapInfo.CameraBoundsComplements.Left;
             var edgeRight = mapWidth - mapInfo.CameraBoundsComplements.Right;
@@ -183,7 +185,7 @@ namespace War3Map.Template.Launcher
 
                     environment.TerrainTiles.Add(tile);
                 }
-            }
+            }*/
 
             return environment;
         }
