@@ -13,7 +13,7 @@ namespace War3Map.Template.Source
 
         static public bool AnyModesEntered = false;
 
-        static public bool NoArtillery = false;
+        static public bool NoArtillery = true;
         static public bool NoTreasureBox = false;
         static public bool RandomRaces = true;
         static public bool UniqueRaces = false;
@@ -52,7 +52,7 @@ namespace War3Map.Template.Source
             if (NumRaceBans > 0) s += "|cffffcc00" + NumRaceBans + "|r race bans|n";
             if (UniqueRaces) s += "Unique races|n";
             if (Statues) s += "Sacrificial statues|n";
-            if (NoArtillery) s += "No artillery|n";
+            if (!NoArtillery) s += "Artillery|n";
             if (TimeLimit < 10000) s += "Time limit: |cffFF0303" + ((int)TimeLimit) / 60 + "|r minutes|n";
             s += "Starting resources: |cffffcc00" + StartGold + "|r / |c0000c850" + StartLumber + "|r|n";
             s += "|cff845ee5" + StartFood + "|r legendaries|n";
@@ -81,7 +81,7 @@ namespace War3Map.Template.Source
             }
             if (NumRaceBans > 0) s += " ban" + NumRaceBans;
             if (UniqueRaces) s += " ur";
-            if (NoArtillery) s += " na";
+            if (!NoArtillery) s += " artillery";
             if (Statues) s += " statues";
             if (!KnownUlti) s += " hu";
             if (TimeLimit < 10000) s += " gld" + ((int)TimeLimit) / 60;
@@ -129,10 +129,10 @@ namespace War3Map.Template.Source
                 }
                 tokens[i] = tokens[i].Trim();
                 tokens[i] = tokens[i].ToLower();
-                if (tokens[i] == "na")
+                if (tokens[i] == "artillery")
                 {
-                    NoArtillery = true;
-                    General.MsgAll("Mode: "+ col + "No artillery|r");
+                    NoArtillery = false;
+                    General.MsgAll("Mode: "+ col + "Artillery|r");
                     AnyModesEntered = true;
                 }
                 else if (tokens[i] == "skip")
