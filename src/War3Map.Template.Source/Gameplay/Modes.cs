@@ -14,7 +14,7 @@ namespace War3Map.Template.Source
         static public bool AnyModesEntered = false;
 
         static public bool NoArtillery = true;
-        static public bool NoTreasureBox = false;
+        static public bool NoTreasureBox = true;
         static public bool RandomRaces = true;
         static public bool UniqueRaces = false;
         //static public bool Taxes = true;
@@ -135,7 +135,7 @@ namespace War3Map.Template.Source
                     General.MsgAll("Mode: "+ col + "Artillery|r");
                     AnyModesEntered = true;
                 }
-                else if (tokens[i] == "skip")
+                else if (tokens[i] == "skip" || tokens[i] == "start")
                 {
                     skip = true;
                     AnyModesEntered = true;
@@ -146,10 +146,10 @@ namespace War3Map.Template.Source
                     UniqueRaces = true;
                     AnyModesEntered = true;
                 }
-                else if (tokens[i] == "ntb")
+                else if (tokens[i] == "treasurebox")
                 {
-                    General.MsgAll("Mode: " + col + "No treasure boxes|r");
-                    NoTreasureBox = true;
+                    General.MsgAll("Mode: " + col + "Treasure boxes|r");
+                    NoTreasureBox = false;
                     AnyModesEntered = true;
                 }
                 else if (tokens[i] == "statues")
