@@ -95,7 +95,7 @@ namespace War3Map.Template.Launcher
             info.FogStartZ = 10000f;
             info.FogEndZ = 11000f;
             info.FogDensity = 0.5f;
-            info.FogColor = Color.Black;
+            //info.FogColor = Color.Black;
 
             info.GlobalWeather = WeatherType.None;
             info.SoundEnvironment = string.Empty;

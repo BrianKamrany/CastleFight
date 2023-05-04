@@ -131,6 +131,14 @@ namespace War3Map.Template.Source
         {
             //CinematicFadeBJ(bj_CINEFADETYPE_FADEOUT, 0f, "ReplaceableTextures\\CameraMasks\\Black_mask.blp", 255f, 255f, 255f, 0f);
             InitializeScripts();
+
+            for (int i = 0; i < PlayerInfo.NumPlayers; i++)
+            {
+                fogmodifier temp = CreateFogModifierRect(PlayerInfo.Players[i].BlzPlayer, FOG_OF_WAR_VISIBLE, General.WholeMapRect, true, true);
+                FogModifierStart(temp);
+                FogModifierStop(temp);
+                DestroyFogModifier(temp);
+            }
         }
 
         public void TimeElapsedOne()
