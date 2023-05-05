@@ -137,7 +137,6 @@ namespace War3Map.Template.Source
                 DestroyTimer(SecondTimer);
             }
             mb = CreateMultiboard();
-            //MultiboardSetTitleText(mb, "|cfffc7500Castle Fight Corrupted 0.08|r");
             MultiboardSetTitleText(mb, Modes.GetShortModeString());
             MultiboardSetRowCount(mb, 4);
             MultiboardSetColumnCount(mb, 2);

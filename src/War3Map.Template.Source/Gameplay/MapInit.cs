@@ -33,60 +33,9 @@ namespace War3Map.Template.Source
             //We can do this in map init already - it must come first anyways
             General.Initialize();
 
-            quest q = CreateQuestBJ(bj_QUESTTYPE_REQ_DISCOVERED, "", "", @"ReplaceableTextures\CommandButtons\BTNSorceressMaster.blp");
-            QuestSetTitle(q, "Credits");
-            QuestSetIconPath(q, @"ReplaceableTextures\CommandButtons\BTNSorceressMaster.blp");
-            QuestSetDescription(q, "\n" + //<<-- Tell something about your authorship here and leave the following credits unchanged please.
-                "CFC up to version 0.71 was made by |cffffcc00SirGorash|r aka |cffffcc00kleinerhauck|r, as a fork of EU 2.0.41. |cffffcc00www.christopherhauck.de|r\n" +
-                "The original Castle Fight was made by |cffffcc00gex|r aka |cffffcc00gekko|r.\n" +
-                "|cffffcc00Sunus|r made a different kind of unit sync system, ulti builder and some (legendary) units." +
-                "|cffffcc00Natac|r made the corrupted race." +
-                "|cffffcc00sushi159|r made the nature race." +
-                "|cffffcc00Vam-pirrr, K_O_S, Elf_Stratigo, sushi159|r made the elemental race." +
-                "|cffffcc00wTc[JediMaster]|r ported the map to Reforged.\n\n" +
-                "|cffffcc00Inna-Vjuzhanina|r painted the beautiful Dragon Queen image.\n" +
-                "|cffffcc00Drake53|r for enabling use of C#.\n" +
-                "Sacrifice and light spear effects by |cffffcc00Vinz|r.\n" +
-                "Chimaera Statue by |cffffcc00Hexus|r.\n" +
-                "Thanks to the |cffffcc00www.hiveworkshop.com|r community and the host |cffffcc00Ralle|r.");
-
-            q = CreateQuestBJ(bj_QUESTTYPE_REQ_DISCOVERED, "", "", @"ReplaceableTextures\CommandButtons\BTNSorceressMaster.blp");
-            QuestSetTitle(q, "Changes CF Corrupted");
-            QuestSetIconPath(q, @"ReplaceableTextures\CommandButtons\BTNSorceressMaster.blp");
-            QuestSetDescription(q, "Please report bugs on hiveworkshop.com\n" +
-                "I, SirGorash, made this version, because all others ones have some issues (stun totem lag and lack of balancing, in my opinion).\n" +
-                "I re-implemented everything, based on the terrain and object data. Doing so, some things changed.\n" +
-                "Somestimes because I didn't have the original code to look at, sometimes because I wanted a different solution.\n" +
-                "This is the (incomplete?) list of changes:\n" +
-                "- Added statues of gods, which can be used to buff your units by sacrificing others. The goal here is to reduce the number of units in late game and provide some interesting new choices.\n" +
-                "- Sync: Unit production is not aborted. Instead trained units are stashed. Can sync to faster spawns.\n" +
-                "- Stasis Totem: Fixed lag. Not 100% stun anymore, but extreme slow.\n" +
-                "- Elemental Tower: Different kind of attack and spell.\n" +
-                "- Linker: Life power of all allied units is distributed evenly over the whole map.\n" +
-                "- Fire Elementals: Splits into lesser elemental only, uses mana.\n" +
-                "- Mushroom: Damage reduced from 200 to 130.\n" +
-                "- World Freezer: Spawns 5 orbs instead of 3. They usually fly through the castle entrances now.\n" +
-                "- Frost Launcher: Only lvl 2 damages buildings and still only freezes one building.\n" +
-                "- Goliath: Replaced by completely different unit.\n" +
-                "- Master of Elements: Slightly different unit.\n" +
-                "- Twins: Removed (for now).\n" +
-                "- Warlock: 15sec cooldown instead of 12.\n" +
-                "- Ancient Keeper: Spawns treants without trees. Dispels only single target.\n" +
-                "- Naga Guardians: Have no mana.\n" +
-                "- Artillery: Costs 1000 lumber instead of 360 and deals 50 less damage.\n" +
-                "- Repair Rune: Available every 150sec instead of 180sec.\n" +
-                "- Well of Pain: Additionally stuns for 1 second.\n" +
-                "- Bear Hibernation: Becomes invulnerable, casts Howl when escaping.\n" +
-                "- Removed Power of Earth and Energy Burst abilities, instead +10 damage/sec.\n" +
-                "- Power plant adds 50% spell damage reduction to nearby structures instead of buff immunity.\n" +
-                "- Taxes are calculated differently.\n" +
-                "- You can upgrade structures with hotkeys, even if they are currently training.\n" +
-                "");
-
-            q = CreateQuestBJ(bj_QUESTTYPE_OPT_DISCOVERED, "", "", @"ReplaceableTextures\CommandButtons\BTNSorceressMaster.blp");
+            quest q = CreateQuestBJ(bj_QUESTTYPE_OPT_DISCOVERED, "", "", @"ReplaceableTextures\CommandButtons\BTNSorceressMaster.blp");
             QuestSetTitle(q, "Game Modes");
             QuestSetDescription(q, "When the game starts, the first active player can choose modes for the game by typing them in.\n" +
-                "If no modes are typed in, the default is: -rr2 -ur -gld35 (just press ESC)\n" +
                 "|cffffcc00-rrX|r: Random races, X = number of victories required.\n" +
                 "|cffffcc00-prX|r: Pick races, X = number of victories required.\n" +
                 "|cffffcc00-ur|r: Unique races.\n" +
@@ -111,9 +60,8 @@ namespace War3Map.Template.Source
             q = CreateQuestBJ(bj_QUESTTYPE_OPT_DISCOVERED, "", "", @"ReplaceableTextures\CommandButtons\BTNSorceressMaster.blp");
             QuestSetTitle(q, "Other Commands");
             QuestSetDescription(q, "Every player can use these commands:\n" +
-                "Press |cffffcc00Space|r or type |cffffcc00-cam|r: Cam reset.\n" +
                 "|cffffcc00-afk|r: Allies get control over your builder until you click.\n" +
-                "|cffffcc00-sync|r: Toggle sync messages (default: off).\n" +
+                "|cffffcc00-sync|r: Toggle sync messages (default: on).\n" +
                 "|cffffcc00-xr|r: Vote for an extra round. (Still works after victory.)\n" +
                 "|cffffcc00-draw|r: Vote for ending the round early (no winner).\n" +
                 "");
@@ -155,7 +103,7 @@ namespace War3Map.Template.Source
                 if (PlayerInfo.Players[i].Active)
                 {
                     Modes.ModeSelectionPlayer = PlayerInfo.Players[i];
-                    General.MsgAll(PlayerInfo.Players[i].PlayerColor + PlayerInfo.Players[i].Name + "|r may now select game modes, for example: -rr2 -na -ban1 -ur");
+                    General.MsgAll(PlayerInfo.Players[i].PlayerColor + PlayerInfo.Players[i].Name + "|r may now select game modes.");
                     break;
                 }
             }
