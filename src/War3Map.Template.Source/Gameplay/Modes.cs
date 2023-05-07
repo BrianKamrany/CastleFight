@@ -131,9 +131,10 @@ namespace War3Map.Template.Source
                 tokens[i] = tokens[i].ToLower();
                 if (tokens[i] == "artillery")
                 {
-                    NoArtillery = false;
-                    General.MsgAll("Mode: "+ col + "Artillery|r");
-                    AnyModesEntered = true;
+                    //NoArtillery = false;
+                    General.MsgAll("Note: " + col + "Artillery is not currently supported.|r");
+                    //General.MsgAll("Mode: " + col + "Artillery|r");
+                    //AnyModesEntered = true;
                 }
                 else if (tokens[i] == "skip" || tokens[i] == "start")
                 {
