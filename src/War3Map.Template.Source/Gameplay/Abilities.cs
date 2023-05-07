@@ -653,7 +653,7 @@ namespace War3Map.Template.Source
                     Buff.CastOnLocation(GetUnitX(uVictim), GetUnitY(uVictim), ID2.AbilityDeathDecay, GetOwningPlayer(uAttacker), uniqueDummy: true);
                 }
             }
-            else if (idAttacker == ID2.Incubus)
+            /*else if (idAttacker == ID2.Incubus)
             {
                 if ((GetRandomInt(0, 99) < 10) && (GetUnitAbilityLevel(uVictim, ID.LegendaryAbility) < 1) && !IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) && !General.IsUnitSummonedOrDummy(uVictim) && !UnitHasBuffBJ(uVictim, ID2.BuffMassConfusion))
                 {
@@ -676,8 +676,7 @@ namespace War3Map.Template.Source
                         General.Error("Incubus target has no UnitInfo: " + GetUnitName(uVictim) + " aka " + uVictim);
                     }
                 }
-            }
-
+            }*/
             if (Sacrifice.Instance.AnyLightningChargesActive && !IsUnitType(uAttacker, UNIT_TYPE_STRUCTURE) && GetRandomInt(0, 3) == 0 && ID2.PassiveCasterIDs.ContainsKey(idAttacker))
             {
                 Sacrifice.Instance.TryStrikeCasterWithLightningCharge(uAttacker);
