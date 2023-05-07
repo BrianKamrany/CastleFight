@@ -383,7 +383,10 @@ namespace War3Map.Template.Source
                 return;
             }
 
-            SetUnitInvulnerable(uTrained, false);
+            if (id != ID2.RepairGoblin)
+            {
+                SetUnitInvulnerable(uTrained, false);
+            }
             ShowUnitShow(uTrained);
 
             //Unit info register is called first so we do all these unit replacements here

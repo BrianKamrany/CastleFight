@@ -180,7 +180,11 @@ namespace War3Map.Template.Source
             debugVarRelease = 2;
             SetUnitPathing(u, true);
             debugVarRelease = 3;
-            SetUnitInvulnerable(u, false);
+            int id = GetUnitTypeId(u);
+            if (id != ID2.RepairGoblin)
+            {
+                SetUnitInvulnerable(u, false);
+            }
             debugVarRelease = 4;
             PauseUnit(u, false);
             debugVarRelease = 5;
