@@ -62,7 +62,7 @@ namespace War3Map.Template.Source
             QuestSetDescription(q, "Every player can use these commands:\n" +
                 "|cffffcc00-afk|r: Allies get control over your builder until you click.\n" +
                 "|cffffcc00-sync|r: Toggle sync messages (default: on).\n" +
-                "|cffffcc00-xr|r: Vote for an extra round. (Still works after victory.)\n" +
+                "|cffffcc00-xr|r: Vote for an extra round.\n" +
                 "|cffffcc00-draw|r: Vote for ending the round early (no winner).\n" +
                 "");
         }

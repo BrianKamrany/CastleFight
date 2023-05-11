@@ -1841,8 +1841,8 @@ namespace War3Map.Template.Source
                     player p = GetOwningPlayer(u);
                     PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
                     IssuePointOrder(u, "attack", pInfo.TeamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, pInfo.TeamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
-                    Buff.CastOnTarget(u, ID.AbilityDisableAttack, abilityLevel: 2);
-                    General.MsgPlayer(p, "You are not supposed to control your fighters. Whenever you try, they will be blocked from attacking for 3 seconds.");
+                    //Buff.CastOnTarget(u, ID.AbilityDisableAttack, abilityLevel: 2);
+                    //General.MsgPlayer(p, "You are not supposed to control your fighters. Whenever you try, they will be blocked from attacking for 3 seconds.");
                     if (pInfo.BlzBuilder != null)
                     {
                         SelectUnitForPlayerSingle(pInfo.BlzBuilder, p);
