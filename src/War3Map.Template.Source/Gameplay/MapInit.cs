@@ -48,7 +48,7 @@ namespace War3Map.Template.Source
                 "|cffffcc00-srgXX|r: Starting gold.\n" +
                 "|cffffcc00-srlXX|r: Starting lumber.\n" +
                 "|cffffcc00-sruXX|r: Starting legendary limit.\n" +
-                "|cffffcc00-bltiX|r: All players get the ultimate builder. X = number of victories required.\n" +
+                "|cffffcc00-ultiX|r: All players get the ultimate builder. X = number of victories required.\n" +
                 "|cffffcc00-hu|r: Ultimate builder information is hidden for enemies.\n" +
                 "|cffffcc00-skip|r: Skip the remaining waiting time & begin game.\n" +
                 "|cffffcc00-mp2|r: Add one player on both sides (team controlled).\n" +

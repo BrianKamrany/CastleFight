@@ -73,7 +73,7 @@ namespace War3Map.Template.Source
             string s = "";
             if (AllUlti)
             {
-                s += "blti" + NumRounds;
+                s += "ulti" + NumRounds;
             }
             else
             {
@@ -201,7 +201,7 @@ namespace War3Map.Template.Source
                         General.MsgAll(col + NumRounds + " rounds.");
                     }
                 }
-                else if (tokens[i].StartsWith("blti"))
+                else if (tokens[i].StartsWith("blti") || tokens[i].StartsWith("ulti"))
                 {
                     AnyModesEntered = true;
                     AllUlti = true;
