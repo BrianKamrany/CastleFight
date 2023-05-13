@@ -25,6 +25,25 @@ namespace War3Map.Template.Source
             new int[] { FourCC("h029"), FourCC("h02B"), FourCC("h02H"), FourCC("h02P"), FourCC("h02K"), FourCC("h02I"), FourCC("h02N"), FourCC("h02R"), FourCC("o000"), FourCC("h02O") },
             new int[] { FourCC("h04V"), FourCC("h04L"), FourCC("h04O"), FourCC("h04S"), FourCC("h04Q"), FourCC("h04U"), FourCC("h04K"), FourCC("h04R"), FourCC("n01J"), FourCC("h04T") }
         };
+
+        public static string[][] BuildingsForUltimateBuilder = {
+            new string[] { "h01I", "h01D", "h01C", "h025", "h009", "h007", null/*        */, "h01F", "h05I", "h01M" },//h01M=ultimate
+            new string[] { "h04A", "h03X", "h045", "h042", "h040", null/*        */, "h060", "h05Z", "h061", null/*        */ },//h062=special
+            new string[] { "h08X", "h00T", "h00V", "h06Y", "h070", "h09X", "h00Z", "h005", "h014", "h059" },
+            new string[] { "h000", "h003", "h004", "h015", "h037", "h00K", "h010", null/*        */, "h006", "h05G" },
+            new string[] { "h05J", "h05X", "h05M", "h05T", "h05V", "h05U", "h09T", "h06J", "h05L", null/*        */ },//h06J=special
+            new string[] { "h020", "h00J", "h01Y", "h00F", "h01B", "h01Z", "h00I", "h00M", null/*        */, "h00N" },//h00G=special
+            new string[] { "h002", "h00Y", "h013", "h023", "h027", "h028", "h02C", "h02A", "n02D", "h02D" },
+            new string[] { "h00S", "h088", "h07M", "h07O", "h00B", null/*        */, "h08P", "h07H", "h073", "h07I" },//h011=siege
+            new string[] { "h049", "h03U", "h03K", "h03T", "h03I", "h03S", null/*        */, "h047", "h03Q", "h03O" },
+            new string[] { "h01R", "h01K", "h01N", "h01L", "h01T", "h01S", "h00A", "h01P", "h01O", "h01Q" },
+            new string[] { "h029", "h02B", "h02H", "h02P", "h02K", "h02I", "h02N", "h02R", "o000", "h02O" },
+            new string[] { "h04V", "h04L", "h04O", "h04S", null/*        */, "h04U", "h04K", "h04R", "n01J", "h04T" }// h04Q = siege
+        };
+
+        public static string[] StartersForUltimateBuilder = {
+            "h01I", "h045", "h09X", "h037", "h05U", "h05V", "h00J", "h013", "h00S", "h03U", "h02H", "h01K", "h04V"
+        };
         static public readonly int[] StructuresArtillery = { FourCC("h01E"), FourCC("h001"), FourCC("h048") };
         static public readonly int TreasureBox = FourCC("h008");
 

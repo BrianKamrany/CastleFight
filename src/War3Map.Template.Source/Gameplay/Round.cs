@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using War3Map.Template.Common.Constants;
 using static War3Api.Common;
 using static War3Api.Blizzard;
+using System.Linq;
 
 namespace War3Map.Template.Source
 {
@@ -661,6 +662,7 @@ namespace War3Map.Template.Source
 
                     //Allowed buildings
                     PlayerInfo.Players[i].UltiIdsAvailToBuild.Clear();
+                    //ultimate builder
                     if (PlayerInfo.Players[i].BuilderSelected == ID.Builders[ID.Builders.Length - 1])
                     {
                         string debugUnitsAvail = "ulti avail: ";
@@ -671,13 +673,43 @@ namespace War3Map.Template.Source
                                 SetPlayerUnitAvailableBJ(ID.StructuresBase[s][s2], false, PlayerInfo.Players[i].BlzPlayer);
                             }
                         }
-                        for (int s2 = 0; s2 < ID.StructuresBase[0].Length; s2++)
+                        for (int col = 0; col < ID.BuildingsForUltimateBuilder[0].Length; col++)
                         {
-                            int pickedIndex = GetRandomInt(0, ID.StructuresBase.Length - 1);
-                            debugUnitsAvail += ", " + pickedIndex + "(" + ID.StructuresBase[pickedIndex][s2] + ")";
-                            PlayerInfo.Players[i].UltiIdsAvailToBuild.Add(ID.StructuresBase[pickedIndex][s2]);
-                            SetPlayerUnitAvailableBJ(ID.StructuresBase[pickedIndex][s2], true, PlayerInfo.Players[i].BlzPlayer);
+                            int raceIndex = -1;
+                            string building = null;
+                            while (true)
+                            {
+                                raceIndex = GetRandomInt(0, ID.BuildingsForUltimateBuilder.Length - 1);
+                                building = ID.BuildingsForUltimateBuilder[raceIndex][col];
+                                if (building != null)
+                                //if (building != null && !ID.StartersForUltimateBuilder.Contains(building))
+                                    break;
+                            }
+                            debugUnitsAvail += ", " + raceIndex + "(" + col + ")";
+                            int cc = FourCC(building);
+                            PlayerInfo.Players[i].UltiIdsAvailToBuild.Add(cc);
+                            SetPlayerUnitAvailableBJ(cc, true, PlayerInfo.Players[i].BlzPlayer);
                         }
+                        /*int legendaryIndex = GetRandomInt(0, ID.StartersForUltimateBuilder.Length - 1);
+                        string building2 = ID.StartersForUltimateBuilder[legendaryIndex];
+                        int cc2 = FourCC(building2);
+                        PlayerInfo.Players[i].UltiIdsAvailToBuild.Add(cc2);
+                        SetPlayerUnitAvailableBJ(cc2, true, PlayerInfo.Players[i].BlzPlayer);*/
+
+                        //SetPlayerUnitAvailableBJ(FourCC("h02D"), true, PlayerInfo.Players[i].BlzPlayer);
+                        /*SetPlayerUnitAvailableBJ(FourCC("h01M"), true, PlayerInfo.Players[i].BlzPlayer);
+                        SetPlayerUnitAvailableBJ(FourCC("h059"), true, PlayerInfo.Players[i].BlzPlayer);
+                        SetPlayerUnitAvailableBJ(FourCC("h05G"), true, PlayerInfo.Players[i].BlzPlayer);
+                        SetPlayerUnitAvailableBJ(FourCC("h00N"), true, PlayerInfo.Players[i].BlzPlayer);
+
+                        SetPlayerUnitAvailableBJ(FourCC("h02D"), true, PlayerInfo.Players[i].BlzPlayer);
+                        SetPlayerUnitAvailableBJ(FourCC("h07I"), true, PlayerInfo.Players[i].BlzPlayer);
+                        SetPlayerUnitAvailableBJ(FourCC("h03O"), true, PlayerInfo.Players[i].BlzPlayer);
+                        SetPlayerUnitAvailableBJ(FourCC("h01Q"), true, PlayerInfo.Players[i].BlzPlayer);
+
+                        SetPlayerUnitAvailableBJ(FourCC("h02O"), true, PlayerInfo.Players[i].BlzPlayer);
+                        SetPlayerUnitAvailableBJ(FourCC("h04T"), true, PlayerInfo.Players[i].BlzPlayer);*/
+                        //SetPlayerUnitAvailableBJ(Building.HauntedMine.getBlizzardID(), true, PlayerInfo.Players[i].BlzPlayer);
                         General.Debug(debugUnitsAvail);
                     }
                     else
