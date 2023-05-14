@@ -673,6 +673,7 @@ namespace War3Map.Template.Source
                                 SetPlayerUnitAvailableBJ(ID.StructuresBase[s][s2], false, PlayerInfo.Players[i].BlzPlayer);
                             }
                         }
+                        List<int> UltiIdsAvailToBuild = new List<int>();
                         for (int col = 0; col < ID.BuildingsForUltimateBuilder[0].Length; col++)
                         {
                             int raceIndex = -1;
@@ -681,12 +682,46 @@ namespace War3Map.Template.Source
                             {
                                 raceIndex = GetRandomInt(0, ID.BuildingsForUltimateBuilder.Length - 1);
                                 building = ID.BuildingsForUltimateBuilder[raceIndex][col];
+                                //if (building != null)
                                 if (building != null)
-                                //if (building != null && !ID.StartersForUltimateBuilder.Contains(building))
-                                    break;
+                                {
+                                    bool legendaryStarter = false;
+                                    for (int j = 0; j < ID.StartersForUltimateBuilder.Length; j++)
+                                    {
+                                        string[] legendaryList = ID.StartersForUltimateBuilder[j];
+                                        if (legendaryList.Contains(building))
+                                        {
+                                            legendaryStarter = true;
+                                            break;
+                                        }
+                                    }
+                                    if (!legendaryStarter)
+                                        break;
+                                }
                             }
                             debugUnitsAvail += ", " + raceIndex + "(" + col + ")";
                             int cc = FourCC(building);
+                            UltiIdsAvailToBuild.Add(cc);
+                            //SetPlayerUnitAvailableBJ(cc, true, PlayerInfo.Players[i].BlzPlayer);
+                        }
+
+                        while (true)
+                        {
+                            int hotkeyIndex = GetRandomInt(0, ID.StartersForUltimateBuilder.Length - 1);
+                            int buildingIndex = GetRandomInt(0, ID.StartersForUltimateBuilder[hotkeyIndex].Length - 1);
+                            string building = ID.StartersForUltimateBuilder[hotkeyIndex][buildingIndex];
+                            if (building != null)
+                            {
+                                UltiIdsAvailToBuild.RemoveAt(hotkeyIndex);
+                                debugUnitsAvail += ", leg " + hotkeyIndex + "(" + buildingIndex + ")";
+                                int cc = FourCC(building);
+                                UltiIdsAvailToBuild.Add(cc);
+                                //SetPlayerUnitAvailableBJ(cc, true, PlayerInfo.Players[i].BlzPlayer);
+                                break;
+                            }
+                        }
+                        foreach (var cc in UltiIdsAvailToBuild)
+                        {
                             PlayerInfo.Players[i].UltiIdsAvailToBuild.Add(cc);
                             SetPlayerUnitAvailableBJ(cc, true, PlayerInfo.Players[i].BlzPlayer);
                         }

@@ -41,13 +41,14 @@ namespace War3Map.Template.Source
             new string[] { "h04V", "h04L", "h04O", "h04S",   null, "h04U", "h04K", "h04R", "n01J", "h04T" }// h04Q = siege
         };
 
-        public static string[] StartersForUltimateBuilder = {
-            "h045", "h09X", "h037", "h05U", "h05V", "h00J", "h013", "h00S", "h03U", "h02H", "h01K", "h04V"
+        public static string[][] StartersForUltimateBuilder = {
+            new string[] { "h00S", "h04V" },
+            new string[] { "h00J", "h03U", "h01K" },
+            new string[] { "h045", "h013", "h02H" },
+            new string[] { null },
+            new string[] { "h037", "h05V" },
+            new string[] { "h09X", "h05U" },
         };
-
-        /*public static string[] StartersForUltimateBuilder = {
-            "h045", "h09X", "h037", "h05U", "h05V", "h00J", "h013", "h00S", "h03U", "h02H", "h01K", "h04V"
-        };*/
         static public readonly int[] StructuresArtillery = { FourCC("h01E"), FourCC("h001"), FourCC("h048") };
         static public readonly int TreasureBox = FourCC("h008");
 
