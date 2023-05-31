@@ -315,6 +315,9 @@ namespace War3Map.Template.Source
             if (ID.StructureTrainUnit.ContainsKey(id) && id != ID2.SparePartHeap && GetUnitAbilityLevel(structure, ID.LegendaryAbility) < 1)
             {
                 AdjustPlayerStateBJ(goldCost, p, PLAYER_STATE_RESOURCE_LUMBER);
+            } else if (id == ID2.SkullPile1 || id == ID2.SkullPile2)
+            {
+                AdjustPlayerStateBJ(goldCost, p, PLAYER_STATE_RESOURCE_LUMBER);
             }
         }
 
