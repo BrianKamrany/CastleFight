@@ -1514,16 +1514,21 @@ namespace War3Map.Template.Source
                 float yCaster = GetUnitY(u);
 
                 float facing = General.CalcFacing(x - xCaster, y - yCaster) / 360f;
-                float px = xCaster + General.Cos(facing) * 350f;
-                float py = yCaster + General.Sin(facing) * 350f;
+                float px = xCaster + General.Cos(facing) * 400f;
+                float py = yCaster + General.Sin(facing) * 400f;
 
+                DestroyEffect(AddSpecialEffect(Models.Impale, px, py));
+                for (int i = 0; i < 10; i++)
+                {
+                    DestroyEffect(AddSpecialEffect(Models.Impale, px + GetRandomReal(-100f, 100f), py + GetRandomReal(-100f, 100f)));
+                }
+                /*DestroyEffect(AddSpecialEffect(Models.Impale, px + GetRandomReal(-350f, 350f), py + GetRandomReal(-350f, 350f)));
+                DestroyEffect(AddSpecialEffect(Models.Impale, px, py));
                 DestroyEffect(AddSpecialEffect(Models.Impale, px + GetRandomReal(-350f, 350f), py + GetRandomReal(-350f, 350f)));
                 DestroyEffect(AddSpecialEffect(Models.Impale, px + GetRandomReal(-350f, 350f), py + GetRandomReal(-350f, 350f)));
                 DestroyEffect(AddSpecialEffect(Models.Impale, px + GetRandomReal(-350f, 350f), py + GetRandomReal(-350f, 350f)));
-                DestroyEffect(AddSpecialEffect(Models.Impale, px + GetRandomReal(-350f, 350f), py + GetRandomReal(-350f, 350f)));
-                DestroyEffect(AddSpecialEffect(Models.Impale, px + GetRandomReal(-350f, 350f), py + GetRandomReal(-350f, 350f)));
-
-                Explosion.Spawn(u, 0f, px, py, 400f, TargetFunc: (unit targ, unit dmger) =>
+                */
+                Explosion.Spawn(u, 0f, px, py, 650f, TargetFunc: (unit targ, unit dmger) =>
                 {
                     if (!IsUnitType(targ, UNIT_TYPE_FLYING) && !IsUnitType(targ, UNIT_TYPE_STRUCTURE))
                     {
