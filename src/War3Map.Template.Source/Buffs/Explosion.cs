@@ -15,8 +15,11 @@ namespace War3Map.Template.Source
             ForGroupBJ(g, () =>
             {
                 unit u = GetEnumUnit();
+                if (IsUnitType(u, UNIT_TYPE_STRUCTURE))
+                    return;
                 bool friendly = !IsUnitEnemy(u, damagerPlayer);
-                if (General.IsUnitMissleOrDummy(u) || !UnitAlive(u) || (!damageSelf && u == damager) || (!damageAllies && friendly)) return;
+                if (General.IsUnitMissleOrDummy(u) || !UnitAlive(u) || (!damageSelf && u == damager) || (!damageAllies && friendly))
+                    return;
                 if (damage > 0f)
                 {
                     UnitDamageTarget(damager, u, damage, false, true, ATTACK_TYPE_NORMAL, DAMAGE_TYPE_FIRE, WEAPON_TYPE_WHOKNOWS); //ATTACK_TYPE_NORMAL = spell
