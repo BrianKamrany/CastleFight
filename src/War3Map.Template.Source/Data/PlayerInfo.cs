@@ -64,6 +64,7 @@ namespace War3Map.Template.Source
                 }
                 Players[pid].TeamWest = pid < NumPlayers / 2;
                 Players[pid].ResetCamDistance();
+                BlzSetMousePos(960, 540);
                 //Doesn't work (in order to disable AI control), as everything else doesn't:
                 //if (GetPlayerController(Players[pid].BlzPlayer) == MAP_CONTROL_COMPUTER)
                 //{
