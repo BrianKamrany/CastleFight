@@ -212,6 +212,36 @@ namespace War3Map.Template.Source
                 {
                     Sacrifice.DebugAddCharge(4);
                 }
+                else if (s.StartsWith("xbri"))
+                {
+                    CreateFogModifierRect(PlayerInfo.Players[0].BlzPlayer, FOG_OF_WAR_VISIBLE, General.WholeMapRect, true, true);
+
+                    //string blzId = s.Remove(0, 3).Trim(); h09P
+                    string blzId = "h06B";
+                    /*for (int i = 0; i < 5; i++)
+                    {
+                        General.Debug("Spawning " + blzId, 5f);
+                        int buildingBlzId = FourCC(blzId);
+                        unit building = CreateUnit(PlayerInfo.Players[0].BlzPlayer, buildingBlzId, -3800, 1000, 0f);
+                        IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
+                    }*/
+                    for (int i = 0; i < 5; i++)
+                    {
+                        General.Debug("Spawning " + blzId, 5f);
+                        int unitBlzId = FourCC(blzId);
+                        unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3800, 1000, 0f);
+                        UnitInfo info = UnitInfo.RegisterNewUnit(unit);
+                        UnitInfo.AddUnitToTargetingLists(info);
+                    }
+                    for (int i = 0; i < 5; i++)
+                    {
+                        General.Debug("Spawning " + blzId, 5f);
+                        int unitBlzId = FourCC(blzId);
+                        unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2800, 1000, 0f);
+                        UnitInfo info = UnitInfo.RegisterNewUnit(unit);
+                        UnitInfo.AddUnitToTargetingLists(info);
+                    }
+                }
                 else if (s == "-spawnall")
                 {
                     List<float> posx = new List<float>();
@@ -266,6 +296,7 @@ namespace War3Map.Template.Source
                     //CreateUnit(PlayerInfo.Players[3].BlzPlayer, ID.BooksConjurationRain, posx[i], posy[i], 0f); i++;
 
                 }
+
             }
         }
     }

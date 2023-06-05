@@ -25,7 +25,7 @@ namespace War3Map.Template.Source
                 BlzTriggerRegisterPlayerKeyEvent(trgKey_R, p.BlzPlayer, OSKEY_R, 0, true);
             }
             //TriggerAddAction(trgKey_Space, PlayerKeyDown_Space);
-            TriggerAddAction(trgKey_ESC, PlayerKeyDown_ESC);
+            //TriggerAddAction(trgKey_ESC, PlayerKeyDown_ESC);
             TriggerAddAction(trgKey_Q, PlayerKeyDown_Q);
             TriggerAddAction(trgKey_W, PlayerKeyDown_W);
             TriggerAddAction(trgKey_E, PlayerKeyDown_E);
