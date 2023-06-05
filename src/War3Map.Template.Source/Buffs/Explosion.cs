@@ -52,6 +52,25 @@ namespace War3Map.Template.Source
                 DestroyEffect(e2);
             }
         }
+        public static void rescueStrike(unit damager, float damage, float PosX, float PosY, float range)
+        {
+            player damagerPlayer = GetOwningPlayer(damager);
+            location l = Location(PosX, PosY);
+            group g = GetUnitsInRangeOfLocAll(range, l);
+            ForGroupBJ(g, () =>
+            {
+                unit u = GetEnumUnit();
+                bool friendly = !IsUnitEnemy(u, damagerPlayer);
+                if (IsUnitType(u, UNIT_TYPE_STRUCTURE) || General.IsUnitMissleOrDummy(u) || !UnitAlive(u) || friendly)
+                    return;
+                if (damage > 0f)
+                {
+                    UnitDamageTarget(damager, u, damage, false, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_UNIVERSAL, WEAPON_TYPE_WHOKNOWS);
+                }
+            });
+            DestroyGroup(g);
+            RemoveLocation(l);
+        }
     }
 }
 
