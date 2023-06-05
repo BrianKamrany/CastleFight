@@ -49,7 +49,11 @@ namespace War3Map.Template.Source
             if (RegisterUnitsEnabled)
             {
                 unit u = GetDyingUnit();
-                if (!General.IsUnitMissleOrDummy(u) && !IsUnitType(u, UNIT_TYPE_STRUCTURE))
+                if (GetUnitTypeId(u) == ID.AncientWondersWisp)
+                {
+                    Explosion.Spawn(u, 200f, GetUnitX(u), GetUnitY(u), 350f, effectModel1: Models.WispExplode);
+                }
+                else if (!General.IsUnitMissleOrDummy(u) && !IsUnitType(u, UNIT_TYPE_STRUCTURE))
                 {
                     unit uKiller = GetKillingUnit();
                     UnitInfo.RegisterUnitDied(u, uKiller);
@@ -69,11 +73,6 @@ namespace War3Map.Template.Source
                     //PlayerInfo p = PlayerInfo.FromBlzPlayer(blzp);
                     //int taxToPayInt = 1;
                     //General.Debug("tax paid: |cffffcc00" + taxToPayInt + "|r on income of |cffffcc00" + diff, 3f);
-                    
-                }
-                else if (GetUnitTypeId(u) == ID.AncientWondersWisp)
-                {
-                    Explosion.Spawn(u, 200f, GetUnitX(u), GetUnitY(u), 350f, effectModel1: Models.WispExplode);
                 }
             }
         }
