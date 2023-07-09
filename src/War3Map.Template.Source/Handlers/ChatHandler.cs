@@ -217,7 +217,7 @@ namespace War3Map.Template.Source
                     CreateFogModifierRect(PlayerInfo.Players[0].BlzPlayer, FOG_OF_WAR_VISIBLE, General.WholeMapRect, true, true);
 
                     //string blzId = s.Remove(0, 3).Trim(); h09P
-                    string blzId = "h06B";
+                    string blzId = "h03A";
                     /*for (int i = 0; i < 5; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
@@ -233,10 +233,11 @@ namespace War3Map.Template.Source
                         UnitInfo info = UnitInfo.RegisterNewUnit(unit);
                         UnitInfo.AddUnitToTargetingLists(info);
                     }
+                    string blzId2 = "e003";
                     for (int i = 0; i < 5; i++)
                     {
-                        General.Debug("Spawning " + blzId, 5f);
-                        int unitBlzId = FourCC(blzId);
+                        General.Debug("Spawning " + blzId2, 5f);
+                        int unitBlzId = FourCC(blzId2);
                         unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2800, 1000, 0f);
                         UnitInfo info = UnitInfo.RegisterNewUnit(unit);
                         UnitInfo.AddUnitToTargetingLists(info);
