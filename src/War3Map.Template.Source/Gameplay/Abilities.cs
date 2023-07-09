@@ -1692,7 +1692,10 @@ namespace War3Map.Template.Source
             float y = GetUnitY(u);
             bool teamWest = PlayerInfo.FromBlzPlayer(GetOwningPlayer(u)).TeamWest;
             float targetX = x + (teamWest ? -1000f : 1000f);
-            IssueImmediateOrder(u, "howlofterror");
+
+            if (GetUnitTypeId(u) != ID.Bear1)
+                IssueImmediateOrder(u, "howlofterror");
+
             General.InvokeDelayed(() =>
             {
                 IssuePointOrder(u, "move", targetX, 0f);

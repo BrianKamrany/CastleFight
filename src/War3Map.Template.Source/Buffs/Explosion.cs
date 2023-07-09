@@ -67,6 +67,11 @@ namespace War3Map.Template.Source
                 {
                     UnitDamageTarget(damager, u, damage, false, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_UNIVERSAL, WEAPON_TYPE_WHOKNOWS);
                 }
+                if (GetUnitTypeId(u) == ID.Bear1 || GetUnitTypeId(u) == ID.Bear2)
+                {
+                    KillUnit(u);
+                    return;
+                }
             });
             DestroyGroup(g);
             RemoveLocation(l);
