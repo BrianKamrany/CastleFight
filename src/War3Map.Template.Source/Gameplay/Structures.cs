@@ -10,7 +10,7 @@ namespace War3Map.Template.Source
     {
         static public readonly int IncIncreaseGoldCostThreshold = 50;
         static public readonly float[] TreasureBoxIncreasedIncome = { 0.2f, 0.3f, 0.35f, 0.38f, 0.4f };
-        static public readonly int[] HeroicShrineDoubleSpawnChances = { 16, 24, 28, 30, 31 };
+        static public readonly int[] HeroicShrineDoubleSpawnChances = { 16, 32, 48, 64, 80 };
         protected int DoubleSpawnChanceEast = 0;
         protected int DoubleSpawnChanceWest = 0;
         protected int LinkersWest = 0;
