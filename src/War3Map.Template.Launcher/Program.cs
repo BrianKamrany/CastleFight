@@ -24,11 +24,11 @@ namespace War3Map.Template.Launcher
     {
         // Input
         private const string SourceCodeProjectFolderPath = @"..\..\..\..\War3Map.Template.Source";
-        private const string AssetsFolderPath = @"C:\Data\Repositories\CastleFight\Assets";//@".\Assets\";
-        private const string BaseMapPath = @"C:\Data\Repositories\CastleFight\BaseMap.w3x";
+        private const string AssetsFolderPath = @"P:\Data\Repositories\CastleFight\Assets";//@".\Assets\";
+        private const string BaseMapPath = @"P:\Data\Repositories\CastleFight\BaseMap.w3x";
 
         // Output
-        private const string OutputFolderPath = @"C:\Data\Repositories\CastleFight\versions";
+        private const string OutputFolderPath = @"P:\Data\Repositories\CastleFight\versions";
         private const string OutputMapName = Info.MapName + " " + Info.MapVersion+".w3x";
 
         // Warcraft III
