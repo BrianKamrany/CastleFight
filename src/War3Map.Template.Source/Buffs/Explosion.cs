@@ -63,14 +63,13 @@ namespace War3Map.Template.Source
                 bool friendly = !IsUnitEnemy(u, damagerPlayer);
                 if (IsUnitType(u, UNIT_TYPE_STRUCTURE) || General.IsUnitMissleOrDummy(u) || !UnitAlive(u) || friendly)
                     return;
+                /*if (GetUnitTypeId(u) == ID.Bear1 || GetUnitTypeId(u) == ID.Bear2)
+                {
+                    SetUnitInvulnerable(u, false);
+                }*/
                 if (damage > 0f)
                 {
                     UnitDamageTarget(damager, u, damage, false, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_UNIVERSAL, WEAPON_TYPE_WHOKNOWS);
-                }
-                if (GetUnitTypeId(u) == ID.Bear1 || GetUnitTypeId(u) == ID.Bear2)
-                {
-                    KillUnit(u);
-                    return;
                 }
             });
             DestroyGroup(g);

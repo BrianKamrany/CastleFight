@@ -2,6 +2,7 @@
 BoneDecayTime=25
 ConstructionDamageRefundPenalty=0
 ConstructionRefundRate=1
+ChanceToMiss=0.000
 DamageBonusHero=1.10,1.10,1.10,0.60,1.10,0.60,0.40,1.10
 DamageBonusMagic=1.00,0.70,1.75,0.40,1.00,0.60,0.25,1.05
 DamageBonusNormal=0.70,1.75,1.00,0.50,1.00,0.60,0.25,1.05

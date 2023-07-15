@@ -1693,8 +1693,8 @@ namespace War3Map.Template.Source
             bool teamWest = PlayerInfo.FromBlzPlayer(GetOwningPlayer(u)).TeamWest;
             float targetX = x + (teamWest ? -1000f : 1000f);
 
-            if (GetUnitTypeId(u) != ID.Bear1)
-                IssueImmediateOrder(u, "howlofterror");
+            //if (GetUnitTypeId(u) != ID.Bear1)
+            IssueImmediateOrder(u, "howlofterror");
 
             General.InvokeDelayed(() =>
             {

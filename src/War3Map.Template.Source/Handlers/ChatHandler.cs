@@ -238,7 +238,7 @@ namespace War3Map.Template.Source
                     {
                         General.Debug("Spawning " + blzId2, 5f);
                         int unitBlzId = FourCC(blzId2);
-                        unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2800, 1000, 0f);
+                        unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -3000, 1000, 0f);
                         UnitInfo info = UnitInfo.RegisterNewUnit(unit);
                         UnitInfo.AddUnitToTargetingLists(info);
                     }
