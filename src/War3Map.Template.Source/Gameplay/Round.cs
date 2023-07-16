@@ -682,7 +682,6 @@ namespace War3Map.Template.Source
                             {
                                 raceIndex = GetRandomInt(0, ID.BuildingsForUltimateBuilder.Length - 1);
                                 building = ID.BuildingsForUltimateBuilder[raceIndex][col];
-                                //if (building != null)
                                 if (building != null)
                                 {
                                     bool legendaryStarter = false;
