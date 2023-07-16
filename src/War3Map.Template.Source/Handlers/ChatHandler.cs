@@ -225,16 +225,16 @@ namespace War3Map.Template.Source
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
                     string blzId = "u00D";
-                    for (int i = 0; i < 5; i++)
+                    /*for (int i = 0; i < 5; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);
                         unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3800, 1000, 0f);
                         UnitInfo info = UnitInfo.RegisterNewUnit(unit);
                         UnitInfo.AddUnitToTargetingLists(info);
-                    }
-                    string blzId2 = "n01D";
-                    for (int i = 0; i < 20; i++)
+                    }*/
+                    string blzId2 = "n029";
+                    for (int i = 0; i < 5; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
                         int unitBlzId = FourCC(blzId2);
