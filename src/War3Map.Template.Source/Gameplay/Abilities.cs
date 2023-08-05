@@ -1437,10 +1437,10 @@ namespace War3Map.Template.Source
                 player p = GetOwningPlayer(u);
                 float x = GetUnitX(u);
                 float y = GetUnitY(u);
-                for (int i = 0; i < 5; i++)
+                for (int i = 0; i < 4; i++)
                 {
                     unit orb = CreateUnit(p, ID2.FrostOrbDummy, x, y, 0f);
-                    UnitApplyTimedLife(orb, ID2.BuffTimedLife, 50f);
+                    UnitApplyTimedLife(orb, ID2.BuffTimedLife, 45f);
                     FrostOrbs.Add(orb);
                     float yTarg = GetRandomReal(-General.MapSizeVertical, General.MapSizeVertical);
                     IssuePointOrder(orb, "move", 0f, yTarg);
