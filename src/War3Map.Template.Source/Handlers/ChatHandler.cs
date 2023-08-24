@@ -2,6 +2,7 @@
 using static War3Api.Common;
 using static War3Api.Blizzard;
 using War3Map.Template.Common.Constants;
+using System;
 
 namespace War3Map.Template.Source
 {
@@ -24,7 +25,33 @@ namespace War3Map.Template.Source
         {
             string s = GetEventPlayerChatString();
 
-            if (s == "-afk")
+            if (s == "-mode" || s == "-modes")
+            {
+                player player = GetTriggerPlayer();
+                string modes = Modes.CreateFloatingTextString();
+                string[] modesArray = modes.Split("|n");
+                for (int i = 0; i < modesArray.Length; i++)
+                {
+                    string partialMode = modesArray[i];
+                    General.MsgPlayer(player, partialMode, 8f);
+                }
+
+                /*force force = GetForceOfPlayer(player);
+                ShowTextTagForceBJ(true, Modes.CreateFloatingText(), force);*/
+            }
+            else if (s == "-builder" || s == "-builders")
+            {
+                group group = CreateGroup();
+                for (int i = 0; i < PlayerInfo.NumPlayers; i++)
+                {
+                    unit unit = PlayerInfo.Players[i].BlzBuilder;
+                    GroupAddUnitSimple(unit, group);
+                }
+                player player = GetTriggerPlayer();
+                SelectGroupForPlayerBJ(group, player);
+                DestroyGroup(group);
+            }
+            else if (s == "-afk")
             {
                 PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(GetTriggerPlayer());
                 if (!pInfo.AFK)
@@ -224,7 +251,7 @@ namespace War3Map.Template.Source
                         unit building = CreateUnit(PlayerInfo.Players[0].BlzPlayer, buildingBlzId, -3800, 1000, 0f);
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
-                    string blzId = "z000";
+                    string blzId = "z002";
                     for (int i = 0; i < 5; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
@@ -232,8 +259,8 @@ namespace War3Map.Template.Source
                         unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3800, 1000, 0f);
                         UnitInfo info = UnitInfo.RegisterNewUnit(unit);
                         UnitInfo.AddUnitToTargetingLists(info);
-                    }
-                    string blzId2 = "u00D";
+                    }/**/
+                    string blzId2 = "z003";
                     for (int i = 0; i < 5; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
@@ -241,7 +268,7 @@ namespace War3Map.Template.Source
                         unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2800, 1000, 0f);
                         UnitInfo info = UnitInfo.RegisterNewUnit(unit);
                         UnitInfo.AddUnitToTargetingLists(info);
-                    }
+                    }/**/
                 }
                 else if (s == "-spawnall")
                 {

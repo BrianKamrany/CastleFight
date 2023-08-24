@@ -34,12 +34,23 @@ namespace War3Map.Template.Source
 
         public Modes()
         {
-            
+
         }
 
         static public void CreateFloatingText()
         {
+            string s = CreateFloatingTextString();
+            texttag text = CreateTextTag();
+            SetTextTagPermanent(text, true);
+            SetTextTagPos(text, 220f, 2444f, 0f);
+            SetTextTagVisibility(text, true);
+            SetTextTagText(text, s, 0.0276f);
+        }
+
+        static public string CreateFloatingTextString()
+        {
             string s = "";
+
             s += "|cffffcc00" + NumRounds + "|r rounds|n";
             if (AllUlti)
             {
@@ -61,11 +72,9 @@ namespace War3Map.Template.Source
             if (ExtraPlayersWest > 0) s += "|cffffcc00+" + ExtraPlayersWest + "|r players on west side.|n";
             if (ExtraPlayersEast > 0) s += "|cffffcc00+" + ExtraPlayersEast + "|r players on east side.";
 
-            texttag text = CreateTextTag();
-            SetTextTagPermanent(text, true);
-            SetTextTagPos(text, 220f, 2444f, 0f);
-            SetTextTagVisibility(text, true);
-            SetTextTagText(text, s, 0.0276f);
+            if (s.EndsWith("|n"))
+                s = s.Substring(0, s.Length - 2);
+            return s;
         }
 
         static public string GetShortModeString()

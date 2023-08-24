@@ -15,7 +15,7 @@ namespace War3Map.Template.Launcher
     internal static class Info
     {
         public const string MapName = "Castle Fight X";
-        public const string MapVersion = "v0.6.0";
+        public const string MapVersion = "v0.6.1";
 
         public static MapInfo GetMapInfo()
         {
@@ -68,7 +68,8 @@ namespace War3Map.Template.Launcher
             var topLeft = new Vector2(-5632, 3328);
             var topRight = new Vector2(5504, 3328);
             info.CameraBounds = new Quadrilateral(bottomLeft, topRight, topLeft, bottomRight);
-            int left = 16;
+            /* camera scrolling */
+            int left = 17;
             int right = 17;
             int bottom = 4;
             int top = 4;
