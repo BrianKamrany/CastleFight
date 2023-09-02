@@ -161,6 +161,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityObeliskElements3 = FourCC("A0D7"); //haste
         static public readonly int AbilityObeliskElementsDummy1 = FourCC("A0GE"); //rock shield
         static public readonly int AbilityObeliskElementsDummy2 = FourCC("A0GF"); //forge
+        static public readonly int AbilityRangeCheck = FourCC("A0HA");
         static public readonly int BooksConjurationMeteor = FourCC("h06E");
         static public readonly int BooksConjurationRain = FourCC("h06F");
         static public readonly int AbilityMeteorShower = FourCC("A0D0");

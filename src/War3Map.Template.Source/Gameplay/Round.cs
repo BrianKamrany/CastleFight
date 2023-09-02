@@ -659,6 +659,10 @@ namespace War3Map.Template.Source
                     {
                         UnitAddAbility(PlayerInfo.Players[i].BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
                     }
+                    if (!General.DebugMode)
+                    {
+                        UnitRemoveAbility(PlayerInfo.Players[i].BlzBuilder, ID.AbilityRangeCheck);
+                    }
 
                     //Allowed buildings
                     PlayerInfo.Players[i].UltiIdsAvailToBuild.Clear();
