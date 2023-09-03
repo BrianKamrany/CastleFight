@@ -92,12 +92,12 @@ namespace War3Map.Template.Source
             General.InvokeDelayed(() =>
             {
                 CleanUpLastRound();
-            }, 2.5f);
+            }, 1f);
             General.InvokeDelayed(() =>
             {
                 CinematicFadeBJ(bj_CINEFADETYPE_FADEIN, 0.5f, "ReplaceableTextures\\CameraMasks\\Black_mask.blp", 255f, 255f, 255f, 0f);
                 StartNextRound();
-            }, 3.1f);
+            }, 4f);
         }
 
         public void OnCastleDeath()
@@ -330,7 +330,7 @@ namespace War3Map.Template.Source
 
         public void StartNextRound()
         {
-            CleanUpLastRound(); //Call again because trained units can survive due to race condition or something.
+            CleanUpLastRound(); //Call again because trained units can survive due to race condition or something.  Note: it's golden shrine of justice
             BattleEnded = false;
             UnitLifetimeHandler.RegisterUnitsEnabled = false;
             BuildersBanned = 0;
