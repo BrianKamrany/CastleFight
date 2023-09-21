@@ -513,7 +513,8 @@ namespace War3Map.Template.Source
             { FourCC("IBA5"),FourCC("I005") },//Scroll
             { FourCC("IBA6"),FourCC("I00A") },//Horn
             { FourCC("IBA3"),FourCC("I003") },//Drum
-            { FourCC("IBA7"),FourCC("I001") } //Staff
+            { FourCC("IBA7"),FourCC("I001") }, //Staff
+            { FourCC("IBA9"),FourCC("I00E") } //Unholy Artifact
         };
         static public readonly Dictionary<int, int> ItemToCost = new Dictionary<int, int>()
         {
@@ -525,7 +526,8 @@ namespace War3Map.Template.Source
             { FourCC("I005"),150 },//Scroll
             { FourCC("I00A"),600 },//Horn
             { FourCC("I003"),600 },//Drum
-            { FourCC("I001"),150 } //Staff
+            { FourCC("I001"),150 }, //Staff
+            { FourCC("I00E"),600 } //Unholy Artifact
         };
 
         static public readonly List<int> BloodFiendVariantsUnique = new List<int>() { FourCC("n00M"), FourCC("n00R"), FourCC("n00N"), FourCC("n00Q"), FourCC("n00O"), FourCC("n00P") };
