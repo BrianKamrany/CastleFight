@@ -702,9 +702,9 @@ namespace War3Map.Template.Source
             {
                 UnitRemoveAbility(u, abilID);
             }
-            else if (abilID == ID.AbilityBuilderRescueStrike)
+            else if (abilID == ID.AbilityBuilderDivineStrike)
             {
-                UnitRemoveAbility(u, ID.AbilityBuilderRescueStrike);
+                UnitRemoveAbility(u, ID.AbilityBuilderDivineStrike);
                 General.InvokeDelayed(() =>
                 {
                     int killCount;
@@ -994,7 +994,7 @@ namespace War3Map.Template.Source
                 float y = GetSpellTargetY();
                 Buff.CastInstant(x, y, ID2.AbilityScrollStone, p);
             }
-            else if (abilID == ID.AbilityBuilderRescueStrike)
+            else if (abilID == ID.AbilityBuilderDivineStrike)
             {
                 //Reset, because earlier blast staff kills would count into it otherwise.
                 RescueStrikeUnitsKilled[u] = 0;
@@ -1006,7 +1006,7 @@ namespace War3Map.Template.Source
                 e = AddSpecialEffect(Models.WispExplode, x, y);
                 BlzSetSpecialEffectScale(e, 2.2f);
                 DestroyEffect(e);
-                Explosion.rescueStrike(u, 50000, x, y, 800);
+                Explosion.divineStrike(u, 50000, x, y, 800);
                 General.InvokeDelayed(() =>
                 {
                     e = AddSpecialEffect(Models.WispExplode, x, y);

@@ -51,7 +51,7 @@ namespace War3Map.Template.Source
             {
                 if (PlayerInfo.Players[i].Involved && PlayerInfo.Players[i].BlzBuilder != null)
                 {
-                    if (GetUnitAbilityLevel(PlayerInfo.Players[i].BlzBuilder, ID.AbilityBuilderRescueStrike) > 0)
+                    if (GetUnitAbilityLevel(PlayerInfo.Players[i].BlzBuilder, ID.AbilityBuilderDivineStrike) > 0)
                     {
                         if (i < 3)
                         {

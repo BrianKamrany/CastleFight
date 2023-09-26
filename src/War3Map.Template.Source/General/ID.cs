@@ -169,7 +169,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityMonsoon = FourCC("A0E3");
         static public readonly int Linker = FourCC("h063");
         static public readonly int AbilityBuilderBlink = FourCC("A001");
-        static public readonly int AbilityBuilderRescueStrike = FourCC("A005");
+        static public readonly int AbilityBuilderDivineStrike = FourCC("A005");
         static public readonly int ShrineOfJustice = FourCC("h059");
         static public readonly int CityOfMagic = FourCC("h00Z");
         static public readonly int Sorceress = FourCC("h07B");

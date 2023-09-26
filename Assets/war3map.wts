@@ -4218,9 +4218,9 @@ STRING 719
 }
 
 STRING 720
-// Units: h04X (RescueDummy), Name (Name)
+// Units: h04X (DivineDummy), Name (Name)
 {
-RescueDummy
+DivineDummy
 }
 
 STRING 721
@@ -9657,25 +9657,25 @@ NAT: Dryad (natures touch)
 }
 
 STRING 1640
-// Abilities: A005 (Rescue Strike), Hotkey (Hotkey - Normal)
+// Abilities: A005 (Divine Strike), Hotkey (Hotkey - Normal)
 {
 V
 }
 
 STRING 1641
-// Abilities: A005 (Rescue Strike), Name (Name)
+// Abilities: A005 (Divine Strike), Name (Name)
 {
-Rescue Strike
+Divine Strike
 }
 
 STRING 1642
-// Abilities: A005 (Rescue Strike), Tip (Tooltip - Normal)
+// Abilities: A005 (Divine Strike), Tip (Tooltip - Normal)
 {
-Rescue Strike [|cffffcc00V|r]
+Divine Strike [|cffffcc00V|r]
 }
 
 STRING 1643
-// Abilities: A005 (Rescue Strike), Ubertip (Tooltip - Normal - Extended)
+// Abilities: A005 (Divine Strike), Ubertip (Tooltip - Normal - Extended)
 {
 Kills all enemies in the target area and reveals stealthed enemies in a larger area.|n|n |cffFF0000WARNING: You can use this spell only once per round. Use it wisely, it decides most matches!|r
 }
@@ -10299,9 +10299,9 @@ DoubleDamageAura
 }
 
 STRING 1749
-// Abilities: A06E (Rescue Strike Effect), Name (Name)
+// Abilities: A06E (Divine Strike Effect), Name (Name)
 {
-Rescue Strike Effect
+Divine Strike Effect
 }
 
 STRING 1750

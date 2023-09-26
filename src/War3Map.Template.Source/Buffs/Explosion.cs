@@ -52,7 +52,7 @@ namespace War3Map.Template.Source
                 DestroyEffect(e2);
             }
         }
-        public static void rescueStrike(unit damager, float damage, float PosX, float PosY, float range)
+        public static void divineStrike(unit damager, float damage, float PosX, float PosY, float range)
         {
             player damagerPlayer = GetOwningPlayer(damager);
             location l = Location(PosX, PosY);
