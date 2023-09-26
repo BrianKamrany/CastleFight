@@ -81,7 +81,7 @@ namespace War3Map.Template.Source
             BattleEnded = true;
             General.MsgAll("Draw! This round has no winner.");
             DisableTrigger(trgCastleDeath);
-            CinematicFadeBJ(bj_CINEFADETYPE_FADEOUT, 2.5f, "ReplaceableTextures\\CameraMasks\\Black_mask.blp", 255f, 255f, 255f, 0f);
+            CinematicFadeBJ(bj_CINEFADETYPE_FADEOUT, 3f, "ReplaceableTextures\\CameraMasks\\Black_mask.blp", 255f, 255f, 255f, 0f);
             Board.UpdateVictoryDisplay(VictoriesEast, VictoriesWest);
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
@@ -92,12 +92,12 @@ namespace War3Map.Template.Source
             General.InvokeDelayed(() =>
             {
                 CleanUpLastRound();
-            }, 1f);
+            }, 2f);
             General.InvokeDelayed(() =>
             {
                 CinematicFadeBJ(bj_CINEFADETYPE_FADEIN, 0.5f, "ReplaceableTextures\\CameraMasks\\Black_mask.blp", 255f, 255f, 255f, 0f);
                 StartNextRound();
-            }, 4f);
+            }, 5f);
         }
 
         public void OnCastleDeath()
@@ -167,19 +167,23 @@ namespace War3Map.Template.Source
                 General.InvokeDelayed(() =>
                 {
                     CleanUpLastRound();
-                }, 2.5f);
+                }, 2f);
                 General.InvokeDelayed(() =>
                 {
                     CinematicFadeBJ(bj_CINEFADETYPE_FADEIN, 0.5f, "ReplaceableTextures\\CameraMasks\\Black_mask.blp", 255f, 255f, 255f, 0f);
                     StartNextRound();
-                }, 3.1f);
+                }, 5f);
             }
             else
             {
                 General.InvokeDelayed(() =>
                 {
                     CleanUpLastRound();
-                }, 3.1f);
+                }, 2f);
+                General.InvokeDelayed(() =>
+                {
+                    CleanUpLastRound();
+                }, 5f);
             }
         }
 
