@@ -711,7 +711,7 @@ namespace War3Map.Template.Source
                     RescueStrikeUnitsKilled.TryGetValue(u, out killCount);
                     player p = GetOwningPlayer(u);
                     PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
-                    General.MsgAll(pInfo.PlayerColor + pInfo.Name + "|r killed |cffffcc00" + killCount + "|r units with his rescue strike.");
+                    General.MsgAll(pInfo.PlayerColor + pInfo.Name + "|r killed |cffffcc00" + killCount + "|r units with his divine strike.");
                     Board.UpdateRescueStrikeDisplay();
                 }, 1f);
             }
