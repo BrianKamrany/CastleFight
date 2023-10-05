@@ -524,10 +524,10 @@ namespace War3Map.Template.Source
             { FourCC("I004"),1500 },//Cheese
             { FourCC("I009"),500 },//Repair
             { FourCC("I005"),150 },//Scroll
-            { FourCC("I00A"),600 },//Horn
-            { FourCC("I003"),600 },//Drum
+            { FourCC("I00A"),650 },//Horn
+            { FourCC("I003"),650 },//Drum
             { FourCC("I001"),150 }, //Staff
-            { FourCC("I00E"),600 } //Unholy Artifact
+            { FourCC("I00E"),650 } //Unholy Artifact
         };
 
         static public readonly List<int> BloodFiendVariantsUnique = new List<int>() { FourCC("n00M"), FourCC("n00R"), FourCC("n00N"), FourCC("n00Q"), FourCC("n00O"), FourCC("n00P") };
