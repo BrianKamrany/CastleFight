@@ -804,6 +804,8 @@ namespace War3Map.Template.Source
             General.MsgAll("May the battle begin!");
             BattleActive = true;
 
+            CustomMultiboard.CreateBoard();
+
             Board.NewRound();
             Board.UpdateVictoryDisplay(VictoriesEast, VictoriesWest);
             Board.UpdateRescueStrikeDisplay();
