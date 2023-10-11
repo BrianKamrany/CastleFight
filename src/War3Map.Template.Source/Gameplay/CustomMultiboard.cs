@@ -11,74 +11,214 @@ namespace War3Map.Template.Source
     class CustomMultiboard
     {
         protected static multiboard multiboard;
+        protected static timer secondTimer;
+        protected static multiboarditem roundTimer;
+        protected static int timeRoundStarted;
+        protected static multiboarditem westStrikes;
+        protected static multiboarditem eastStrikes;
+        protected static multiboarditem westIncome;
+        protected static multiboarditem eastIncome;
+        protected static multiboarditem westWins;
+        protected static multiboarditem eastWins;
+        protected static List<multiboarditem> secondPlayerResources;
+        protected static List<multiboarditem> thirdPlayerResources;
 
-        public static void CreateBoard()
+        public static void NewRound()
         {
+            if (multiboard != null)
+                DestroyMultiboard(multiboard);
+
             multiboard = CreateMultiboard();
 
-            //MultiboardSetTitleText(multiboard, "|cFFffff80" + "Ultimate Races - " + "|r" + "|cFFffe600" + "2" + "|r" + "|cFFffff80" + " wins" + "|r");
-            MultiboardSetTitleText(multiboard, "Ultimate Races - " + "|cFFffe600" + "2" + "|r" + " wins");
-            MultiboardSetTitleTextColor(multiboard, 255, 255, 128, 1);
-            MultiboardSetRowCount(multiboard, 3);
-            MultiboardSetColumnCount(multiboard, 4);
-            MultiboardSetItemsStyle(multiboard, true, false);
+            if (secondTimer != null)
+                DestroyTimer(secondTimer);
 
-            for (int i = 0; i < 3; i++)
+            secondTimer = CreateTimer();
+            TimerStart(secondTimer, 0.5f, true, OnSecondTimer);
+            timeRoundStarted = (int) Math.Ceiling(General.GetGameTime());
+
+            initializeBoard();
+            MultiboardDisplay(multiboard, true);
+        }
+
+        public static void UpdateTitle()
+        {
+            MultiboardSetTitleText(multiboard, generateTitle());
+            Restore();
+        }
+        //
+        public static void OnSecondTimer()
+        {
+            int timeNow = (int) Math.Ceiling(General.GetGameTime());
+            int elapsedTime = timeNow - timeRoundStarted;
+            int seconds = elapsedTime % 60;
+            string secondsString = (seconds < 10) ? ("0" + seconds) : ("" + seconds);
+            MultiboardSetItemValue(roundTimer, (elapsedTime / 60) + ":" + secondsString);
+
+            player localplayer = GetLocalPlayer();
+            int localpid = GetPlayerId(localplayer);
+            int offset = 0;
+            if (localpid >= 3)
             {
-                for (int j = 0; j < 4; j++)
+                offset += 3;
+            }
+            PlayerInfo player2 = PlayerInfo.Players[1 + offset];
+            MultiboardSetItemValueColor(secondPlayerResources[0], player2.PlayerColorR, player2.PlayerColorG, player2.PlayerColorB, 1);
+            MultiboardSetItemValue(secondPlayerResources[0], player2.Name);
+            MultiboardSetItemValue(secondPlayerResources[1], GetPlayerState(player2.BlzPlayer, PLAYER_STATE_RESOURCE_GOLD) + "");
+            MultiboardSetItemValue(secondPlayerResources[2], GetPlayerState(player2.BlzPlayer, PLAYER_STATE_RESOURCE_LUMBER) + "");
+            MultiboardSetItemValue(secondPlayerResources[3], GetPlayerState(player2.BlzPlayer, PLAYER_STATE_RESOURCE_FOOD_USED) + "");
+
+            PlayerInfo player3 = PlayerInfo.Players[2 + offset];
+            MultiboardSetItemValueColor(thirdPlayerResources[0], player3.PlayerColorR, player3.PlayerColorG, player3.PlayerColorB, 1);
+            MultiboardSetItemValue(thirdPlayerResources[0], player3.Name);
+            MultiboardSetItemValue(thirdPlayerResources[1], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_GOLD) + "");
+            MultiboardSetItemValue(thirdPlayerResources[2], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_LUMBER) + "");
+            MultiboardSetItemValue(thirdPlayerResources[3], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_FOOD_USED) + "");
+        }
+
+        public static void UpdateRescueStrikeDisplay()
+        {
+            int westStrikesCounter = 0;
+            int eastStrikesCounter = 0;
+            for (int i = 0; i < PlayerInfo.NumPlayers; i++)
+            {
+                if (PlayerInfo.Players[i].Involved && PlayerInfo.Players[i].BlzBuilder != null)
                 {
-                    multiboarditem item = MultiboardGetItem(multiboard, i, j);
-                    MultiboardSetItemWidth(item, 0.05f);
+                    if (GetUnitAbilityLevel(PlayerInfo.Players[i].BlzBuilder, ID.AbilityBuilderDivineStrike) > 0)
+                    {
+                        if (PlayerInfo.Players[i].TeamWest)
+                            westStrikesCounter++;
+                        else
+                            eastStrikesCounter++;
+                    }
+                }
+            }
+            MultiboardSetItemValue(westStrikes, westStrikesCounter + "");
+            MultiboardSetItemValue(eastStrikes, eastStrikesCounter + "");
+        }
+
+        public static void updateIncomeDisplay(int incomeWest, int incomeEast)
+        {
+            MultiboardSetItemValue(westIncome, incomeWest + "");
+            MultiboardSetItemValue(eastIncome, incomeEast + "");
+        }
+
+        public static void UpdateVictoryDisplay(int VictoriesWest, int VictoriesEast)
+        {
+            MultiboardSetItemValue(westWins, VictoriesWest + "");
+            MultiboardSetItemValue(eastWins, VictoriesEast + "");
+        }
+
+        private static List<multiboarditem> initializePlayerResources(int row, float width, float endWidth)
+        {
+            List < multiboarditem > resources = new List<multiboarditem>();
+
+            //PlayerInfo playerInfo = PlayerInfo.Players[i + 1];
+
+            MultiboardSetItemWidth(MultiboardGetItem(multiboard, row, 0), width);
+            MultiboardSetItemWidth(MultiboardGetItem(multiboard, row, 1), width);
+            MultiboardSetItemWidth(MultiboardGetItem(multiboard, row, 2), width);
+            MultiboardSetItemWidth(MultiboardGetItem(multiboard, row, 3), endWidth);
+
+            //MultiboardSetItemValueColor(MultiboardGetItem(multiboard, row, 0), playerInfo.PlayerColorR, playerInfo.PlayerColorG, playerInfo.PlayerColorB, 1);
+            //MultiboardSetItemValue(MultiboardGetItem(multiboard, row, 0), playerInfo.Name);
+            MultiboardSetItemIcon(MultiboardGetItem(multiboard, row, 1), @"UI\Feedback\Resources\ResourceGold.blp");
+            //MultiboardSetItemValue(MultiboardGetItem(multiboard, row, 1), "1247");
+            MultiboardSetItemStyle(MultiboardGetItem(multiboard, row, 1), true, true);
+            MultiboardSetItemIcon(MultiboardGetItem(multiboard, row, 2), @"UI\Feedback\Resources\ResourceLumber.blp");
+            //MultiboardSetItemValue(MultiboardGetItem(multiboard, row, 2), "1405");
+            MultiboardSetItemStyle(MultiboardGetItem(multiboard, row, 2), true, true);
+            MultiboardSetItemIcon(MultiboardGetItem(multiboard, row, 3), @"UI\Feedback\Resources\ResourceManaStone.blp");
+            //MultiboardSetItemValue(MultiboardGetItem(multiboard, row, 3), "0");
+            MultiboardSetItemStyle(MultiboardGetItem(multiboard, row, 3), true, true);
+
+            resources.Add(MultiboardGetItem(multiboard, row, 0));
+            resources.Add(MultiboardGetItem(multiboard, row, 1));
+            resources.Add(MultiboardGetItem(multiboard, row, 2));
+            resources.Add(MultiboardGetItem(multiboard, row, 3));
+
+            return resources;
+        }
+
+        public static void Restore()
+        {
+            General.InvokeDelayed(() =>
+            {
+                if (multiboard != null)
+                {
+                    MultiboardDisplay(multiboard, false);
+                    MultiboardDisplay(multiboard, true);
+                }
+            }, 0.1f);
+        }
+
+        private static void initializeBoard()
+        {
+            MultiboardSetTitleTextColor(multiboard, 255, 255, 128, 1);
+            MultiboardSetTitleText(multiboard, generateTitle());
+
+            MultiboardSetItemsStyle(multiboard, true, false);
+            int rows = 3;
+            int cols = 4;
+            float width = 0.05f;
+            float endWidth = 0.03f;
+            MultiboardSetRowCount(multiboard, rows);
+            MultiboardSetColumnCount(multiboard, cols);
+            for (int i = 0; i < rows; i++)
+            {
+                for (int j = 0; j < cols; j++)
+                {
+                    MultiboardSetItemWidth(MultiboardGetItem(multiboard, i, j), width);
                 }
             }
 
-            MultiboardSetItemValue(MultiboardGetItem(multiboard, 0, 0), "15:48");
-            MultiboardSetItemValueColor(MultiboardGetItem(multiboard, 0, 0), 255, 230, 0, 1);
+            roundTimer = MultiboardGetItem(multiboard, 0, 0);
+            MultiboardSetItemValueColor(roundTimer, 255, 230, 0, 1);
+            MultiboardSetItemValue(roundTimer, "0:00");
             MultiboardSetItemValue(MultiboardGetItem(multiboard, 0, 1), "Strikes");
             MultiboardSetItemValue(MultiboardGetItem(multiboard, 0, 2), "Income");
-            MultiboardSetItemValue(MultiboardGetItem(multiboard, 0, 3), "Wins");
+            MultiboardSetItemWidth(MultiboardGetItem(multiboard, 0, 3), endWidth);
             MultiboardSetItemValueColor(MultiboardGetItem(multiboard, 0, 3), 255, 255, 128, 1);
-            MultiboardSetItemWidth(MultiboardGetItem(multiboard, 0, 3), 0.03f);
+            MultiboardSetItemValue(MultiboardGetItem(multiboard, 0, 3), "Wins");
 
-            MultiboardSetItemValue(MultiboardGetItem(multiboard, 1, 0), "West");
             MultiboardSetItemValueColor(MultiboardGetItem(multiboard, 1, 0), 255, 0, 0, 1);
-            MultiboardSetItemValue(MultiboardGetItem(multiboard, 1, 1), "3");
-            MultiboardSetItemValue(MultiboardGetItem(multiboard, 1, 2), "127");
-            MultiboardSetItemValue(MultiboardGetItem(multiboard, 1, 3), "1");
+            MultiboardSetItemValue(MultiboardGetItem(multiboard, 1, 0), "West");
+            westStrikes = MultiboardGetItem(multiboard, 1, 1);
+            westIncome = MultiboardGetItem(multiboard, 1, 2);
+            MultiboardSetItemValue(westIncome, "15");
+            MultiboardSetItemWidth(MultiboardGetItem(multiboard, 1, 3), endWidth);
             MultiboardSetItemValueColor(MultiboardGetItem(multiboard, 1, 3), 255, 230, 0, 1);
-            MultiboardSetItemWidth(MultiboardGetItem(multiboard, 1, 3), 0.03f);
+            westWins = MultiboardGetItem(multiboard, 1, 3);
 
-            MultiboardSetItemValue(MultiboardGetItem(multiboard, 2, 0), "East");
             MultiboardSetItemValueColor(MultiboardGetItem(multiboard, 2, 0), 0, 255, 0, 1);
-            MultiboardSetItemValue(MultiboardGetItem(multiboard, 2, 1), "0");
-            MultiboardSetItemValue(MultiboardGetItem(multiboard, 2, 2), "57");
-            MultiboardSetItemValue(MultiboardGetItem(multiboard, 2, 3), "0");
+            MultiboardSetItemValue(MultiboardGetItem(multiboard, 2, 0), "East");
+            eastStrikes = MultiboardGetItem(multiboard, 2, 1);
+            eastIncome = MultiboardGetItem(multiboard, 2, 2);
+            MultiboardSetItemValue(eastIncome, "15");
+            MultiboardSetItemWidth(MultiboardGetItem(multiboard, 2, 3), endWidth);
             MultiboardSetItemValueColor(MultiboardGetItem(multiboard, 2, 3), 255, 230, 0, 1);
-            MultiboardSetItemWidth(MultiboardGetItem(multiboard, 2, 3), 0.03f);
+            eastWins = MultiboardGetItem(multiboard, 2, 3);
 
-            for (int i = 0; i < 2; i++)
-            {
-                MultiboardSetRowCount(multiboard, MultiboardGetRowCount(multiboard) + 1);
-                int row = 3 + i;
-                PlayerInfo playerInfo = PlayerInfo.Players[i + 1];
-                MultiboardSetItemValue(MultiboardGetItem(multiboard, row, 0), playerInfo.Name);
-                MultiboardSetItemValueColor(MultiboardGetItem(multiboard, row, 0), playerInfo.PlayerColorR, playerInfo.PlayerColorG, playerInfo.PlayerColorB, 1);
-                MultiboardSetItemWidth(MultiboardGetItem(multiboard, row, 0), 0.05f);
-                MultiboardSetItemValue(MultiboardGetItem(multiboard, row, 1), "1247");
-                MultiboardSetItemIcon(MultiboardGetItem(multiboard, row, 1), @"UI\Feedback\Resources\ResourceGold.blp");
-                MultiboardSetItemStyle(MultiboardGetItem(multiboard, row, 1), true, true);
-                MultiboardSetItemWidth(MultiboardGetItem(multiboard, row, 1), 0.05f);
-                MultiboardSetItemValue(MultiboardGetItem(multiboard, row, 2), "1405");
-                MultiboardSetItemIcon(MultiboardGetItem(multiboard, row, 2), @"UI\Feedback\Resources\ResourceLumber.blp");
-                MultiboardSetItemStyle(MultiboardGetItem(multiboard, row, 2), true, true);
-                MultiboardSetItemWidth(MultiboardGetItem(multiboard, row, 2), 0.05f);
-                MultiboardSetItemValue(MultiboardGetItem(multiboard, row, 3), "0");
-                MultiboardSetItemIcon(MultiboardGetItem(multiboard, row, 3), @"UI\Feedback\Resources\ResourceManaStone.blp");
-                MultiboardSetItemStyle(MultiboardGetItem(multiboard, row, 3), true, true);
-                MultiboardSetItemWidth(MultiboardGetItem(multiboard, row, 3), 0.03f);
-            }
+            MultiboardSetRowCount(multiboard, MultiboardGetRowCount(multiboard) + 1);
+            secondPlayerResources = initializePlayerResources(3, width, endWidth);
+            MultiboardSetRowCount(multiboard, MultiboardGetRowCount(multiboard) + 1);
+            thirdPlayerResources = initializePlayerResources(4, width, endWidth);
+        }
 
-            MultiboardDisplay(multiboard, true);
+        private static string generateTitle()
+        {
+            String title = "";
+
+            if (Modes.AllUlti)
+                title += "Ultimate Builders - ";
+            else if (Modes.RandomRaces)
+                title += "Random Races - ";
+            else
+                title += "Pick Races - ";
+
+            title += "|cFFffe600" + Modes.NumRounds + "|r" + ((Modes.NumRounds != 1) ? " wins" : " win");
+            return title;
         }
     }
 }

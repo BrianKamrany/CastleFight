@@ -63,7 +63,7 @@ namespace War3Map.Template.Source
                         UnitAddAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
                     }
                     pInfo.UpdateAllyControl(true);
-                    Board.Restore();
+                    CustomMultiboard.Restore();
                 }
             }
             else if (s == "-sync")

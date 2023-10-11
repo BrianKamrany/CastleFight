@@ -9,7 +9,7 @@ namespace War3Map.Template.Source
 {
     class Board
     {
-        
+
         static protected multiboard mb = null;
         static protected timer SecondTimer = null;
         static protected int TimeElapsed = 0;
@@ -24,26 +24,26 @@ namespace War3Map.Template.Source
         static protected multiboarditem iPlWood2 = null;
         static protected string RSStringWest = "";
         static protected string RSStringEast = "";
-        
+
         static public void NewRound()
-        {}
+        { }//
 
         static public void UpdateVictoryDisplay(int VictoriesEast, int VictoriesWest)
-        {}
-        
+        { }//
+
         static public void UpdateRescueStrikeDisplay()
-        {}
+        { }//
 
         static public void Restore()
-        {}
-        
+        { }//
+
         static public void OnSecondTimer()
-        {}
+        { }//ally resources
 
         static public void UpdateTitle()
-        {}
+        { }//
 
         static public void CreateBoard()
-        {}
+        { }//
     }
 }

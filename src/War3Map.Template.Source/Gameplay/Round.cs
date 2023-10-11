@@ -82,7 +82,7 @@ namespace War3Map.Template.Source
             General.MsgAll("Draw! This round has no winner.");
             DisableTrigger(trgCastleDeath);
             CinematicFadeBJ(bj_CINEFADETYPE_FADEOUT, 3f, "ReplaceableTextures\\CameraMasks\\Black_mask.blp", 255f, 255f, 255f, 0f);
-            Board.UpdateVictoryDisplay(VictoriesEast, VictoriesWest);
+            CustomMultiboard.UpdateVictoryDisplay(VictoriesWest, VictoriesEast);
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
                 fogmodifier temp = CreateFogModifierRect(PlayerInfo.Players[i].BlzPlayer, FOG_OF_WAR_VISIBLE, General.WholeMapRect, true, true);
@@ -155,7 +155,7 @@ namespace War3Map.Template.Source
             }
             DisableTrigger(trgCastleDeath);
             CinematicFadeBJ(bj_CINEFADETYPE_FADEOUT, 2.5f, "ReplaceableTextures\\CameraMasks\\Black_mask.blp", 255f, 255f, 255f, 0f);
-            Board.UpdateVictoryDisplay(VictoriesEast, VictoriesWest);
+            CustomMultiboard.UpdateVictoryDisplay(VictoriesWest, VictoriesEast);
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
                 fogmodifier temp = CreateFogModifierRect(PlayerInfo.Players[i].BlzPlayer, FOG_OF_WAR_VISIBLE, General.WholeMapRect, true, true);
@@ -804,12 +804,12 @@ namespace War3Map.Template.Source
             General.MsgAll("May the battle begin!");
             BattleActive = true;
 
-            CustomMultiboard.CreateBoard();
+            //CustomMultiboard.CreateBoard();
 
-            Board.NewRound();
-            Board.UpdateVictoryDisplay(VictoriesEast, VictoriesWest);
-            Board.UpdateRescueStrikeDisplay();
-            Board.Restore(); //Just in case it was missing for some reason...
+            CustomMultiboard.NewRound();
+            CustomMultiboard.UpdateVictoryDisplay(VictoriesWest, VictoriesEast);
+            CustomMultiboard.UpdateRescueStrikeDisplay();
+            CustomMultiboard.Restore(); //Just in case it was missing for some reason...
         }
 
         protected void Income()
@@ -854,7 +854,7 @@ namespace War3Map.Template.Source
                             UnitAddAbility(PlayerInfo.Players[i].BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
                         }
                         PlayerInfo.Players[i].UpdateAllyControl(true);
-                        Board.Restore();
+                        CustomMultiboard.Restore();
                     }
                 }
             }
@@ -942,7 +942,7 @@ namespace War3Map.Template.Source
             {
                 General.MsgAll("Number of victories required increased to |cffffcc00" + Modes.NumRounds + "|r", 7f);
             }
-            Board.UpdateTitle();
+            CustomMultiboard.UpdateTitle();
         }
 
         public void UpdateIncomeText()
@@ -975,6 +975,7 @@ namespace War3Map.Template.Source
                     }
                 }
             }
+            CustomMultiboard.updateIncomeDisplay(avgWest, avgEast);
             if (playersWest > 0)
             {
                 avgWest /= playersWest;
@@ -985,6 +986,7 @@ namespace War3Map.Template.Source
             }
             string s = "Avg. inc. West: |cffffcc00" + avgWest + "|r   East: |cffffcc00" + avgEast + "|r|nr%";
             SetTextTagText(IncomeTexttag, s, 0.0276f);
+
         }
 
         public void CleanupUltiInfo()

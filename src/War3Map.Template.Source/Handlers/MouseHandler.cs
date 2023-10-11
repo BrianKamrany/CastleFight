@@ -34,7 +34,7 @@ namespace War3Map.Template.Source
                         UnitRemoveAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
                     }
                     pInfo.UpdateAllyControl(false);
-                    Board.Restore();
+                    CustomMultiboard.Restore();
                 }
             }
             pInfo.LastClickGameTime = gameTime;

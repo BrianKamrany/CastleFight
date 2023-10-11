@@ -33,7 +33,7 @@ namespace War3Map.Template.Source
                 }
             }
             PlayerInfo.UpdateNumActivePlayers();
-            Board.Restore();
+            CustomMultiboard.Restore();
         }
 
         public string leaverRed(string text)
