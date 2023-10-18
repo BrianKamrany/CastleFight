@@ -62,7 +62,7 @@ namespace War3Map.Template.Source
             }
             if (NumRaceBans > 0) s += "|cffffcc00" + NumRaceBans + "|r race bans|n";
             if (UniqueRaces) s += "Unique races|n";
-            if (Statues) s += "Sacrificial statues|n";
+            //if (Statues) s += "Sacrificial statues|n";
             if (!NoArtillery) s += "Artillery|n";
             if (TimeLimit < 10000) s += "Time limit: |cffFF0303" + ((int)TimeLimit) / 60 + "|r minutes|n";
             s += "Starting resources: |cffffcc00" + StartGold + "|r / |c0000c850" + StartLumber + "|r|n";
@@ -91,7 +91,7 @@ namespace War3Map.Template.Source
             if (NumRaceBans > 0) s += " ban" + NumRaceBans;
             if (UniqueRaces) s += " ur";
             if (!NoArtillery) s += " artillery";
-            if (Statues) s += " statues";
+            //if (Statues) s += " statues";
             if (!KnownUlti) s += " hu";
             if (TimeLimit < 10000) s += " gld" + ((int)TimeLimit) / 60;
             return s;
@@ -162,12 +162,12 @@ namespace War3Map.Template.Source
                     NoTreasureBox = false;
                     AnyModesEntered = true;
                 }
-                else if (tokens[i] == "statues")
+                /*else if (tokens[i] == "statues")
                 {
                     General.MsgAll("Mode: " + col + "Sacrificial statues|r");
                     Statues = true;
                     AnyModesEntered = true;
-                }
+                }*/
                 else if (tokens[i] == "hu")
                 {
                     General.MsgAll("Mode: " + col + "Enemy ultimate builder structures hidden|r");

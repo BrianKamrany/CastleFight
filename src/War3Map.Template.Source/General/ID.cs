@@ -440,7 +440,6 @@ namespace War3Map.Template.Source
         static public readonly int BuffSummonedUnit = FourCC("BFig");
         static public readonly int AbilityImpaleTargetDummy = FourCC("A0GP");
         static public readonly int Upgrade15MinRoundTime = FourCC("R000");
-        static public readonly int UpgradeSacrificialStatues = FourCC("R001");
         static public readonly int ItemCheese = FourCC("I004");
         static public readonly int ItemDmg2x = FourCC("I008");
         static public readonly int ItemDmg4x = FourCC("I007");
@@ -457,7 +456,9 @@ namespace War3Map.Template.Source
         static public readonly int RepairGoblin = FourCC("n01U");
         static public readonly int SparePartHeap = FourCC("h069");
         static public readonly int AbilityHealPrayer = FourCC("A0I0");
+
         static public readonly int SacrificialStatue = FourCC("h077");
+        static public readonly int UpgradeSacrificialStatues = FourCC("R001");
         static public readonly int[] AbilitiesSacrifice = { FourCC("A0GR"), FourCC("A0GS"), FourCC("A0GT"), FourCC("A0GU"), FourCC("A0GV"), FourCC("A0H8") };
         static public readonly string[] TextsSacrifice = {
             "My fury shall make the weaklings of the _ tremble in fear!",

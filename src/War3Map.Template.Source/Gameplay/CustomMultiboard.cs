@@ -94,8 +94,9 @@ namespace War3Map.Template.Source
                     }
                 }
             }
-            MultiboardSetItemValue(westStrikes, westStrikesCounter + "");
-            MultiboardSetItemValue(eastStrikes, eastStrikesCounter + "");
+
+            MultiboardSetItemValue(westStrikes, westStrikesCounter != 0 ? westStrikesCounter + "" : "|cFFff00000|r");
+            MultiboardSetItemValue(eastStrikes, eastStrikesCounter != 0 ? eastStrikesCounter + "" : "|cFFff00000|r");
         }
 
         public static void updateIncomeDisplay(int incomeWest, int incomeEast)
