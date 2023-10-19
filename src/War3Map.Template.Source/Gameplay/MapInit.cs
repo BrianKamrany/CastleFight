@@ -95,7 +95,7 @@ namespace War3Map.Template.Source
         {
             SetMapFlag(MAP_LOCK_RESOURCE_TRADING, true);
             SetGameSpeed(MAP_SPEED_FASTEST);
-            EnableMinimapFilterButtons(false, false);
+            EnableMinimapFilterButtons(true, true);
             SetCreepCampFilterState(false);
             SetTimeOfDay(12);
             SuspendTimeOfDay(true);
