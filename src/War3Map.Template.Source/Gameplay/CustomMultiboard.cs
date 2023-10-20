@@ -57,25 +57,70 @@ namespace War3Map.Template.Source
 
             player localplayer = GetLocalPlayer();
             int localpid = GetPlayerId(localplayer);
-            int offset = 0;
+            /*int offset = 0;
             if (localpid >= 3)
             {
                 offset += 3;
-            }
-            PlayerInfo player2 = PlayerInfo.Players[1 + offset];
-            MultiboardSetItemValueColor(secondPlayerResources[0], player2.PlayerColorR, player2.PlayerColorG, player2.PlayerColorB, 1);
-            MultiboardSetItemValue(secondPlayerResources[0], player2.Name);
-            MultiboardSetItemValue(secondPlayerResources[1], GetPlayerState(player2.BlzPlayer, PLAYER_STATE_RESOURCE_GOLD) + "");
-            MultiboardSetItemValue(secondPlayerResources[2], GetPlayerState(player2.BlzPlayer, PLAYER_STATE_RESOURCE_LUMBER) + "");
-            MultiboardSetItemValue(secondPlayerResources[3], GetPlayerState(player2.BlzPlayer, PLAYER_STATE_RESOURCE_FOOD_USED) + "");
+            }*/
+            int[] others = getOtherPlayers(localpid);
 
-            PlayerInfo player3 = PlayerInfo.Players[2 + offset];
-            MultiboardSetItemValueColor(thirdPlayerResources[0], player3.PlayerColorR, player3.PlayerColorG, player3.PlayerColorB, 1);
-            MultiboardSetItemValue(thirdPlayerResources[0], player3.Name);
-            MultiboardSetItemValue(thirdPlayerResources[1], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_GOLD) + "");
-            MultiboardSetItemValue(thirdPlayerResources[2], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_LUMBER) + "");
-            MultiboardSetItemValue(thirdPlayerResources[3], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_FOOD_USED) + "");
+            if (PlayerInfo.NumInvolvedPlayers >= 4)
+            {
+                PlayerInfo player2 = PlayerInfo.Players[others[0]];
+                MultiboardSetItemValueColor(secondPlayerResources[0], player2.PlayerColorR, player2.PlayerColorG, player2.PlayerColorB, 1);
+                MultiboardSetItemValue(secondPlayerResources[0], player2.Name);
+                MultiboardSetItemValue(secondPlayerResources[1], GetPlayerState(player2.BlzPlayer, PLAYER_STATE_RESOURCE_GOLD) + "");
+                MultiboardSetItemValue(secondPlayerResources[2], GetPlayerState(player2.BlzPlayer, PLAYER_STATE_RESOURCE_LUMBER) + "");
+                MultiboardSetItemValue(secondPlayerResources[3], GetPlayerState(player2.BlzPlayer, PLAYER_STATE_RESOURCE_FOOD_USED) + "");
+
+            }
+            if (PlayerInfo.NumInvolvedPlayers == 6)
+            {
+                PlayerInfo player3 = PlayerInfo.Players[others[1]];
+                MultiboardSetItemValueColor(thirdPlayerResources[0], player3.PlayerColorR, player3.PlayerColorG, player3.PlayerColorB, 1);
+                MultiboardSetItemValue(thirdPlayerResources[0], player3.Name);
+                MultiboardSetItemValue(thirdPlayerResources[1], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_GOLD) + "");
+                MultiboardSetItemValue(thirdPlayerResources[2], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_LUMBER) + "");
+                MultiboardSetItemValue(thirdPlayerResources[3], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_FOOD_USED) + "");
+
+            }
             Restore();
+        }
+
+        public static int[] getOtherPlayers(int localpid)
+        {
+            int[] array = new int[2];
+            if (localpid == 0)
+            {
+                array[0] = 1;
+                array[1] = 2;
+            }
+            else if (localpid == 1)
+            {
+                array[0] = 0;
+                array[1] = 2;
+            }
+            else if (localpid == 2)
+            {
+                array[0] = 0;
+                array[1] = 1;
+            }
+            else if (localpid == 3)
+            {
+                array[0] = 4;
+                array[1] = 5;
+            }
+            else if (localpid == 4)
+            {
+                array[0] = 3;
+                array[1] = 5;
+            }
+            else if (localpid == 5)
+            {
+                array[0] = 3;
+                array[1] = 4;
+            }
+            return array;
         }
 
         public static void UpdateRescueStrikeDisplay()
@@ -205,10 +250,16 @@ namespace War3Map.Template.Source
             MultiboardSetItemValueColor(MultiboardGetItem(multiboard, 2, 3), 255, 230, 0, 1);
             eastWins = MultiboardGetItem(multiboard, 2, 3);
 
-            MultiboardSetRowCount(multiboard, MultiboardGetRowCount(multiboard) + 1);
-            secondPlayerResources = initializePlayerResources(3, width, endWidth);
-            MultiboardSetRowCount(multiboard, MultiboardGetRowCount(multiboard) + 1);
-            thirdPlayerResources = initializePlayerResources(4, width, endWidth);
+            if (PlayerInfo.NumInvolvedPlayers >= 4)
+            {
+                MultiboardSetRowCount(multiboard, MultiboardGetRowCount(multiboard) + 1);
+                secondPlayerResources = initializePlayerResources(3, width, endWidth);
+            }
+            if (PlayerInfo.NumInvolvedPlayers == 6)
+            {
+                MultiboardSetRowCount(multiboard, MultiboardGetRowCount(multiboard) + 1);
+                thirdPlayerResources = initializePlayerResources(4, width, endWidth);
+            }
         }
 
         private static string generateTitle()

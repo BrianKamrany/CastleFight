@@ -243,6 +243,10 @@ namespace War3Map.Template.Source
                 {
                     CreateFogModifierRect(PlayerInfo.Players[0].BlzPlayer, FOG_OF_WAR_VISIBLE, General.WholeMapRect, true, true);
 
+                    /*General.Debug("NumPlayers " + PlayerInfo.NumPlayers, 10f);
+                    General.Debug("NumActivePlayers " + PlayerInfo.NumActivePlayers, 10f);
+                    General.Debug("NumInvolvedPlayers " + PlayerInfo.NumInvolvedPlayers, 10f);*/
+
                     //string blzId = s.Remove(0, 3).Trim(); h09P
                     /*for (int i = 0; i < 5; i++)
                     {
