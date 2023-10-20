@@ -616,8 +616,7 @@ namespace War3Map.Template.Source
             }
             else if (idAttacker == ID2.LichKing)
             {
-                
-                if (!IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) && GetRandomInt(0, 99) < 15)
+                if (GetRandomInt(0, 99) < 15 && !IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) && GetUnitAbilityLevel(uVictim, ID.LegendaryAbility) == 0)
                 {
                     location l1 = GetUnitLoc(uAttacker);
                     location l2 = GetUnitLoc(uVictim);
@@ -627,18 +626,8 @@ namespace War3Map.Template.Source
                     lightning ltng = AddLightningEx(LightningCode.ManaBurn, true, GetUnitX(uAttacker), GetUnitY(uAttacker), z1, GetUnitX(uVictim), GetUnitY(uVictim), z2);
                     RemoveLocation(l1);
                     RemoveLocation(l2);
-                    if (GetUnitAbilityLevel(uVictim, ID.LegendaryAbility) == 0)
-                    {
-                        SetUnitLifeBJ(uAttacker, GetUnitStateSwap(UNIT_STATE_LIFE, uAttacker) + GetUnitStateSwap(UNIT_STATE_LIFE, uVictim) * 0.5f);
-                        UnitDamageTarget(uAttacker, uVictim, 99999f, false, true, ATTACK_TYPE_NORMAL, DAMAGE_TYPE_FIRE, WEAPON_TYPE_WHOKNOWS);
-                    }
-                    else
-                    {
-                        float victimLifeBefore = GetUnitStateSwap(UNIT_STATE_LIFE, uVictim);
-                        UnitDamageTarget(uAttacker, uVictim, 2000f, false, true, ATTACK_TYPE_NORMAL, DAMAGE_TYPE_FIRE, WEAPON_TYPE_WHOKNOWS);
-                        float victimLifeAfter = GetUnitStateSwap(UNIT_STATE_LIFE, uVictim);
-                        SetUnitLifeBJ(uAttacker, GetUnitStateSwap(UNIT_STATE_LIFE, uAttacker) + (victimLifeBefore - victimLifeAfter) * 0.5f);
-                    }
+                    SetUnitLifeBJ(uAttacker, GetUnitStateSwap(UNIT_STATE_LIFE, uAttacker) + GetUnitStateSwap(UNIT_STATE_LIFE, uVictim) * 0.5f);
+                    UnitDamageTarget(uAttacker, uVictim, 99999f, false, true, ATTACK_TYPE_NORMAL, DAMAGE_TYPE_FIRE, WEAPON_TYPE_WHOKNOWS);
                     PauseUnit(uAttacker, true);
                     SetUnitAnimation(uAttacker, "spell");
                     QueueUnitAnimation(uAttacker, "stand");
