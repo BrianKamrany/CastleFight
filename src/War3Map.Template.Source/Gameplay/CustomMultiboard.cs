@@ -38,7 +38,7 @@ namespace War3Map.Template.Source
             timeRoundStarted = (int) Math.Ceiling(General.GetGameTime());
 
             initializeBoard();
-            MultiboardDisplay(multiboard, true);
+            Restore();
         }
 
         public static void UpdateTitle()
@@ -46,7 +46,7 @@ namespace War3Map.Template.Source
             MultiboardSetTitleText(multiboard, generateTitle());
             Restore();
         }
-        //
+        
         public static void OnSecondTimer()
         {
             int timeNow = (int) Math.Ceiling(General.GetGameTime());
@@ -75,6 +75,7 @@ namespace War3Map.Template.Source
             MultiboardSetItemValue(thirdPlayerResources[1], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_GOLD) + "");
             MultiboardSetItemValue(thirdPlayerResources[2], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_LUMBER) + "");
             MultiboardSetItemValue(thirdPlayerResources[3], GetPlayerState(player3.BlzPlayer, PLAYER_STATE_RESOURCE_FOOD_USED) + "");
+            Restore();
         }
 
         public static void UpdateRescueStrikeDisplay()
@@ -97,18 +98,21 @@ namespace War3Map.Template.Source
 
             MultiboardSetItemValue(westStrikes, westStrikesCounter != 0 ? westStrikesCounter + "" : "|cFFff00000|r");
             MultiboardSetItemValue(eastStrikes, eastStrikesCounter != 0 ? eastStrikesCounter + "" : "|cFFff00000|r");
+            Restore();
         }
 
         public static void updateIncomeDisplay(int incomeWest, int incomeEast)
         {
             MultiboardSetItemValue(westIncome, incomeWest + "");
             MultiboardSetItemValue(eastIncome, incomeEast + "");
+            Restore();
         }
 
         public static void UpdateVictoryDisplay(int VictoriesWest, int VictoriesEast)
         {
             MultiboardSetItemValue(westWins, VictoriesWest + "");
             MultiboardSetItemValue(eastWins, VictoriesEast + "");
+            Restore();
         }
 
         private static List<multiboarditem> initializePlayerResources(int row, float width, float endWidth)
