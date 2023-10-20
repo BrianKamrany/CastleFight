@@ -227,6 +227,24 @@ namespace War3Map.Template.Source
                         General.MsgAll(col + NumRounds + " rounds.");
                     }
                 }
+
+                else if (tokens[i].StartsWith("um"))
+                {
+                    AnyModesEntered = true;
+                    AllUlti = true;
+                    General.MsgAll("Mode: " + col + "Only ultimate builders|r");
+                    tokens[i] = tokens[i].Remove(0, 2).Trim();
+                    int temp;
+                    if (int.TryParse(tokens[i], out temp) && temp > 0)
+                    {
+                        if (temp > 9)
+                        {
+                            temp = 9;
+                        }
+                        NumRounds = temp;
+                        General.MsgAll(col + NumRounds + " rounds.");
+                    }
+                }
                 else if (tokens[i].StartsWith("ban"))
                 {
                     AnyModesEntered = true;
