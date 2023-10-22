@@ -37,6 +37,8 @@ namespace War3Map.Template.Source
             TimerStart(secondTimer, 0.5f, true, OnSecondTimer);
             timeRoundStarted = (int) Math.Ceiling(General.GetGameTime());
 
+            secondPlayerResources = null;
+            thirdPlayerResources = null;
             initializeBoard();
             Restore();
         }
@@ -57,14 +59,9 @@ namespace War3Map.Template.Source
 
             player localplayer = GetLocalPlayer();
             int localpid = GetPlayerId(localplayer);
-            /*int offset = 0;
-            if (localpid >= 3)
-            {
-                offset += 3;
-            }*/
             int[] others = getOtherPlayers(localpid);
 
-            if (PlayerInfo.NumInvolvedPlayers >= 4)
+            if (PlayerInfo.NumInvolvedPlayers >= 4 && secondPlayerResources != null)
             {
                 PlayerInfo player2 = PlayerInfo.Players[others[0]];
                 MultiboardSetItemValueColor(secondPlayerResources[0], player2.PlayerColorR, player2.PlayerColorG, player2.PlayerColorB, 1);
@@ -74,7 +71,7 @@ namespace War3Map.Template.Source
                 MultiboardSetItemValue(secondPlayerResources[3], GetPlayerState(player2.BlzPlayer, PLAYER_STATE_RESOURCE_FOOD_USED) + "");
 
             }
-            if (PlayerInfo.NumInvolvedPlayers == 6)
+            if (PlayerInfo.NumInvolvedPlayers == 6 && thirdPlayerResources != null)
             {
                 PlayerInfo player3 = PlayerInfo.Players[others[1]];
                 MultiboardSetItemValueColor(thirdPlayerResources[0], player3.PlayerColorR, player3.PlayerColorG, player3.PlayerColorB, 1);
@@ -250,12 +247,14 @@ namespace War3Map.Template.Source
             MultiboardSetItemValueColor(MultiboardGetItem(multiboard, 2, 3), 255, 230, 0, 1);
             eastWins = MultiboardGetItem(multiboard, 2, 3);
 
-            if (PlayerInfo.NumInvolvedPlayers >= 4)
+            player localplayer = GetLocalPlayer();
+            int localpid = GetPlayerId(localplayer);
+            if (PlayerInfo.NumInvolvedPlayers >= 4 && localpid < 6)
             {
                 MultiboardSetRowCount(multiboard, MultiboardGetRowCount(multiboard) + 1);
                 secondPlayerResources = initializePlayerResources(3, width, endWidth);
             }
-            if (PlayerInfo.NumInvolvedPlayers == 6)
+            if (PlayerInfo.NumInvolvedPlayers == 6 && localpid < 6)
             {
                 MultiboardSetRowCount(multiboard, MultiboardGetRowCount(multiboard) + 1);
                 thirdPlayerResources = initializePlayerResources(4, width, endWidth);
