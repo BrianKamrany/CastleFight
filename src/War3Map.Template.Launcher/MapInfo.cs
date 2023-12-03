@@ -15,7 +15,7 @@ namespace War3Map.Template.Launcher
     internal static class Info
     {
         public const string MapName = "Castle Fight X";
-        public const string MapVersion = "v0.8.4";
+        public const string MapVersion = "v0.9.0";
 
         public static MapInfo GetMapInfo()
         {
