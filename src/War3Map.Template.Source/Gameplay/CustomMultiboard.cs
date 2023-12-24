@@ -122,7 +122,7 @@ namespace War3Map.Template.Source
 
         public static void UpdateRescueStrikeDisplay()
         {
-            int westStrikesCounter = 0;
+            /*int westStrikesCounter = 0;
             int eastStrikesCounter = 0;
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
@@ -136,7 +136,7 @@ namespace War3Map.Template.Source
                             eastStrikesCounter++;
                     }
                 }
-            }
+            }*/
 
             string RSStringEast = "";
             string RSStringWest = "";
@@ -158,8 +158,8 @@ namespace War3Map.Template.Source
                 }
             }
 
-            MultiboardSetItemValue(westStrikes, westStrikesCounter != 0 ? RSStringWest + " (" + westStrikesCounter + ")" : "");
-            MultiboardSetItemValue(eastStrikes, eastStrikesCounter != 0 ? RSStringEast + " (" + eastStrikesCounter + ")" : ""); //|cFFff00000|r
+            MultiboardSetItemValue(westStrikes, RSStringWest);
+            MultiboardSetItemValue(eastStrikes, RSStringEast);
             Restore();
         }
 
