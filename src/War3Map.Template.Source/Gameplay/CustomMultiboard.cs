@@ -138,8 +138,28 @@ namespace War3Map.Template.Source
                 }
             }
 
-            MultiboardSetItemValue(westStrikes, westStrikesCounter != 0 ? westStrikesCounter + "" : "|cFFff00000|r");
-            MultiboardSetItemValue(eastStrikes, eastStrikesCounter != 0 ? eastStrikesCounter + "" : "|cFFff00000|r");
+            string RSStringEast = "";
+            string RSStringWest = "";
+            for (int i = 0; i < PlayerInfo.NumPlayers; i++)
+            {
+                if (PlayerInfo.Players[i].Involved && PlayerInfo.Players[i].BlzBuilder != null)
+                {
+                    if (GetUnitAbilityLevel(PlayerInfo.Players[i].BlzBuilder, ID.AbilityBuilderDivineStrike) > 0)
+                    {
+                        if (i < 3)
+                        {
+                            RSStringWest += PlayerInfo.Players[i].PlayerColor + "O|r";
+                        }
+                        else
+                        {
+                            RSStringEast += PlayerInfo.Players[i].PlayerColor + "O|r";
+                        }
+                    }
+                }
+            }
+
+            MultiboardSetItemValue(westStrikes, westStrikesCounter != 0 ? RSStringWest + " (" + westStrikesCounter + ")" : "");
+            MultiboardSetItemValue(eastStrikes, eastStrikesCounter != 0 ? RSStringEast + " (" + eastStrikesCounter + ")" : ""); //|cFFff00000|r
             Restore();
         }
 
@@ -272,7 +292,7 @@ namespace War3Map.Template.Source
             else
                 title += "Pick Races - ";
 
-            title += "|cFFffe600" + Modes.NumRounds + "|r" + ((Modes.NumRounds != 1) ? " wins" : " win");
+            title += "|cFFffe600" + Modes.NumRounds + "|r" + ((Modes.NumRounds != 1) ? " Wins" : " Win");
             return title;
         }
     }

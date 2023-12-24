@@ -12549,7 +12549,7 @@ Pan to your Builder
 
 STRING 2510
 {
-|cfffc7500Castle Fight Corrupted|r
+|cFFffe600Castle Fight X|r
 }
 
 STRING 2511
@@ -12579,7 +12579,7 @@ Fun:
 
 STRING 2517
 {
-|cfffc7500Manual|r (|Cfffed312F9|R)
+Manual (|Cfffed312F9|R)
 }
 
 STRING 2518
@@ -12605,7 +12605,7 @@ STRING 2523
 
 STRING 2524
 {
-|cfffc7500Manual|r
+Manual
 }
 
 STRING 2525
