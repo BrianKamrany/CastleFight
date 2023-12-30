@@ -524,7 +524,7 @@ namespace War3Map.Template.Source
             { FourCC("I008"),600 },//Double
             { FourCC("I004"),1500 },//Cheese
             { FourCC("I009"),500 },//Repair
-            { FourCC("I005"),150 },//Scroll
+            { FourCC("I005"),250 },//Scroll
             { FourCC("I00A"),650 },//Horn
             { FourCC("I003"),650 },//Drum
             { FourCC("I001"),150 }, //Staff
