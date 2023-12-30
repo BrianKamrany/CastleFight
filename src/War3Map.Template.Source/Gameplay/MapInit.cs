@@ -27,7 +27,7 @@ namespace War3Map.Template.Source
             TriggerAddAction(trgInit, TimeElapsedOne);
 
             var trgModeSelectionEnd = CreateTrigger();
-            TriggerRegisterTimerEvent(trgModeSelectionEnd, 15f, false);
+            TriggerRegisterTimerEvent(trgModeSelectionEnd, 20f, false);
             TriggerAddAction(trgModeSelectionEnd, TimeElapsedModeSelection);
 
             //We can do this in map init already - it must come first anyways
