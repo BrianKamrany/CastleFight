@@ -442,10 +442,14 @@ namespace War3Map.Template.Source
         static public readonly int Upgrade15MinRoundTime = FourCC("R000");
         static public readonly int ItemCheese = FourCC("I004");
         static public readonly int ItemDmg2x = FourCC("I008");
+        static public readonly int ItemDmg3x = FourCC("I00G");
         static public readonly int ItemDmg4x = FourCC("I007");
+        static public readonly int ItemDmg6x = FourCC("I00F");
         static public readonly int ItemStoneScroll = FourCC("I005");
         static public readonly int AbilityAuraDmg2x = FourCC("A06D");
+        static public readonly int AbilityAuraDmg3x = FourCC("A0IF");
         static public readonly int AbilityAuraDmg4x = FourCC("A06C");
+        static public readonly int AbilityAuraDmg6x = FourCC("A0ID");
         static public readonly int AbilityScrollStone = FourCC("A02G");
         static public readonly int AbilityScrollOfStoneDummy = FourCC("A08Y");
         static public readonly int MountainGiant = FourCC("e00F");
@@ -507,8 +511,8 @@ namespace War3Map.Template.Source
         static public readonly Dictionary<int, int> AbilityShopBuyToItem = new Dictionary<int, int>()
         {
             { FourCC("IBA2"),FourCC("I006") },//Orb
-            { FourCC("IBA1"),FourCC("I007") },//Quad
-            { FourCC("IBA0"),FourCC("I008") },//Double
+            { FourCC("IBA1"),FourCC("I00F") },//6X Quad FourCC("I007")
+            { FourCC("IBA0"),FourCC("I00G") },//Triple Double FourCC("I008")
             { FourCC("IBA4"),FourCC("I004") },//Cheese
             { FourCC("IBA8"),FourCC("I009") },//Repair
             { FourCC("IBA5"),FourCC("I005") },//Scroll
@@ -520,8 +524,8 @@ namespace War3Map.Template.Source
         static public readonly Dictionary<int, int> ItemToCost = new Dictionary<int, int>()
         {
             { FourCC("I006"),550 },//Orb
-            { FourCC("I007"),1400 },//Quad
-            { FourCC("I008"),600 },//Double
+            { FourCC("I00F"),1400 },//Quad FourCC("I007")
+            { FourCC("I00G"),600 },//Double FourCC("I008")
             { FourCC("I004"),1500 },//Cheese
             { FourCC("I009"),500 },//Repair
             { FourCC("I005"),250 },//Scroll

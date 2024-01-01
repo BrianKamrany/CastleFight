@@ -37,6 +37,16 @@ namespace War3Map.Template.Source
                 }, 30f);
                 RemoveItem(it);
             }
+            if (itemID == ID2.ItemDmg3x)
+            {
+                unit u = GetManipulatingUnit();
+                UnitAddAbility(u, ID2.AbilityAuraDmg3x);
+                General.InvokeDelayed(() =>
+                {
+                    UnitRemoveAbility(u, ID2.AbilityAuraDmg3x);
+                }, 30f);
+                RemoveItem(it);
+            }
             else if (itemID == ID2.ItemDmg4x)
             {
                 unit u = GetManipulatingUnit();
@@ -44,6 +54,16 @@ namespace War3Map.Template.Source
                 General.InvokeDelayed(() =>
                 {
                     UnitRemoveAbility(u, ID2.AbilityAuraDmg4x);
+                }, 30f);
+                RemoveItem(it);
+            }
+            else if (itemID == ID2.ItemDmg6x)
+            {
+                unit u = GetManipulatingUnit();
+                UnitAddAbility(u, ID2.AbilityAuraDmg6x);
+                General.InvokeDelayed(() =>
+                {
+                    UnitRemoveAbility(u, ID2.AbilityAuraDmg6x);
                 }, 30f);
                 RemoveItem(it);
             }
