@@ -29,7 +29,7 @@ namespace War3Map.Template.Launcher
 
         // Output
         private const string OutputFolderPath = @"P:\Data\Repositories\CastleFight\versions";
-        private const string OutputMapName = Info.MapName + " " + Info.MapVersion+".w3x";
+        private const string OutputMapName = Info.MapName + "_" + Info.MapVersion+".w3x";
 
         // Warcraft III
         private const string Warcraft3ExecutableFilePath = @"C:\Program Files (x86)\Warcraft III\Frozen Throne.exe";
