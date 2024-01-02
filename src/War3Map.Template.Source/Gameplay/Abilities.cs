@@ -176,7 +176,8 @@ namespace War3Map.Template.Source
             }
             if (idVictim == ID.AvengingSpirit2)
             {
-                UnitDamageTarget(u, uKiller, 350f, false, false, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_NORMAL, WEAPON_TYPE_WHOKNOWS);
+                if (!IsUnitType(uKiller, UNIT_TYPE_STRUCTURE))
+                    UnitDamageTarget(u, uKiller, 350f, false, false, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_NORMAL, WEAPON_TYPE_WHOKNOWS);
             }
             else if (idVictim == ID2.CFC3WaterElemental)
             {
