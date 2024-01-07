@@ -1338,7 +1338,7 @@ namespace War3Map.Template.Source
             else if (id == ID2.Mushroom)
             {
                 player p = GetOwningPlayer(u);
-                unit uTarget = Buff.FindTargetUnit(0, relativeTo: p, allowDoubleBuff: true, allied: false, airOnly: true);
+                unit uTarget = Buff.FindTargetUnit(0, relativeTo: p, allowDoubleBuff: true, allied: false);
                 if (uTarget == null)
                 {
                     return;
