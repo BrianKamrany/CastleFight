@@ -15,7 +15,7 @@ namespace War3Map.Template.Launcher
     internal static class Info
     {
         public const string MapName = "Castle_Fight_X";
-        public const string MapVersion = "v0.9.5";
+        public const string MapVersion = "v0.9.6";
 
         public static MapInfo GetMapInfo()
         {
@@ -47,9 +47,10 @@ namespace War3Map.Template.Launcher
 
             info.MapName = "|cffFFD701" + MapName.Replace('_', ' ') + " " + MapVersion + "|r ";
             info.MapAuthor = "Brian Kamrany";
+            string downloadDescription = "Download: https://www.kamrany.xyz/cf.html";
             string discordDescription = "Discord: Castle Fight Union\r\nhttps://discord.gg/3FHHHEE\r\n\r\nFor tournaments and balance discussions, join us in the discord.";
             //string discordDescription = "Discord: Castle Fight Union\r\nhttps://discord.gg/3FHHHEE\r\n\r\nFor tournaments and balance discussions, join us in the discord.\r\n\r\nTournament: 3v3 Ultimate Builders (May 27)";
-            string description = "Released: January 2024" + "\r\n" + discordDescription;
+            string description = "Released: January 2024" + "\r\n" + downloadDescription + "\r\n\r\n" + discordDescription;
             info.MapDescription = description;
             info.RecommendedPlayers = "3v3";
 
@@ -89,7 +90,7 @@ namespace War3Map.Template.Launcher
             int worldMapLoadingScreen = 99;
             info.LoadingScreenBackgroundNumber = worldMapLoadingScreen;
 
-            info.LoadingScreenText = "\r\n\r\n\r\n\r\n\r\n" + "\r\n\r\n\r\n\r\n\r\n" + "\r\n" + discordDescription;
+            info.LoadingScreenText = "\r\n\r\n\r\n\r\n\r\n" + "\r\n\r\n\r\n\r\n\r\n" + description;
 
             info.GameDataSet = GameDataSet.Unset;
 
