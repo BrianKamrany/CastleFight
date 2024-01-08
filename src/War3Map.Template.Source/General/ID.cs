@@ -187,7 +187,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityEnergyShield = FourCC("A0GG");
         static public readonly int BuffEnergyShield = FourCC("B01H");
         static public readonly int BuffPowerPlant = FourCC("B01K");
-        static public readonly int AbilityPPItem100HP = FourCC("A03L");
+        static public readonly int AbilityPPItemHP = FourCC("A03L");
         static public readonly int AbilityPPItem2Armor = FourCC("A09Q");
         static public readonly int AbilityPP20PercDmg = FourCC("A09R");
         static public readonly int Goliath = FourCC("n02J");

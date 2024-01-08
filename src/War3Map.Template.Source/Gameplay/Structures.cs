@@ -456,7 +456,7 @@ namespace War3Map.Template.Source
             {
                 for (int i = AllTrainedUnits.Count - 1; i >= 0; i--)
                 {
-                    UnitAddAbility(AllTrainedUnits[i], ID.AbilityPPItem100HP);
+                    UnitAddAbility(AllTrainedUnits[i], ID.AbilityPPItemHP);
                     UnitAddAbility(AllTrainedUnits[i], ID.AbilityPPItem2Armor);
                     UnitAddAbility(AllTrainedUnits[i], ID.AbilityPP20PercDmg);
                 }
