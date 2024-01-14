@@ -711,7 +711,7 @@ namespace War3Map.Template.Source
             {FourCC("h003"), FourCC("h05D")}
         };
         static public readonly Dictionary<int, int> StructureUpgradesTo_W = new Dictionary<int, int>() {
-            {FourCC("h05X"), FourCC("h09B")},
+            {FourCC("h05X"), FourCC("h09H")},
             {FourCC("h05Z"), FourCC("h06E")},
             {FourCC("h02K"), FourCC("h035")}
         };
