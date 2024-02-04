@@ -545,7 +545,7 @@ namespace War3Map.Template.Source
                     IssueImmediateOrder(uVictim, "mirrorimage");
                 }
             }
-            else if (idVictim == ID.LesserLightningEle)
+            /*else if (idVictim == ID.LesserLightningEle)
             {
                 if (GetRandomInt(0, 99) < 15 && General.DistanceSquared(GetUnitX(uAttacker) - GetUnitX(uVictim), GetUnitY(uAttacker) - GetUnitY(uVictim)) < 40000f)
                 {
@@ -558,7 +558,7 @@ namespace War3Map.Template.Source
                 {
                     Buff.CastOnTarget(uAttacker, ID.AbilityLightningEleStun, abilityLevel: 2);
                 }
-            }
+            }*/
             else if (idAttacker == ID2.GreaterFireEle)
             {
                 if (BlzGetUnitAbilityCooldownRemaining(uAttacker, ID2.AbilityFireElementalSplit) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uAttacker) > 100f)
