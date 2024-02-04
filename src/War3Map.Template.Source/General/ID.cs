@@ -116,6 +116,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilitySummonTreants = FourCC("A0BU");
         static public readonly int AbilitySummonTreantsAncient = FourCC("A0G9");
         static public readonly int Keeper = FourCC("e009");
+        static public readonly int lunaticGoblin = FourCC("n01V");
         static public readonly int AncientKeeper = FourCC("e00C");
         static public readonly int Bear1 = FourCC("n029");
         static public readonly int Bear2 = FourCC("n02B");

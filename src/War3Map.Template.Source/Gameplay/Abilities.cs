@@ -479,6 +479,10 @@ namespace War3Map.Template.Source
                     IssueImmediateOrder(uAttacker, "spiritwolf");
                 }
             }
+            else if (idAttacker == ID.lunaticGoblin)
+            {
+                IssueTargetOrder(uAttacker, "selfdestruct", uVictim);
+            }
             else if (idVictim == ID.AncientKeeper)
             {
                 if (BlzGetUnitAbilityCooldownRemaining(uVictim, ID.AbilitySummonTreantsAncient) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uVictim) > 100f)
