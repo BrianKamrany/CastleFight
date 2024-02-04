@@ -1455,8 +1455,9 @@ namespace War3Map.Template.Source
                 {
                     id = ID2.RaisedSkeletonsLvl2[GetRandomInt(0, ID2.RaisedSkeletonsLvl2.Length - 1)];
                 }
-                unit uSkele = CreateUnit(p, id, x, y, 0f);
                 DestroyEffect(AddSpecialEffect(Models.RaiseDead, x, y));
+                unit uSkele = CreateUnit(p, id, x, y, 0f);
+                UnitInfo.ReorderUnit(uSkele);
             }
             else if (id == ID2.DeathPit)
             {

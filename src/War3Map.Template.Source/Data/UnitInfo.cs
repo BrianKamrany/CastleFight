@@ -142,7 +142,9 @@ namespace War3Map.Template.Source
                 float y = GetUnitY(BlzUnit);
                 RemoveUnit(BlzUnit);
                 id = ID2.RaisedSkeletonsLvl1[GetRandomInt(0, ID2.RaisedSkeletonsLvl1.Length - 1)];
+                DestroyEffect(AddSpecialEffect(Models.RaiseDead, x, y));
                 BlzUnit = CreateUnit(p, id, x, y, 0f);
+                UnitInfo.ReorderUnit(BlzUnit);
             }
             else if (id == ID2.DummyRaisedGhoul2)
             {
@@ -151,7 +153,9 @@ namespace War3Map.Template.Source
                 float y = GetUnitY(BlzUnit);
                 RemoveUnit(BlzUnit);
                 id = ID2.RaisedSkeletonsLvl2[GetRandomInt(0, ID2.RaisedSkeletonsLvl2.Length - 1)];
+                DestroyEffect(AddSpecialEffect(Models.RaiseDead, x, y));
                 BlzUnit = CreateUnit(p, id, x, y, 0f);
+                UnitInfo.ReorderUnit(BlzUnit);
             }
             else if (id == ID2.DummyRaisedGhoul3)
             {
@@ -160,9 +164,11 @@ namespace War3Map.Template.Source
                 float y = GetUnitY(BlzUnit);
                 RemoveUnit(BlzUnit);
                 id = ID2.RaisedSkeletonsLvl2[GetRandomInt(0, ID2.RaisedSkeletonsLvl2.Length - 1)];
+                DestroyEffect(AddSpecialEffect(Models.RaiseDead, x, y));
                 BlzUnit = CreateUnit(p, id, x, y, 0f);
                 UnitAddAbility(BlzUnit, ID2.AbilityLichSkeleArmor);
                 UnitAddAbility(BlzUnit, ID2.AbilityLichSkeleDamage);
+                UnitInfo.ReorderUnit(BlzUnit);
             }
             LastUnitRegisterDebugVar = 2;
             UnitInfo info = new UnitInfo(BlzUnit);
