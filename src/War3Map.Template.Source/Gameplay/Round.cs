@@ -350,6 +350,8 @@ namespace War3Map.Template.Source
             {
                 BuilderBanned[i] = false;
             }
+            if (Modes.noulti)
+                Round.BuilderBanned[ID.Builders.Length - 1] = true;
             for (int i = 0; i < BuilderSelected.Length; i++)
             {
                 BuilderSelected[i] = false;

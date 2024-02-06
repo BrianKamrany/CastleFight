@@ -17,6 +17,7 @@ namespace War3Map.Template.Source
         static public bool NoTreasureBox = true;
         static public bool RandomRaces = true;
         static public bool desync = false;
+        static public bool noulti = false;
         static public bool UniqueRaces = false;
         //static public bool Taxes = true;
         static public bool Statues = false;
@@ -154,8 +155,14 @@ namespace War3Map.Template.Source
                 }
                 else if (tokens[i] == "desync")
                 {
-                    General.MsgAll("Desync: " + col + "buildings cannot be synced|r");
+                    General.MsgAll("Mode: " + col + "buildings cannot be synced|r");
                     desync = true;
+                    AnyModesEntered = true;
+                }
+                else if (tokens[i] == "noulti")
+                {
+                    General.MsgAll("Mode: " + col + "no ultimate builder|r");
+                    noulti = true;
                     AnyModesEntered = true;
                 }
                 else if (tokens[i] == "ur")
