@@ -27,6 +27,9 @@ namespace War3Map.Template.Source
 
         public Sync()
         {
+            if (Modes.desync)
+                return;
+
             var trgUnitOrdered = CreateTrigger();
             TriggerRegisterAnyUnitEventBJ(trgUnitOrdered, EVENT_PLAYER_UNIT_ISSUED_TARGET_ORDER);
             TriggerAddAction(trgUnitOrdered, OnUnitOrdered);
@@ -61,6 +64,9 @@ namespace War3Map.Template.Source
 
         static public void StructureDied(unit u)
         {
+            if (Modes.desync)
+                return;
+
             ReleasePreviouslyTrainedUnits(u);
             ReleaseWaitingUnitsForStructure(u);
             //Instead of checking all entries of SyncTargetPerStructure for this value, we unsync other structures when they finished training, checking if this one is alive.
@@ -68,6 +74,9 @@ namespace War3Map.Template.Source
 
         static public void SyncBuilding(unit u, unit targ)
         {
+            if (Modes.desync)
+                return;
+
             if (u == null || targ == null)
                 return;
 
@@ -142,6 +151,9 @@ namespace War3Map.Template.Source
 
         static public void ReleaseWaitingUnitsForStructure(unit uStructure)
         {
+            if (Modes.desync)
+                return;
+
             //Others are synced to us. Release other units from waiting.
             List<unit> waitingUnits2;
             if (UnitsWaitingPerSyncTarget.TryGetValue(uStructure, out waitingUnits2))
@@ -222,6 +234,9 @@ namespace War3Map.Template.Source
 
         static public void ReleasePreviouslyTrainedUnits(unit uStructure)
         {
+            if (Modes.desync)
+                return;
+
             //Release previously trained unit of the same structure.
             List<unit> previousTrainedUnits;
             if (LastProducedUnitsPerStructure.TryGetValue(uStructure, out previousTrainedUnits))
@@ -243,7 +258,7 @@ namespace War3Map.Template.Source
             
             //We are synced. Make unit wait or attack enemy castle.
             unit syncTarget = null;
-            if (SyncTargetPerStructure.TryGetValue(uStructure, out syncTarget) && UnitAlive(syncTarget))
+            if (!Modes.desync && SyncTargetPerStructure.TryGetValue(uStructure, out syncTarget) && UnitAlive(syncTarget))
             {
                 LastProducedUnitsPerStructure[uStructure] = uTrainedList;
                 float structX = GetUnitX(uStructure);
@@ -333,6 +348,9 @@ namespace War3Map.Template.Source
 
         public void OnUnitOrdered()
         {
+            if (Modes.desync)
+                return;
+
             int orderID = GetIssuedOrderId();
             if (orderID == ID.OrderSmart || orderID == ID.OrderRally)
             {
