@@ -571,10 +571,11 @@ namespace War3Map.Template.Source
                 for (int i = 0; i < BuilderSelected.Length; i++)
                 {
                     int index = (i + rndOffset) % BuilderSelected.Length;
-                    if (!BuilderSelected[index] && !BuilderBanned[index])
+                    if (!BuilderSelected[index] && !BuilderBanned[index] && p.lastBuilderSelected != ID.Builders[index])
                     {
                         BuilderSelected[index] = true;
                         p.BuilderSelected = ID.Builders[index];
+                        p.lastBuilderSelected = ID.Builders[index];
                         break;
                     }
                 }

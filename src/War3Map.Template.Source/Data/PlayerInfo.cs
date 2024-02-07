@@ -37,6 +37,7 @@ namespace War3Map.Template.Source
         //protected int PreviousGoldState = 0;
 
         public int BuilderSelected = 0;
+        public int lastBuilderSelected = -1;
         public unit BlzBuilder = null;
         public float income;
         public int NumTreasureBoxes = 0;

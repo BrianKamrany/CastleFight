@@ -159,6 +159,7 @@ namespace War3Map.Template.Source
                     Modes.RandomRaces = true;
                     Modes.NumRaceBans = 0;
                     Modes.UniqueRaces = false;
+                    Modes.noulti = false;
                 }
                 if (Modes.ExtraPlayersEast > 0)
                 {

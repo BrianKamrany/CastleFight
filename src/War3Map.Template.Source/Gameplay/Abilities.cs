@@ -27,7 +27,7 @@ namespace War3Map.Template.Source
         protected int LinkerGatheredLifeWest = 0;
         protected int LinkerGatheredLifeEast = 0;
 
-        static public readonly int[] JusticeShrineReviveChances = { 16, 32, 48, 64, 80 };
+        static public readonly int[] JusticeShrineReviveChances = { 16, 28, 37, 44, 50 };
         static public readonly float WarlockCooldown = 15f;
         static public readonly float WarlockDmg = 270f;
         static public readonly float WarlockAoe = 370f;
