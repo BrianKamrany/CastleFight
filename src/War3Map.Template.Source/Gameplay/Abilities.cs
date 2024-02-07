@@ -699,6 +699,16 @@ namespace War3Map.Template.Source
             else if (abilID == ID.AbilityBuilderDivineStrike)
             {
                 UnitRemoveAbility(u, ID.AbilityBuilderDivineStrike);
+
+                General.InvokeDelayed(() =>
+                {
+                    for (int i = 0; i < ID.addBackDivineStrikes_temp.Count; i++)
+                    {
+                        UnitAddAbility(ID.addBackDivineStrikes_temp[i], ID.AbilityBuilderDivineStrike);
+                        //SetUnitAbilityLevel(PlayerInfo.Players[i].BlzBuilder, ID.AbilityBuilderDivineStrike, 1);
+                    }
+                }, 1f);
+
                 General.InvokeDelayed(() =>
                 {
                     int killCount;
@@ -707,7 +717,7 @@ namespace War3Map.Template.Source
                     PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
                     General.MsgAll(pInfo.PlayerColor + pInfo.Name + "|r killed |cffffcc00" + killCount + "|r units with his divine strike.");
                     CustomMultiboard.UpdateRescueStrikeDisplay();
-                }, 1f);
+                }, 1.25f);
             }
             else if (abilID == ID.AbilityBroodMotherInfest)
             {
@@ -992,6 +1002,22 @@ namespace War3Map.Template.Source
             {
                 //Reset, because earlier blast staff kills would count into it otherwise.
                 RescueStrikeUnitsKilled[u] = 0;
+
+                ID.addBackDivineStrikes_temp = new List<unit>();
+                for (int i = 0; i < PlayerInfo.NumPlayers; i++)
+                {
+                    if (PlayerInfo.Players[i].Involved && PlayerInfo.Players[i].BlzBuilder != null && PlayerInfo.Players[i].BlzBuilder != u)
+                    {
+                        bool hasDivineStrike = GetUnitAbilityLevel(PlayerInfo.Players[i].BlzBuilder, ID.AbilityBuilderDivineStrike) > 0;
+
+                        if (hasDivineStrike)
+                        {
+                            ID.addBackDivineStrikes_temp.Add(PlayerInfo.Players[i].BlzBuilder);
+                            UnitRemoveAbility(PlayerInfo.Players[i].BlzBuilder, ID.AbilityBuilderDivineStrike);
+                        }
+                    }
+                }
+
                 float x = GetSpellTargetX();
                 float y = GetSpellTargetY();
                 effect e = AddSpecialEffect(Models.DemolisherFireMissile, x, y);
