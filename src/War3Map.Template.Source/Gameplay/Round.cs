@@ -285,7 +285,6 @@ namespace War3Map.Template.Source
                 DestroyTrigger(trgCastleDeath);
                 trgCastleDeath = null;
             }
-            RoundEndVisibility.Clear();
             for (int i = ItemsToCleanUp.Count - 1; i >= 0; i--)
             {
                 if (ItemsToCleanUp[i] != null)
@@ -331,6 +330,7 @@ namespace War3Map.Template.Source
                 FogModifierStop(RoundEndVisibility[i]);
                 DestroyFogModifier(RoundEndVisibility[i]);
             }
+            RoundEndVisibility.Clear();
         }
 
         public void StartNextRound()
