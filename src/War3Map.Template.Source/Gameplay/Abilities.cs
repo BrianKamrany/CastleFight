@@ -1033,6 +1033,10 @@ namespace War3Map.Template.Source
                     BlzSetSpecialEffectScale(e, 1.8f);
                     DestroyEffect(e);
                 }, 0.05f);
+                General.InvokeDelayed(() =>
+                {
+                    Explosion.divineStrike(u, 50000, x, y, 800);
+                }, 0.25f);
             }
             else if (id == ID.AncientGuardian)
             {

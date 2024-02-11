@@ -264,7 +264,8 @@ namespace War3Map.Template.Source
                         UnitInfo info = UnitInfo.RegisterNewUnit(unit);
                         UnitInfo.AddUnitToTargetingLists(info);
                     }/**/
-                    string blzId2 = "o004";
+                    //string blzId2 = "o004";
+                    string blzId2 = "n01W";
                     for (int i = 0; i < 5; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);

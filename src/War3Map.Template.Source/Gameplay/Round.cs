@@ -285,11 +285,6 @@ namespace War3Map.Template.Source
                 DestroyTrigger(trgCastleDeath);
                 trgCastleDeath = null;
             }
-            for (int i = 0; i < RoundEndVisibility.Count; i++)
-            {
-                FogModifierStop(RoundEndVisibility[i]);
-                DestroyFogModifier(RoundEndVisibility[i]);
-            }
             RoundEndVisibility.Clear();
             for (int i = ItemsToCleanUp.Count - 1; i >= 0; i--)
             {
@@ -330,6 +325,12 @@ namespace War3Map.Template.Source
             CastleWest = null;
             CastleEast = null;
             BattleActive = false;
+
+            for (int i = 0; i < RoundEndVisibility.Count; i++)
+            {
+                FogModifierStop(RoundEndVisibility[i]);
+                DestroyFogModifier(RoundEndVisibility[i]);
+            }
         }
 
         public void StartNextRound()
