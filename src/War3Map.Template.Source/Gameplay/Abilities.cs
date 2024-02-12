@@ -483,7 +483,10 @@ namespace War3Map.Template.Source
             }
             else if (idAttacker == ID.lunaticGoblin)
             {
-                IssueTargetOrder(uAttacker, "selfdestruct", uVictim);
+                IssueImmediateOrder(uAttacker, "stop");
+                //IssueImmediateOrder(uAttacker, "selfdestruct");
+                //IssueTargetOrder(uAttacker, "selfdestruct", uVictim);
+                IssuePointOrderById(uAttacker, OrderId("selfdestruct"), GetUnitX(uAttacker), GetUnitY(uAttacker));
             }
             else if (idVictim == ID.AncientKeeper)
             {
