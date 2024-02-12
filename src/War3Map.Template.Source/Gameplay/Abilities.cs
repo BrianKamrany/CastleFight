@@ -102,7 +102,8 @@ namespace War3Map.Template.Source
                     player p = GetOwningPlayer(uKiller);
                     float x = GetUnitX(u);
                     float y = GetUnitY(u);
-                    CreateUnit(p, ID2.VampireLesser, x, y, 0f);
+                    unit uSpawned = CreateUnit(p, ID2.VampireLesser, x, y, 0f);
+                    UnitInfo.ReorderUnit(uSpawned);
                     DestroyEffect(AddSpecialEffect(Models.PossessionMissile, x, y));
                     ExplodeUnitBJ(u);
                     return;
@@ -132,6 +133,7 @@ namespace War3Map.Template.Source
                                 {
                                     UnitInfo.AdditionalSummonedUnitsToReorderEast.Add(info);
                                 }
+                                UnitInfo.ReorderUnit(uSpawned);
                             }
                             else
                             {
