@@ -1474,15 +1474,16 @@ namespace War3Map.Template.Source
             }
             else if (id == ID2.SkullPile1 || id == ID2.SkullPile2)
             {
+                float x = GetUnitX(u);
+                float y = GetUnitY(u);
+
                 unit uCorpse = CorpseInfo.GetCorpse();
-                if (uCorpse == null)
+                if (uCorpse != null)
                 {
-                    return;
+                    x = GetUnitX(uCorpse);
+                    y = GetUnitY(uCorpse);
+                    RemoveUnit(uCorpse);
                 }
-                player p = GetOwningPlayer(u);
-                float x = GetUnitX(uCorpse);
-                float y = GetUnitY(uCorpse);
-                RemoveUnit(uCorpse);
                 if (id == ID2.SkullPile1)
                 {
                     id = ID2.RaisedSkeletonsLvl1[GetRandomInt(0, ID2.RaisedSkeletonsLvl1.Length - 1)];
@@ -1492,6 +1493,7 @@ namespace War3Map.Template.Source
                     id = ID2.RaisedSkeletonsLvl2[GetRandomInt(0, ID2.RaisedSkeletonsLvl2.Length - 1)];
                 }
                 DestroyEffect(AddSpecialEffect(Models.RaiseDead, x, y));
+                player p = GetOwningPlayer(u);
                 unit uSkele = CreateUnit(p, id, x, y, 0f);
                 UnitInfo.ReorderUnit(uSkele);
             }
