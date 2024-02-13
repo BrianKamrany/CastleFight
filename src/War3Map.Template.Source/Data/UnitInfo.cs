@@ -378,6 +378,17 @@ namespace War3Map.Template.Source
             IssuePointOrder(u, "attack", p.TeamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, p.TeamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
         }
 
+        static public void ReorderUnitSideways(unit u)
+        {
+            player owner = GetOwningPlayer(u);
+            PlayerInfo p = PlayerInfo.FromBlzPlayer(owner);
+
+            float newY = GetUnitY(u);
+            newY = GetRandomInt(0, 1) == 0 ? newY + 500 : newY - 500;
+
+            IssuePointOrder(u, "move", GetUnitX(u), newY);
+        }
+
         public void ReplaceUnit(unit NewUnit, bool RemoveOldUnit)
         {
             if (DeadUnitsToRemove.Contains(this))

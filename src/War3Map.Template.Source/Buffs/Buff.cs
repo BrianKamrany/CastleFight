@@ -141,29 +141,29 @@ namespace War3Map.Template.Source
             UnitRemoveAbility(Caster, abilityID);
         }
 
-        static public void CastOnTarget(unit targetUnit, int abilityID, player asPlayer = null, int abilityLevel = 1, unit missileOriginUnit = null, bool EnergyShieldApplies = false)
+        static public bool CastOnTarget(unit targetUnit, int abilityID, player asPlayer = null, int abilityLevel = 1, unit missileOriginUnit = null, bool EnergyShieldApplies = false)
         {
             int orderID;
             if (!ID3.AbilityToOrderId.TryGetValue(abilityID, out orderID))
             {
                 General.Error("Error: Order ID missing for CastOnTarget ability " + abilityID);
-                return;
+                return false;
             }
 
             if (EnergyShieldApplies)
             {
                 if (GetUnitAbilityLevel(targetUnit, ID.LegendaryAbility) > 0)
                 {
-                    return;
+                    return false;
                 }
                 if (UnitHasBuffBJ(targetUnit, ID.BuffEnergyShield))
                 {
                     OnBuffEnergyShieldedUnit(targetUnit);
-                    return;
+                    return false;
                 }
                 if (TryInduceRage(targetUnit))
                 {
-                    return;
+                    return false;
                 }
             }
 
@@ -201,6 +201,7 @@ namespace War3Map.Template.Source
                 DestroyFogModifier(fm);
             }
             UnitRemoveAbility(Caster, abilityID);
+            return true;
         }
 
         static public void CastOnLocation(float x, float y, int abilityID, player asPlayer = null, int abilityLevel = 1, unit missileOriginUnit = null, bool UseCastTargetDummy = false, bool uniqueDummy = false)

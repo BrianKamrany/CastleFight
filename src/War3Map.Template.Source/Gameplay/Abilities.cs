@@ -1216,8 +1216,17 @@ namespace War3Map.Template.Source
                 {
                     return;
                 }
-                Buff.CastOnTarget(uTarget, ID.AbilityHex, EnergyShieldApplies: true);
-                UnitInfo.ReorderUnit(uTarget);
+                bool affected = Buff.CastOnTarget(uTarget, ID.AbilityHex, EnergyShieldApplies: true);
+                //IssueImmediateOrder(uTarget, "stop");
+                //UnitInfo.ReorderUnitSideways(uTarget);
+                if (affected)
+                {
+                    General.InvokeDelayed(() =>
+                    {
+                        IssueImmediateOrder(uTarget, "stop");
+                        UnitInfo.ReorderUnitSideways(uTarget);
+                    }, 1f);
+                }
             }
             else if (id == ID.Sorceress)
             {

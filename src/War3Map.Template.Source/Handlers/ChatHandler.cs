@@ -239,7 +239,7 @@ namespace War3Map.Template.Source
                 {
                     Sacrifice.DebugAddCharge(4);
                 }
-                else if (s.StartsWith("xbri"))
+                else if (s.StartsWith("x"))
                 {
                     CreateFogModifierRect(PlayerInfo.Players[0].BlzPlayer, FOG_OF_WAR_VISIBLE, General.WholeMapRect, true, true);
 
@@ -255,7 +255,7 @@ namespace War3Map.Template.Source
                         unit building = CreateUnit(PlayerInfo.Players[0].BlzPlayer, buildingBlzId, -3800, 1000, 0f);
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
-                    string blzId = "n01V";
+                    /*string blzId = "n01V";
                     for (int i = 0; i < 10; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
@@ -263,7 +263,7 @@ namespace War3Map.Template.Source
                         unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3800, 1000, 0f);
                         UnitInfo info = UnitInfo.RegisterNewUnit(unit);
                         UnitInfo.AddUnitToTargetingLists(info);
-                    }/**/
+                    }*/
                     //string blzId2 = "o004";
                     string blzId2 = "hfoo";
                     for (int i = 0; i < 5; i++)
