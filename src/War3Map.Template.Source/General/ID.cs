@@ -67,6 +67,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityPrayerDummy3Resurect = FourCC("A0I4");
         static public readonly int AbilityRessurection = FourCC("A03H");
         static public readonly int AbilityWarlockBrillianceAura = FourCC("A00F");
+        static public readonly int AbilityWarlockParasite = FourCC("A00K");
         static public readonly int AbilityGjallarhornBloodlust = FourCC("A016");
         static public readonly int TrollTrapper = FourCC("n01O");
         static public readonly int TrollTrapperUlti = FourCC("n02G");
@@ -80,6 +81,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityCeremonialBuffArm = FourCC("A08L");
         static public readonly int AbilityCeremonialBuffLife = FourCC("A03D");
         static public readonly int AbilityCeremonialBuff1Demolish = FourCC("A08R");
+        static public readonly int defender = FourCC("h03A");
         static public readonly int AbilityCeremonialBuff2Crit = FourCC("A05I");
         static public readonly int AbilityCeremonialBuff3Evasion = FourCC("A08M");
         static public readonly int AbilityCeremonialBuffDummy1Demolish = FourCC("A06X");
