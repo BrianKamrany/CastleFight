@@ -256,7 +256,7 @@ namespace War3Map.Template.Source
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
                     string blzId = "n005";
-                    for (int i = 0; i < 1; i++)
+                    for (int i = 0; i < 3; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);
@@ -265,8 +265,8 @@ namespace War3Map.Template.Source
                         UnitInfo.AddUnitToTargetingLists(info);
                     }/**/
                     //string blzId2 = "o004";
-                    string blzId2 = "h03A";
-                    for (int i = 0; i < 2; i++)
+                    string blzId2 = "n01M";
+                    for (int i = 0; i < 5; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
                         int unitBlzId = FourCC(blzId2);
