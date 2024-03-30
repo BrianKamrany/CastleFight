@@ -22,6 +22,7 @@ namespace War3Map.Template.Source
         protected trigger trgTrained;
         protected trigger trgUpgraded;
         protected trigger trgTrainCancel;
+        protected trigger trgUnitSold;
 
         protected bool GaveGoldToFirstPlayer = false;
         protected bool GaveGoldToSecondPlayer = false;
@@ -49,6 +50,10 @@ namespace War3Map.Template.Source
             trgTrainCancel = CreateTrigger();
             TriggerRegisterAnyUnitEventBJ(trgTrainCancel, EVENT_PLAYER_UNIT_TRAIN_CANCEL);
             TriggerAddAction(trgTrainCancel, OnTrainCanceled);
+
+            trgUnitSold = CreateTrigger();
+            TriggerRegisterAnyUnitEventBJ(trgUnitSold, EVENT_PLAYER_UNIT_SELL);
+            TriggerAddAction(trgUnitSold, onUnitSold);
         }
 
         public void Cleanup()
@@ -348,6 +353,21 @@ namespace War3Map.Template.Source
         {
             unit u = GetTriggerUnit();
             Sync.ReleaseWaitingUnitsForStructure(u);
+        }
+
+        public void onUnitSold()
+        {
+            unit unit = GetSoldUnit();
+            int unitId = GetUnitTypeId(unit);
+
+            if (unitId == ID.lordBuriza)
+            {
+                General.InvokeDelayed(() =>
+                {
+                    UnitInfo.RegisterNewUnit(unit);
+                    UnitInfo.ReorderUnit(unit);
+                }, 0.1f);
+            }
         }
 
         public void OnTrainedUnit()

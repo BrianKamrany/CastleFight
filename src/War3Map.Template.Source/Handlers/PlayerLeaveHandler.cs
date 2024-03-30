@@ -1,4 +1,5 @@
-﻿using static War3Api.Common;
+﻿using System.Net.NetworkInformation;
+using static War3Api.Common;
 
 namespace War3Map.Template.Source
 {
@@ -28,6 +29,7 @@ namespace War3Map.Template.Source
                     if (p.BlzBuilder != null)
                     {
                         UnitAddAbility(p.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
+                        UnitAddAbility(p.BlzBuilder, ID2.AbilitySharedBuilderBuyMercenary);
                     }
                     break;
                 }

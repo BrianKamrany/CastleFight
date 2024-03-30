@@ -81,7 +81,7 @@ namespace War3Map.Template.Source
                 return;
 
             bool msg = false;
-            if (targ == u || GetUnitTypeId(targ) == ID.Castle)
+            if (targ == u || GetUnitTypeId(targ) == ID.Castle || GetUnitTypeId(targ) == ID.MercenaryCamp)
             {
                 msg = true;
                 SyncTargetPerStructure.Remove(u);
@@ -358,7 +358,7 @@ namespace War3Map.Template.Source
                 if (IsUnitType(u, UNIT_TYPE_STRUCTURE))
                 {
                     int id = GetUnitTypeId(u);
-                    if (id != ID.Castle && id != ID2.SparePartHeap)
+                    if (id != ID.Castle && id != ID.MercenaryCamp && id != ID2.SparePartHeap)
                     {
                         unit targ = GetOrderTargetUnit();
                         SyncBuilding(u, targ);

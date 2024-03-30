@@ -61,6 +61,7 @@ namespace War3Map.Template.Source
                     if (pInfo.BlzBuilder != null)
                     {
                         UnitAddAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
+                        UnitAddAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuyMercenary);
                     }
                     pInfo.UpdateAllyControl(true);
                     CustomMultiboard.Restore();
@@ -255,8 +256,8 @@ namespace War3Map.Template.Source
                         unit building = CreateUnit(PlayerInfo.Players[0].BlzPlayer, buildingBlzId, -3800, 1000, 0f);
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
-                    string blzId = "n005";
-                    for (int i = 0; i < 3; i++)
+                    string blzId = "n02O";
+                    for (int i = 0; i < 1; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);
@@ -266,7 +267,7 @@ namespace War3Map.Template.Source
                     }/**/
                     //string blzId2 = "o004";
                     string blzId2 = "n01M";
-                    for (int i = 0; i < 5; i++)
+                    for (int i = 0; i < 3; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
                         int unitBlzId = FourCC(blzId2);

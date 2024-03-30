@@ -32,6 +32,7 @@ namespace War3Map.Template.Source
                     if (pInfo.BlzBuilder != null)
                     {
                         UnitRemoveAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
+                        UnitRemoveAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuyMercenary);
                     }
                     pInfo.UpdateAllyControl(false);
                     CustomMultiboard.Restore();

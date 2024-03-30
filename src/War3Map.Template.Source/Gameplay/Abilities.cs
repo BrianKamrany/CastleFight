@@ -796,6 +796,18 @@ namespace War3Map.Template.Source
                 DestroyEffect(e1);
                 Buff.CastOnTargetsInArea(x, y, GjallarhornAoe, ID.AbilityGjallarhornBloodlust, asPlayer: p);
             }
+            else if (id == ID.lordBuriza)
+            {
+                unit uTarget = GetSpellTargetUnit();
+                player p = GetOwningPlayer(u);
+
+                float targetX = GetUnitX(u) + GetRandomInt(-50, 50);
+                float targetY = GetUnitY(u) - 100;
+
+                SetUnitX(uTarget, targetX);
+                SetUnitY(uTarget, targetY);
+                Buff.CastOnTarget(uTarget, ID.AbilityEnsnareLordBuriza, missileOriginUnit: u, asPlayer: p);
+            }
             else if (id == ID.TrollTrapper)
             {
                 unit uTarget = GetSpellTargetUnit();
@@ -1729,6 +1741,23 @@ namespace War3Map.Template.Source
                         if (availableGold >= cost)
                         {
                             unit shop = GetPlayerId(p) < 3 ? Round.Instance.CastleWest : Round.Instance.CastleEast;
+                            player prevShopOwner = GetOwningPlayer(shop);
+                            SetUnitOwner(shop, p, false);
+                            IssueImmediateOrderById(shop, itemID);
+                            SetUnitOwner(shop, prevShopOwner, false);
+                        }
+                    }
+                }/**/
+                if (ID2.AbilityBuyToMerc.TryGetValue(abilID, out itemID))
+                {
+                    int cost;
+                    if (ID2.MercToCost.TryGetValue(itemID, out cost))
+                    {
+                        player p = GetOwningPlayer(u);
+                        int availableGold = GetPlayerState(p, PLAYER_STATE_RESOURCE_GOLD);
+                        if (availableGold >= cost)
+                        {
+                            unit shop = GetPlayerId(p) < 3 ? Round.Instance.MercenaryCampWest : Round.Instance.MercenaryCampEast;
                             player prevShopOwner = GetOwningPlayer(shop);
                             SetUnitOwner(shop, p, false);
                             IssueImmediateOrderById(shop, itemID);

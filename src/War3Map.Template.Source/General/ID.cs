@@ -10,6 +10,7 @@ namespace War3Map.Template.Source
         static public readonly int SelectorRaceBan = FourCC("h09W");
         static public readonly int SelectorRace = FourCC("h033");
         static public readonly int Castle = FourCC("hcas");
+        static public readonly int MercenaryCamp = FourCC("n02P");
         static public List<unit> addBackDivineStrikes_temp;
 
         static public readonly int[][] StructuresBase = {
@@ -69,9 +70,11 @@ namespace War3Map.Template.Source
         static public readonly int AbilityWarlockBrillianceAura = FourCC("A00F");
         static public readonly int AbilityWarlockParasite = FourCC("A00K");
         static public readonly int AbilityGjallarhornBloodlust = FourCC("A016");
+        static public readonly int lordBuriza = FourCC("n02O");
         static public readonly int TrollTrapper = FourCC("n01O");
         static public readonly int TrollTrapperUlti = FourCC("n02G");
         static public readonly int AbilityEnsnare = FourCC("A06H");
+        static public readonly int AbilityEnsnareLordBuriza = FourCC("A0IH");
         static public readonly int AbilityBerserk = FourCC("A02I");
         static public readonly int CeremonialTotem = FourCC("h02R");
         static public readonly int SerpentRock = FourCC("h02N");
@@ -512,6 +515,7 @@ namespace War3Map.Template.Source
         //Also add crusader/paladin/holyw, blood thirster, ice queen, dragonhawk, banshee, druids, siren?
 
         static public readonly int AbilitySharedBuilderBuySpellbook = FourCC("A0A5");
+        static public readonly int AbilitySharedBuilderBuyMercenary = FourCC("A0II");
         static public readonly Dictionary<int, int> AbilityShopBuyToItem = new Dictionary<int, int>()
         {
             { FourCC("IBA2"),FourCC("I006") },//Orb
@@ -523,7 +527,11 @@ namespace War3Map.Template.Source
             { FourCC("IBA6"),FourCC("I00A") },//Horn
             { FourCC("IBA3"),FourCC("I003") },//Drum
             { FourCC("IBA7"),FourCC("I001") }, //Staff
-            { FourCC("IBA9"),FourCC("I00E") } //Unholy Artifact
+            { FourCC("IBA9"),FourCC("I00E") }, //Unholy Artifact
+        };
+        static public readonly Dictionary<int, int> AbilityBuyToMerc = new Dictionary<int, int>()
+        {
+            { FourCC("A0IJ"), FourCC("n02O") } //Lord Buriza
         };
         static public readonly Dictionary<int, int> ItemToCost = new Dictionary<int, int>()
         {
@@ -536,7 +544,11 @@ namespace War3Map.Template.Source
             { FourCC("I00A"),650 },//Horn
             { FourCC("I003"),650 },//Drum
             { FourCC("I001"),150 }, //Staff
-            { FourCC("I00E"),650 } //Unholy Artifact
+            { FourCC("I00E"),650 }, //Unholy Artifact
+        };
+        static public readonly Dictionary<int, int> MercToCost = new Dictionary<int, int>()
+        {
+            { FourCC("n02O"), 200 } // Lord Buriza
         };
 
         static public readonly List<int> BloodFiendVariantsUnique = new List<int>() { FourCC("n00M"), FourCC("n00R"), FourCC("n00N"), FourCC("n00Q"), FourCC("n00O"), FourCC("n00P") };
@@ -609,6 +621,7 @@ namespace War3Map.Template.Source
             { ID.AbilityEntanglingRoots1, OrderId("entanglingroots") },
             { ID.AbilityEntanglingRoots2, OrderId("entanglingroots") },
             { ID.AbilityEnsnare, OrderId("ensnare") },
+            { ID.AbilityEnsnareLordBuriza, OrderId("ensnare") },
             { ID.AbilityDisableAttack, OrderId("bloodlust") },
             { ID.AbilitySilverGlade, 852269 },
             { ID2.AbilityScrollStone, 852269 },
