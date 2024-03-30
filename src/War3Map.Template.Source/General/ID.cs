@@ -28,6 +28,8 @@ namespace War3Map.Template.Source
             new int[] { FourCC("h04V"), FourCC("h04L"), FourCC("h04O"), FourCC("h04S"), FourCC("h04Q"), FourCC("h04U"), FourCC("h04K"), FourCC("h04R"), FourCC("n01J"), FourCC("h04T") }
         };
 
+        public static HashSet<string> ultimateBuilderUniqueBuildings = new HashSet<string>();
+
         public static string[][] BuildingsForUltimateBuilder = {
             new string[] { "h01I", "h01D", "h01C", "h025", "h009", "h007", "h01F",   null, "h05I", "h01M" },
             new string[] { "h04A", "h03X", "h045", "h042", "h040",   null, "h060", "h05Z", "h061",   null },

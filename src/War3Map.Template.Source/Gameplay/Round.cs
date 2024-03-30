@@ -656,6 +656,7 @@ namespace War3Map.Template.Source
             TriggerRegisterDeathEvent(trgCastleDeath, CastleEast);
 
             //Spawn builders
+            ID.ultimateBuilderUniqueBuildings.Clear();
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
                 if (PlayerInfo.Players[i].Involved)
@@ -713,6 +714,12 @@ namespace War3Map.Template.Source
                                     }
                                     if (!legendaryStarter)
                                         break;
+
+                                    if (!ID.ultimateBuilderUniqueBuildings.Contains(building))
+                                    {
+                                        ID.ultimateBuilderUniqueBuildings.Add(building);
+                                        break;
+                                    }
                                 }
                             }
                             debugUnitsAvail += ", " + raceIndex + "(" + col + ")";
@@ -726,12 +733,13 @@ namespace War3Map.Template.Source
                             int hotkeyIndex = GetRandomInt(0, ID.StartersForUltimateBuilder.Length - 1);
                             int buildingIndex = GetRandomInt(0, ID.StartersForUltimateBuilder[hotkeyIndex].Length - 1);
                             string building = ID.StartersForUltimateBuilder[hotkeyIndex][buildingIndex];
-                            if (building != null)
+                            if (building != null && !ID.ultimateBuilderUniqueBuildings.Contains(building))
                             {
                                 UltiIdsAvailToBuild.RemoveAt(hotkeyIndex);
                                 debugUnitsAvail += ", leg " + hotkeyIndex + "(" + buildingIndex + ")";
                                 int cc = FourCC(building);
                                 UltiIdsAvailToBuild.Add(cc);
+                                ID.ultimateBuilderUniqueBuildings.Add(building);
                                 //SetPlayerUnitAvailableBJ(cc, true, PlayerInfo.Players[i].BlzPlayer);
                                 break;
                             }
@@ -741,26 +749,7 @@ namespace War3Map.Template.Source
                             PlayerInfo.Players[i].UltiIdsAvailToBuild.Add(cc);
                             SetPlayerUnitAvailableBJ(cc, true, PlayerInfo.Players[i].BlzPlayer);
                         }
-                        /*int legendaryIndex = GetRandomInt(0, ID.StartersForUltimateBuilder.Length - 1);
-                        string building2 = ID.StartersForUltimateBuilder[legendaryIndex];
-                        int cc2 = FourCC(building2);
-                        PlayerInfo.Players[i].UltiIdsAvailToBuild.Add(cc2);
-                        SetPlayerUnitAvailableBJ(cc2, true, PlayerInfo.Players[i].BlzPlayer);*/
-
-                        //SetPlayerUnitAvailableBJ(FourCC("h02D"), true, PlayerInfo.Players[i].BlzPlayer);
-                        /*SetPlayerUnitAvailableBJ(FourCC("h01M"), true, PlayerInfo.Players[i].BlzPlayer);
-                        SetPlayerUnitAvailableBJ(FourCC("h059"), true, PlayerInfo.Players[i].BlzPlayer);
-                        SetPlayerUnitAvailableBJ(FourCC("h05G"), true, PlayerInfo.Players[i].BlzPlayer);
-                        SetPlayerUnitAvailableBJ(FourCC("h00N"), true, PlayerInfo.Players[i].BlzPlayer);
-
-                        SetPlayerUnitAvailableBJ(FourCC("h02D"), true, PlayerInfo.Players[i].BlzPlayer);
-                        SetPlayerUnitAvailableBJ(FourCC("h07I"), true, PlayerInfo.Players[i].BlzPlayer);
-                        SetPlayerUnitAvailableBJ(FourCC("h03O"), true, PlayerInfo.Players[i].BlzPlayer);
-                        SetPlayerUnitAvailableBJ(FourCC("h01Q"), true, PlayerInfo.Players[i].BlzPlayer);
-
-                        SetPlayerUnitAvailableBJ(FourCC("h02O"), true, PlayerInfo.Players[i].BlzPlayer);
-                        SetPlayerUnitAvailableBJ(FourCC("h04T"), true, PlayerInfo.Players[i].BlzPlayer);*/
-                        //SetPlayerUnitAvailableBJ(Building.HauntedMine.getBlizzardID(), true, PlayerInfo.Players[i].BlzPlayer);
+                        
                         General.Debug(debugUnitsAvail);
                     }
                     else
