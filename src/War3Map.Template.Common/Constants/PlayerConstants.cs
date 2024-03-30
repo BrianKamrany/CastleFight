@@ -10,8 +10,10 @@ namespace War3Map.Template.Common.Constants
         public static readonly Vector2 SpawnWest = new Vector2(-4545f, 0f);
         public static readonly Vector2 SpawnEast = new Vector2(4420f, 0f);
         public static readonly Vector2 CastleWest = new Vector2(-5000f, 0f);
-        public static readonly Vector2 MercenaryCampWest = new Vector2(-5525f, -275f);
-        public static readonly Vector2 MercenaryCampEast = new Vector2(5400f, -275f);
+        public static readonly Vector2 MercenaryCampWest = new Vector2(-5525f, 225f);
+        public static readonly Vector2 MercenaryCampEast = new Vector2(5400f, 225f);
+        //public static readonly Vector2 MercenaryCampWest = new Vector2(-5525f, -275f);
+        //public static readonly Vector2 MercenaryCampEast = new Vector2(5400f, -275f);
         public static readonly Vector2 CastleEast = new Vector2(4900f, 0f);
 
         public const float FlagWestX = -215f;
