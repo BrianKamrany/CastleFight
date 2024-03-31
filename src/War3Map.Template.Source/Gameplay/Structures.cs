@@ -482,7 +482,7 @@ namespace War3Map.Template.Source
                 }
             }
 
-            if (id == ID.Giant)
+            /*if (id == ID.Giant)
             {
                 destructable[] trees = new destructable[AllTrainedUnits.Count];
                 List<unit> tempList = new List<unit>();
@@ -504,7 +504,7 @@ namespace War3Map.Template.Source
                     Sync.OnStructureFinishedTraining(u, tempList);
                 }, 2f);
             }
-            else if (id == ID.Assassin1 || id == ID.Assassin2)
+            else*/ if (id == ID.Assassin1 || id == ID.Assassin2)
             {
                 for (int i = AllTrainedUnits.Count - 1; i >= 0; i--)
                 {
