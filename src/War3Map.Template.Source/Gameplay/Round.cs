@@ -712,10 +712,8 @@ namespace War3Map.Template.Source
                                             break;
                                         }
                                     }
-                                    if (!legendaryStarter)
-                                        break;
 
-                                    if (!ID.ultimateBuilderUniqueBuildings.Contains(building))
+                                    if (!legendaryStarter && !ID.ultimateBuilderUniqueBuildings.Contains(building))
                                     {
                                         ID.ultimateBuilderUniqueBuildings.Add(building);
                                         break;

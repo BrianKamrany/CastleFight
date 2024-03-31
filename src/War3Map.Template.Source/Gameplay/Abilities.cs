@@ -30,7 +30,7 @@ namespace War3Map.Template.Source
         static public readonly int[] JusticeShrineReviveChances = { 16, 28, 37, 44, 50 };
         static public readonly float WarlockCooldown = 12f;
         static public readonly float WarlockDmg = 270f;
-        static public readonly float WarlockAoe = 370f;
+        static public readonly float WarlockAoe = 400f;
         static public readonly float GjallarhornAoe = 600f;
         static public readonly float MassEnsnareAoe = 400f;
         static public readonly float PeriodicTimerDeltaTime = 3f;

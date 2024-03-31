@@ -148,11 +148,11 @@ namespace War3Map.Template.Source
                     {
                         if (i < 3)
                         {
-                            RSStringWest += PlayerInfo.Players[i].PlayerColor + "O|r";
+                            RSStringWest += PlayerInfo.Players[i].PlayerColor + "X|r";
                         }
                         else
                         {
-                            RSStringEast += PlayerInfo.Players[i].PlayerColor + "O|r";
+                            RSStringEast += PlayerInfo.Players[i].PlayerColor + "X|r";
                         }
                     }
                 }
