@@ -61,6 +61,10 @@ namespace War3Map.Template.Source
             TriggerRegisterAnyUnitEventBJ(trgUnitDamaged, EVENT_PLAYER_UNIT_DAMAGED);
             TriggerAddAction(trgUnitDamaged, OnUnitDamaged);
 
+            var trgUnitSummoned = CreateTrigger();
+            TriggerRegisterAnyUnitEventBJ(trgUnitSummoned, EVENT_PLAYER_UNIT_SUMMON);
+            TriggerAddAction(trgUnitSummoned, OnUnitSummoned);
+
             var trgUnitOrdered = CreateTrigger();
             TriggerRegisterAnyUnitEventBJ(trgUnitOrdered, EVENT_PLAYER_UNIT_ISSUED_UNIT_ORDER);
             TriggerRegisterAnyUnitEventBJ(trgUnitOrdered, EVENT_PLAYER_UNIT_ISSUED_POINT_ORDER);
@@ -582,7 +586,7 @@ namespace War3Map.Template.Source
             }*/
             else if (idAttacker == ID2.GreaterFireEle)
             {
-                if (BlzGetUnitAbilityCooldownRemaining(uAttacker, ID2.AbilityFireElementalSplit) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uAttacker) > 100f)
+                if (GetRandomInt(0, 99) < 2)
                 {
                     IssueImmediateOrder(uAttacker, "spiritwolf");
                 }
@@ -1939,6 +1943,24 @@ namespace War3Map.Template.Source
                         SelectUnitForPlayerSingle(pInfo.BlzBuilder, p);
                     }
                 }
+            }
+        }
+
+        private void OnUnitSummoned()
+        {
+            unit unitSummoner = GetSummoningUnit();
+            unit unitSummoned = GetSummonedUnit();
+            int idSummoner = GetUnitTypeId(unitSummoner);
+            int idSummoned = GetUnitTypeId(unitSummoned);
+
+            if (idSummoner == ID2.GreaterFireEle)
+            {
+                player player = GetOwningPlayer(unitSummoner);
+                float x = GetUnitX(unitSummoned);
+                float y = GetUnitY(unitSummoned);
+                RemoveUnit(unitSummoned);
+                unit unitReplacement = CreateUnit(player, ID2.GreaterFireEle, x, y, 0f);
+                UnitInfo.registerNewAdhocUnit(unitReplacement);
             }
         }
     }

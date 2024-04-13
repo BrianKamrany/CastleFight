@@ -465,6 +465,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityTaunt = FourCC("A0BI");
         static public readonly int AbilityTauntDummy = FourCC("A0BJ");
         static public readonly int GreaterFireEle = FourCC("h030");
+        static public readonly int FireEle = FourCC("h02Z");
         static public readonly int AbilityFireElementalSplit = FourCC("A0GQ");
         static public readonly int RepairGoblin = FourCC("n01U");
         static public readonly int SparePartHeap = FourCC("h069");

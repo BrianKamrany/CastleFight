@@ -101,6 +101,41 @@ namespace War3Map.Template.Source
             }
         }
 
+        public static UnitInfo registerNewAdhocUnit(unit unit, bool summoned = false)
+        {
+            UnitInfo existingInfo = UnitInfo.GetUnitInfo(unit);
+            if (existingInfo != null)
+            {
+                return existingInfo;
+            }
+
+            int id = GetUnitTypeId(unit);
+            UnitInfo info = new UnitInfo(unit);
+            Units.Add(info);
+            UnitMap.Add(unit, info);
+            Abilities.OnUnitEntersMap(info);
+            info.PreviousX = GetUnitX(unit);
+
+            UnitInfo.AddUnitToTargetingLists(info);
+            if (summoned)
+            {
+                info.WasAddedToTargetGroups = true;
+                if (info.IsTeamWest)
+                {
+                    AdditionalSummonedUnitsToReorderWest.Add(info);
+                }
+                else
+                {
+                    AdditionalSummonedUnitsToReorderEast.Add(info);
+                }
+            }
+
+            UnitAddAbility(unit, ID.AbilityRallypoint);
+            UnitInfo.ReorderUnit(unit);
+
+            return info;
+        }
+
         static public UnitInfo RegisterNewUnit(unit BlzUnit, bool IsRevivedUnit = false)
         {
             if (LastUnitRegisterDebugVar != 6)
