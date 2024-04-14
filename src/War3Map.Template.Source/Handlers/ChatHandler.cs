@@ -3,6 +3,7 @@ using static War3Api.Common;
 using static War3Api.Blizzard;
 using War3Map.Template.Common.Constants;
 using System;
+using System.Drawing;
 
 namespace War3Map.Template.Source
 {
@@ -275,6 +276,7 @@ namespace War3Map.Template.Source
                         UnitInfo info = UnitInfo.RegisterNewUnit(unit);
                         UnitInfo.AddUnitToTargetingLists(info);
                     }/**/
+                    SetPlayerColorBJ(PlayerInfo.Players[0].BlzPlayer, PLAYER_COLOR_LIGHT_GRAY, true);
                 }
                 else if (s == "-spawnall")
                 {

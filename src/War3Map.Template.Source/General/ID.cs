@@ -15,7 +15,7 @@ namespace War3Map.Template.Source
 
         static public readonly int[][] StructuresBase = {
             new int[] { FourCC("h01I"), FourCC("h01D"), FourCC("h01C"), FourCC("h025"), FourCC("h009"), FourCC("h007"), FourCC("h01M"), FourCC("h01F"), FourCC("h05I"), FourCC("h01E") },
-            new int[] { FourCC("h04A"), FourCC("h03X"), FourCC("h045"), FourCC("h042"), FourCC("h040"), FourCC("h062"), FourCC("h060"), FourCC("h05Z"), FourCC("h061"), FourCC("h063") },
+            new int[] { FourCC("h04C"), FourCC("h03Y"), FourCC("h045"), FourCC("h042"), FourCC("h040"), FourCC("h062"), FourCC("h060"), FourCC("h05Z"), FourCC("h061"), FourCC("h063") },
             new int[] { FourCC("h08X"), FourCC("h00T"), FourCC("h00V"), FourCC("h06Y"), FourCC("h070"), FourCC("h09X"), FourCC("h00Z"), FourCC("h005"), FourCC("h014"), FourCC("h059") },
             new int[] { FourCC("h000"), FourCC("h003"), FourCC("h004"), FourCC("h015"), FourCC("h037"), FourCC("h00K"), FourCC("h010"), FourCC("h001"), FourCC("h006"), FourCC("h05G") },
             new int[] { FourCC("h05J"), FourCC("h05X"), FourCC("h05M"), FourCC("h05T"), FourCC("h05V"), FourCC("h05U"), FourCC("h09T"), FourCC("h069"), FourCC("h05L"), FourCC("h06J") },
@@ -32,7 +32,7 @@ namespace War3Map.Template.Source
 
         public static string[][] BuildingsForUltimateBuilder = {
             new string[] { "h01I", "h01D", "h01C", "h025", "h009", "h007", "h01F",   null, "h05I", "h01M" },
-            new string[] { "h04A", "h03X", "h045", "h042", "h040",   null, "h060", "h05Z", "h061",   null },
+            new string[] { "h04C", "h03Y", "h045", "h042", "h040",   null, "h060", "h05Z", "h061",   null },
             new string[] { "h08X", "h00T", "h00V", "h06Y", "h070", "h09X", "h00Z", "h005", "h014", "h059" },
             new string[] { "h000", "h003", "h004", "h015", "h037", "h00K", "h010",   null, "h006", "h05G" },
             new string[] { "h05J", "h05X", "h05M", "h05T", "h05V", "h05U", "h09T", "h06J", "h05L",   null },
