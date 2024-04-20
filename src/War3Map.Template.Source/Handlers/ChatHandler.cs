@@ -258,7 +258,7 @@ namespace War3Map.Template.Source
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
                     string blzId = "h030";
-                    for (int i = 0; i < 1; i++)
+                    for (int i = 0; i < 0; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);

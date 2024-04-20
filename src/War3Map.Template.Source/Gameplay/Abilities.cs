@@ -584,6 +584,20 @@ namespace War3Map.Template.Source
                     Buff.CastOnTarget(uAttacker, ID.AbilityLightningEleStun, abilityLevel: 2);
                 }
             }*/
+            else if (idAttacker == ID.energyTower)
+            {
+                //if (true)
+                if (GetRandomInt(0, 99) < 15)
+                {
+                    General.Error("Brian");
+                    player p = GetOwningPlayer(uAttacker);
+                    float x = GetUnitX(uAttacker);
+                    float y = GetUnitY(uAttacker);
+                    Buff.CastOnTarget(uVictim, ID.energyTowerChainLightning, p, missileOriginUnit: uAttacker);
+                    //Buff.CastOnLocation(x, y, ID.energyTowerChainLightning, p, UseCastTargetDummy: true, uniqueDummy: true);
+                    General.Error("Brian2");
+                }
+            }
             else if (idAttacker == ID2.GreaterFireEle)
             {
                 if (GetRandomInt(0, 99) < 2)

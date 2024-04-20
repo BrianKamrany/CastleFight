@@ -60,6 +60,8 @@ namespace War3Map.Template.Source
         static public readonly int AutocastTargetDummy = FourCC("u00H");
         static public readonly int CastTargetDummy = FourCC("u00J");
 
+        static public readonly int energyTower = FourCC("h05L");
+        static public readonly int energyTowerChainLightning = FourCC("A0IK");
         static public readonly int Warlock = FourCC("n005");
         static public readonly int Paladin = FourCC("h03C");
         static public readonly int HolyWarrior = FourCC("h074");
@@ -609,6 +611,7 @@ namespace War3Map.Template.Source
             { ID.AbilityTornado, OrderId("waterelemental") },
             { ID.AbilityElementalFrostNova, OrderId("frostnova") },
             { ID.AbilityElementalChainLightning, OrderId("chainlightning") },
+            { ID.energyTowerChainLightning, OrderId("chainlightning") },
             { ID.AbilityMeteorShower, OrderId("rainoffire") },
             { ID.AbilityBlizzard, OrderId("blizzard") },
             { ID.AbilityMonsoon, OrderId("monsoon") },
