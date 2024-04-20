@@ -586,16 +586,12 @@ namespace War3Map.Template.Source
             }*/
             else if (idAttacker == ID.energyTower)
             {
-                //if (true)
                 if (GetRandomInt(0, 99) < 15)
                 {
-                    General.Error("Brian");
                     player p = GetOwningPlayer(uAttacker);
                     float x = GetUnitX(uAttacker);
                     float y = GetUnitY(uAttacker);
-                    Buff.CastOnTarget(uVictim, ID.energyTowerChainLightning, p, missileOriginUnit: uAttacker);
-                    //Buff.CastOnLocation(x, y, ID.energyTowerChainLightning, p, UseCastTargetDummy: true, uniqueDummy: true);
-                    General.Error("Brian2");
+                    Buff.CastOnTarget(uVictim, ID.energyTowerChainLightning, p, missileOriginUnit: uAttacker, uniqueDummy: true);
                 }
             }
             else if (idAttacker == ID2.GreaterFireEle)
@@ -767,7 +763,11 @@ namespace War3Map.Template.Source
                 if (UniqueCastDummies.ContainsKey(u))
                 {
                     UniqueCastDummies.Remove(u);
-                    RemoveUnit(u);
+                    General.InvokeDelayed(() =>
+                    {
+                        RemoveUnit(u);
+                    }, 5f);
+                   
                 }
             }
         }

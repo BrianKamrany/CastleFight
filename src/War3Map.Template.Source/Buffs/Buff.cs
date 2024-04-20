@@ -141,12 +141,17 @@ namespace War3Map.Template.Source
             UnitRemoveAbility(Caster, abilityID);
         }
 
-        static public bool CastOnTarget(unit targetUnit, int abilityID, player asPlayer = null, int abilityLevel = 1, unit missileOriginUnit = null, bool EnergyShieldApplies = false)
+        static public bool CastOnTarget(unit targetUnit, int abilityID, player asPlayer = null, int abilityLevel = 1, unit missileOriginUnit = null, bool EnergyShieldApplies = false, bool uniqueDummy = false)
         {
             int orderID;
             if (!ID3.AbilityToOrderId.TryGetValue(abilityID, out orderID))
             {
                 General.Error("Error: Order ID missing for CastOnTarget ability " + abilityID);
+                return false;
+            }
+            if (uniqueDummy && missileOriginUnit == null)
+            {
+                General.Error("Error: missileOriginUnit missing for CastOnTarget uniqueDummy ability " + abilityID);
                 return false;
             }
 
@@ -167,10 +172,15 @@ namespace War3Map.Template.Source
                 }
             }
 
-            unit Caster = CasterPerPlayer[asPlayer != null ? asPlayer : PassivePlayer];
+            unit Caster = uniqueDummy ? CreateUnit(asPlayer != null ? asPlayer : PassivePlayer, ID.CastDummy, GetUnitX(missileOriginUnit), GetUnitY(missileOriginUnit), 0f) : CasterPerPlayer[asPlayer != null ? asPlayer : PassivePlayer];
             float targetX = GetUnitX(targetUnit);
             float targetY = GetUnitY(targetUnit);
             fogmodifier fm = null;
+
+            if (uniqueDummy)
+            {
+                Abilities.Instance.UniqueCastDummies.Add(Caster, 0);
+            }
             if (asPlayer != null && !IsVisibleToPlayer(targetX, targetY, asPlayer))
             {
                 fm = CreateFogModifierRadius(asPlayer, FOG_OF_WAR_VISIBLE, targetX, targetY, 250f, true, true);
@@ -200,7 +210,11 @@ namespace War3Map.Template.Source
                 FogModifierStop(fm);
                 DestroyFogModifier(fm);
             }
-            UnitRemoveAbility(Caster, abilityID);
+            if (!uniqueDummy)
+            {
+                UnitRemoveAbility(Caster, abilityID);
+            }
+
             return true;
         }
 

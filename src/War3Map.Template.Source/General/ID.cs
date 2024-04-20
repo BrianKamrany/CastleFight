@@ -88,6 +88,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityCeremonialBuffArm = FourCC("A08L");
         static public readonly int AbilityCeremonialBuffLife = FourCC("A03D");
         static public readonly int AbilityCeremonialBuff1Demolish = FourCC("A08R");
+        static public readonly int footman = FourCC("hfoo");
         static public readonly int defender = FourCC("h03A");
         static public readonly int AbilityCeremonialBuff2Crit = FourCC("A05I");
         static public readonly int AbilityCeremonialBuff3Evasion = FourCC("A08M");

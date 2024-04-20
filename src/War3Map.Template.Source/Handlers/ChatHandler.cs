@@ -266,8 +266,8 @@ namespace War3Map.Template.Source
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }/**/
                     //string blzId2 = "o004";
-                    string blzId2 = "h03A";
-                    for (int i = 0; i < 3; i++)
+                    string blzId2 = "hfoo";
+                    for (int i = 0; i < 10; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
                         int unitBlzId = FourCC(blzId2);
