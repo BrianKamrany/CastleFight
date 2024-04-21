@@ -458,6 +458,8 @@ namespace War3Map.Template.Source
         static public readonly int ItemDmg4x = FourCC("I007");
         static public readonly int ItemDmg6x = FourCC("I00F");
         static public readonly int ItemStoneScroll = FourCC("I005");
+        static public readonly int ItemLightningOrb = FourCC("I006");
+        static public readonly int ItemCrystalBall = FourCC("I00H");
         static public readonly int AbilityAuraDmg2x = FourCC("A06D");
         static public readonly int AbilityAuraDmg3x = FourCC("A0IF");
         static public readonly int AbilityAuraDmg4x = FourCC("A06C");

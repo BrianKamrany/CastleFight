@@ -67,6 +67,11 @@ namespace War3Map.Template.Source
                 }, 30f);
                 RemoveItem(it);
             }
+            else if (itemID == ID2.ItemLightningOrb)
+            {
+                unit u = GetManipulatingUnit();
+                UnitAddItemByIdSwapped(ID2.ItemCrystalBall, u);
+            }
         }
 
     }

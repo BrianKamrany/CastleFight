@@ -20,7 +20,7 @@ namespace War3Map.Template.Source
 
     class General
     {
-        // public static bool DebugMode = false;
+        //public static bool DebugMode = false;
         public static bool DebugMode = true;
 
         public static readonly float CliffHeight = 128f;

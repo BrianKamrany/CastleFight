@@ -945,7 +945,7 @@ namespace War3Map.Template.Source
                         DestroyEffect(e1);
                         DestroyEffect(e2);
                     }, 1.2f);
-                    int selection = GetRandomInt(0, 7);
+                    int selection = GetRandomInt(0, 6);
                     if (selection == 0)
                     {
                         ExplodeUnitBJ(uTarget);
@@ -959,24 +959,17 @@ namespace War3Map.Template.Source
                         float xTarget = GetUnitX(uTarget);
                         float yTarget = GetUnitY(uTarget);
                         ExplodeUnitBJ(uTarget);
-                        CreateUnit(p, ID.Mutation, xTarget, yTarget, 0f);
+                        unit created = CreateUnit(p, ID.Mutation, xTarget, yTarget, 0f);
+                        UnitInfo.ReorderUnit(created);
                     }
                     else if (selection == 3)
                     {
                         UnitDamageTarget(u, uTarget, 500f, false, true, ATTACK_TYPE_NORMAL, DAMAGE_TYPE_FIRE, WEAPON_TYPE_WHOKNOWS);
                     }
-                    else if (selection == 4)
+                    else if (selection == 4 || selection == 5)
                     {
                         Buff.CastOnTarget(uTarget, GetRandomInt(0, 1) == 0 ? ID.AbilityBanish : ID.AbilityHex);
                         UnitInfo.ReorderUnit(uTarget);
-                    }
-                    else if (selection == 5)
-                    {
-                        UnitAddAbility(uTarget, ID.AbilityItem400HP);
-                        UnitAddAbility(uTarget, ID.AbilityItem25DMG);
-                        SetUnitLifePercentBJ(uTarget, 100f);
-                        DestroyEffect(AddSpecialEffectTarget(Models.Avatar, uTarget, "chest"));
-                        SetUnitScalePercent(uTarget, 110f, 110f, 110f);
                     }
                     else if (selection == 6)
                     {
@@ -1765,7 +1758,7 @@ namespace War3Map.Template.Source
                             SetUnitOwner(shop, prevShopOwner, false);
                         }
                     }
-                }/**/
+                }
                 if (ID2.AbilityBuyToMerc.TryGetValue(abilID, out itemID))
                 {
                     int cost;
