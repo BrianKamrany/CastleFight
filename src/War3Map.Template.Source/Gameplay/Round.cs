@@ -210,7 +210,7 @@ namespace War3Map.Template.Source
                     if (soldUnitID == ID.Builders[i])
                     {
                         BuilderBanned[i] = true;
-                        General.MsgAll("Race banned: |cffffcc00" + ID.BuildersNames[i] + "|r");
+                        General.MsgAll(selectingPlayerInfo.PlayerColor + selectingPlayerInfo.Name + "|r" + " banned |cffffcc00" + ID.BuildersNames[i] + "|r");
                         break;
                     }
                 }
@@ -231,7 +231,7 @@ namespace War3Map.Template.Source
                     {
                         BuilderSelected[i] = true;
                         selectingPlayerInfo.BuilderSelected = soldUnitID;
-                        General.Debug("Player selected builder: |cffffcc00" + ID.BuildersNames[i] + "|r");
+                        General.MsgAll(selectingPlayerInfo.PlayerColor + selectingPlayerInfo.Name + "|r" + " selected |cffffcc00" + ID.BuildersNames[i] + "|r");
                         break;
                     }
                 }
@@ -523,7 +523,8 @@ namespace War3Map.Template.Source
             {
                 player selectingPlayer = GetOwningPlayer(CurrentSelector);
                 PlayerInfo selectingPlayerInfo = PlayerInfo.FromBlzPlayer(selectingPlayer);
-                SelRandomRaceForPlayer(selectingPlayerInfo);
+                int index = SelRandomRaceForPlayer(selectingPlayerInfo);
+                General.MsgAll(selectingPlayerInfo.PlayerColor + selectingPlayerInfo.Name + "|r" + " randomed |cffffcc00" + ID.BuildersNames[index] + "|r");
                 RemoveUnit(CurrentSelector);
                 CurrentSelector = null;
                 RemoveUnit(CurrentSelector2);
@@ -545,7 +546,7 @@ namespace War3Map.Template.Source
             }
         }
 
-        protected void BanRandomRace()
+        protected int BanRandomRace()
         {
             BuildersBanned++;
             int rndOffset = GetRandomInt(0, BuilderBanned.Length - 1);
@@ -555,18 +556,20 @@ namespace War3Map.Template.Source
                 if (!BuilderBanned[index])
                 {
                     BuilderBanned[index] = true;
-                    General.MsgAll("Race banned: |cffffcc00" + ID.BuildersNames[index] + "|r");
-                    break;
+                    General.MsgAll("Randomly banned |cffffcc00" + ID.BuildersNames[index] + "|r");
+                    return index;
                 }
             }
+            return -1;
         }
 
-        protected void SelRandomRaceForPlayer(PlayerInfo p)
+        protected int SelRandomRaceForPlayer(PlayerInfo p)
         {
             BuildersSelected++;
             if (Modes.AllUlti)
             {
                 p.BuilderSelected = ID.Builders[ID.Builders.Length - 1];
+                return ID.Builders.Length - 1;
             }
             else
             {
@@ -579,10 +582,11 @@ namespace War3Map.Template.Source
                         BuilderSelected[index] = true;
                         p.BuilderSelected = ID.Builders[index];
                         p.lastBuilderSelected = ID.Builders[index];
-                        break;
+                        return index;
                     }
                 }
             }
+            return -1;
         }
 
         public float GetRoundTime()
