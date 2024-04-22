@@ -21,6 +21,7 @@ namespace War3Map.Template.Source
         static public bool UniqueRaces = false;
         //static public bool Taxes = true;
         static public bool Statues = false;
+        static public bool noMercenaries = false;
         static public bool AllUlti = false;
         static public bool KnownUlti = true;
         static public int NumRounds = 1;
@@ -65,6 +66,7 @@ namespace War3Map.Template.Source
             if (NumRaceBans > 0) s += "|cffffcc00" + NumRaceBans + "|r race bans|n";
             if (desync) s += "Desync|n";
             if (UniqueRaces) s += "Unique races|n";
+            if (noMercenaries) s += "No mercenaries|n";
             //if (Statues) s += "Sacrificial statues|n";
             if (NoArtillery) s += "No artillery|n";
             if (TimeLimit < 10000) s += "Time limit: |cffFF0303" + ((int)TimeLimit) / 60 + "|r minutes|n";
@@ -93,6 +95,7 @@ namespace War3Map.Template.Source
             }
             if (NumRaceBans > 0) s += " ban" + NumRaceBans;
             if (UniqueRaces) s += " ur";
+            if (noMercenaries) s += " nomerc";
             if (NoArtillery) s += " na";
             //if (Statues) s += " statues";
             if (!KnownUlti) s += " hu";
@@ -207,7 +210,7 @@ namespace War3Map.Template.Source
                         General.MsgAll(col + NumRounds + " rounds.");
                     }
                 }
-                else if (tokens[i].StartsWith("pr"))
+                else if (tokens[i].StartsWith("pr") || tokens[i].StartsWith("dr"))
                 {
                     AnyModesEntered = true;
                     RandomRaces = false;
@@ -242,7 +245,6 @@ namespace War3Map.Template.Source
                         General.MsgAll(col + NumRounds + " rounds.");
                     }
                 }
-
                 else if (tokens[i].StartsWith("um"))
                 {
                     AnyModesEntered = true;
@@ -275,6 +277,12 @@ namespace War3Map.Template.Source
                         NumRaceBans = temp;
                     }
                     General.MsgAll(col + NumRaceBans + " |rraces will be banned per team.");
+                }
+                else if (tokens[i].StartsWith("nomerc") || tokens[i].StartsWith("nm"))
+                {
+                    AnyModesEntered = true;
+                    noMercenaries = true;
+                    General.MsgAll("No mercenaries.");
                 }
                 else if (tokens[i].StartsWith("it"))
                 {

@@ -116,7 +116,7 @@ namespace War3Map.Template.Source
             }
         }
 
-        static public void UpdateTitle()
+        /*static public void UpdateTitle()
         {
             if (mb != null)
             {
@@ -124,7 +124,7 @@ namespace War3Map.Template.Source
                 MultiboardDisplay(mb, false);
                 MultiboardDisplay(mb, true);
             }
-        }
+        }*/
 
         static public void CreateBoard()
         {

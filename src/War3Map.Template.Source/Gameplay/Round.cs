@@ -632,7 +632,8 @@ namespace War3Map.Template.Source
                 if (PlayerInfo.Players[i].Involved && PlayerInfo.Players[i].TeamWest)
                 {
                     CastleWest = CreateUnit(PlayerInfo.Players[i].BlzPlayer, ID.Castle, PlayerConstants.CastleWest.X, PlayerConstants.CastleWest.Y, 270f);
-                    MercenaryCampWest = CreateUnit(Player(GetPlayerNeutralPassive()), ID.MercenaryCamp, PlayerConstants.MercenaryCampWest.X, PlayerConstants.MercenaryCampWest.Y, 270f);
+                    if (!Modes.noMercenaries)
+                        MercenaryCampWest = CreateUnit(Player(GetPlayerNeutralPassive()), ID.MercenaryCamp, PlayerConstants.MercenaryCampWest.X, PlayerConstants.MercenaryCampWest.Y, 270f);
                     break;
                 }
             }
@@ -641,7 +642,8 @@ namespace War3Map.Template.Source
                 if (PlayerInfo.Players[i].Involved && !PlayerInfo.Players[i].TeamWest)
                 {
                     CastleEast = CreateUnit(PlayerInfo.Players[i].BlzPlayer, ID.Castle, PlayerConstants.CastleEast.X, PlayerConstants.CastleEast.Y, 270f);
-                    MercenaryCampEast = CreateUnit(Player(GetPlayerNeutralPassive()), ID.MercenaryCamp, PlayerConstants.MercenaryCampEast.X, PlayerConstants.MercenaryCampEast.Y, 270f);
+                    if (!Modes.noMercenaries)
+                        MercenaryCampEast = CreateUnit(Player(GetPlayerNeutralPassive()), ID.MercenaryCamp, PlayerConstants.MercenaryCampEast.X, PlayerConstants.MercenaryCampEast.Y, 270f);
                     break;
                 }
             }
