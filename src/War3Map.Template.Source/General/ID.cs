@@ -75,7 +75,6 @@ namespace War3Map.Template.Source
         static public readonly int AbilityWarlockParasite = FourCC("A00K");
         static public readonly int AbilityGjallarhornBloodlust = FourCC("A016");
         static public readonly int lordBuriza = FourCC("n02O");
-        //static public readonly int wyvern = FourCC("o009");
         static public readonly int TrollTrapper = FourCC("n01O");
         static public readonly int TrollTrapperUlti = FourCC("n02G");
         static public readonly int AbilityEnsnare = FourCC("A06H");
@@ -104,12 +103,6 @@ namespace War3Map.Template.Source
         static public readonly int ChaosChampion = FourCC("n00Z");
         static public readonly int ChaosChampionRoar = FourCC("A03R");
         static public readonly int TowerRuin = FourCC("h05I");
-        static public readonly int Mutation = FourCC("n01S");
-        static public readonly int Lobster = FourCC("n00W");
-        static public readonly int Treant1 = FourCC("e00D");
-        static public readonly int Treant2 = FourCC("n01N");
-        static public readonly int GiantSpider = FourCC("n01N");
-        static public readonly int ForestSpider = FourCC("n00T");
         static public readonly int AbilityBanish = FourCC("A0BL");
         static public readonly int AbilityHex = FourCC("A018");
         static public readonly int AbilityStormBolt = FourCC("A06S");
@@ -415,6 +408,13 @@ namespace War3Map.Template.Source
 
     static class ID2
     {
+        static public readonly int Mutation = FourCC("n01S");
+        static public readonly int Lobster = FourCC("n00W");
+        static public readonly int Treant1 = FourCC("e00D");
+        static public readonly int Treant2 = FourCC("e00H");
+        static public readonly int GiantSpider = FourCC("n01N");
+        static public readonly int ForestSpider = FourCC("n00T");
+        //static public readonly int wyvern = FourCC("o009");
         static public readonly int Mushroom = FourCC("h047");
         static public readonly int AbilityMushroomIceShot = FourCC("A0AK");
         static public readonly int FrostLauncher1 = FourCC("h048");

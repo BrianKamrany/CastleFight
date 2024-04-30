@@ -961,7 +961,7 @@ namespace War3Map.Template.Source
                         float xTarget = GetUnitX(uTarget);
                         float yTarget = GetUnitY(uTarget);
                         ExplodeUnitBJ(uTarget);
-                        unit created = CreateUnit(p, ID.Mutation, xTarget, yTarget, 0f);
+                        unit created = CreateUnit(p, ID2.Mutation, xTarget, yTarget, 0f);
                         UnitInfo.ReorderUnit(created);
                     }
                     else if (selection == 3)
@@ -1576,12 +1576,19 @@ namespace War3Map.Template.Source
                 }
                 float x = GetUnitX(uTarget);
                 float y = GetUnitY(uTarget);
-                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x + 90f, y, 0f), ID2.BuffTimedLife, 15f);
+                /*UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x + 90f, y, 0f), ID2.BuffTimedLife, 15f);
                 UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x - 90f, y, 0f), ID2.BuffTimedLife, 15f);
                 UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x + 40f, y + 60f, 0f), ID2.BuffTimedLife, 15f);
                 UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x + 40f, y - 60f, 0f), ID2.BuffTimedLife, 15f);
                 UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x - 40f, y + 60f, 0f), ID2.BuffTimedLife, 15f);
-                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x - 40f, y - 60f, 0f), ID2.BuffTimedLife, 15f);
+                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x - 40f, y - 60f, 0f), ID2.BuffTimedLife, 15f);*/
+
+                CreateUnit(p, ID2.Tentacle, x + 90f, y, 0f);
+                CreateUnit(p, ID2.Tentacle, x - 90f, y, 0f);
+                CreateUnit(p, ID2.Tentacle, x + 40f, y + 60f, 0f);
+                CreateUnit(p, ID2.Tentacle, x + 40f, y - 60f, 0f);
+                CreateUnit(p, ID2.Tentacle, x - 40f, y + 60f, 0f);
+                CreateUnit(p, ID2.Tentacle, x - 40f, y - 60f, 0f);
             }
             else if (id == ID2.AncientAnnihilator)
             {
@@ -1969,8 +1976,34 @@ namespace War3Map.Template.Source
                 float y = GetUnitY(unitSummoned);
                 RemoveUnit(unitSummoned);
                 unit unitReplacement = CreateUnit(player, ID2.GreaterFireEle, x, y, 0f);
-                UnitInfo.registerNewAdhocUnit(unitReplacement);
+                UnitInfo.registerNewAdhocUnit(unitReplacement, summoned: true);
+            } else if (idSummoned == ID2.Lobster)
+            {
+                player player = GetOwningPlayer(unitSummoner);
+                float x = GetUnitX(unitSummoned);
+                float y = GetUnitY(unitSummoned);
+                RemoveUnit(unitSummoned);
+                unit unitReplacement = CreateUnit(player, ID2.Lobster, x, y, 0f);
+                UnitInfo.registerNewAdhocUnit(unitReplacement, summoned: true);
             }
+            else if (idSummoned == ID2.Treant1)
+            {
+                summonedToRealUnit(unitSummoned);
+            }
+            else if (idSummoned == ID2.Treant2)
+            {
+                summonedToRealUnit(unitSummoned);
+            }
+        }
+
+        public void summonedToRealUnit(unit unitSummoned)
+        {
+            player player = GetOwningPlayer(unitSummoned);
+            float x = GetUnitX(unitSummoned);
+            float y = GetUnitY(unitSummoned);
+            RemoveUnit(unitSummoned);
+            unit unitReplacement = CreateUnit(player, GetUnitTypeId(unitSummoned), x, y, 0f);
+            UnitInfo.registerNewAdhocUnit(unitReplacement, summoned: true);
         }
     }
 }

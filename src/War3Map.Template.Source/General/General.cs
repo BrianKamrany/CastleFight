@@ -20,8 +20,8 @@ namespace War3Map.Template.Source
 
     class General
     {
-        //public static bool DebugMode = false;
-        public static bool DebugMode = true;
+        public static bool DebugMode = false;
+        //public static bool DebugMode = true;
 
         public static readonly float CliffHeight = 128f;
         public static readonly float PI = (float)System.Math.PI;
@@ -180,12 +180,14 @@ namespace War3Map.Template.Source
         static public bool IsUnitSummoned(unit u)
         {
             int id = GetUnitTypeId(u);
-            return id == ID.Mutation || id == ID.Lobster
-                || id == ID.Treant1 || id == ID.Treant2 || id == ID.GiantSpider || id == ID.ForestSpider
+            return id == ID2.Mutation || id == ID2.Lobster
+                || id == ID2.Treant1 || id == ID2.Treant2 || id == ID2.GiantSpider || id == ID2.ForestSpider
                 || id == ID2.SkeletonWarrior || id == ID2.SkeletonArcher || id == ID2.SkeletalMage
                 || id == ID2.GreaterSkeletonWarrior || id == ID2.GreaterSkeletonArcher || id == ID2.GreaterSkeletalMage
                 || id == ID2.SkeletalHero || id == ID2.SkeletalGeneral
-                || id == ID2.VampireLesser || id == ID2.Vampire || id == ID2.Tentacle;
+                || id == ID2.VampireLesser || id == ID2.Vampire
+                //|| id == ID2.GreaterFireEle || id == ID2.GreaterWaterElemental
+                || id == ID2.Tentacle;
         }
 
         /*static public bool IsUnitSummoned(unit u)
