@@ -132,7 +132,6 @@ namespace War3Map.Template.Source
 
             UnitAddAbility(unit, ID.AbilityRallypoint);
             UnitInfo.ReorderUnit(unit);
-
             return info;
         }
 
@@ -179,7 +178,7 @@ namespace War3Map.Template.Source
                 id = ID2.RaisedSkeletonsLvl1[GetRandomInt(0, ID2.RaisedSkeletonsLvl1.Length - 1)];
                 DestroyEffect(AddSpecialEffect(Models.RaiseDead, x, y));
                 BlzUnit = CreateUnit(p, id, x, y, 0f);
-                UnitInfo.ReorderUnit(BlzUnit);
+                UnitInfo.registerNewAdhocUnit(BlzUnit, summoned: true);
             }
             else if (id == ID2.DummyRaisedGhoul2)
             {
@@ -190,7 +189,7 @@ namespace War3Map.Template.Source
                 id = ID2.RaisedSkeletonsLvl2[GetRandomInt(0, ID2.RaisedSkeletonsLvl2.Length - 1)];
                 DestroyEffect(AddSpecialEffect(Models.RaiseDead, x, y));
                 BlzUnit = CreateUnit(p, id, x, y, 0f);
-                UnitInfo.ReorderUnit(BlzUnit);
+                UnitInfo.registerNewAdhocUnit(BlzUnit, summoned: true);
             }
             else if (id == ID2.DummyRaisedGhoul3)
             {
@@ -203,7 +202,7 @@ namespace War3Map.Template.Source
                 BlzUnit = CreateUnit(p, id, x, y, 0f);
                 UnitAddAbility(BlzUnit, ID2.AbilityLichSkeleArmor);
                 UnitAddAbility(BlzUnit, ID2.AbilityLichSkeleDamage);
-                UnitInfo.ReorderUnit(BlzUnit);
+                UnitInfo.registerNewAdhocUnit(BlzUnit, summoned: true);
             }
             LastUnitRegisterDebugVar = 2;
             UnitInfo info = new UnitInfo(BlzUnit);
@@ -287,7 +286,7 @@ namespace War3Map.Template.Source
             UnitMap.TryGetValue(u, out info);
             if (DebugUnitsInUnitMap != UnitMap.Count)
             {
-                General.Error("DebugUnitsInUnitMap != UnitMap.Count");
+                //General.Error("DebugUnitsInUnitMap != UnitMap.Count");
                 DebugUnitsInUnitMap = UnitMap.Count;
             }
             return info;

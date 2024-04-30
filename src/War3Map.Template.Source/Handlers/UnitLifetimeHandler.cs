@@ -64,10 +64,10 @@ namespace War3Map.Template.Source
                     int bounty = bountyBase + dice * sides;
                     int taxedBounty = Round.CalculateBountyTax(bounty);
                     int adjustment = -1 * (bounty - taxedBounty);
-                    if (adjustment != 0)
+                    player blzp = GetOwningPlayer(uKiller);
+                    if (GetUnitTypeId(u) != ID.lordBuriza && adjustment != 0)
                     {
                         //General.MsgAll("Unit has died: " + bounty + " : " + adjustment);
-                        player blzp = GetOwningPlayer(uKiller);
                         AdjustPlayerStateBJ(adjustment, blzp, PLAYER_STATE_RESOURCE_GOLD);
                     }
                     //PlayerInfo p = PlayerInfo.FromBlzPlayer(blzp);

@@ -179,12 +179,23 @@ namespace War3Map.Template.Source
 
         static public bool IsUnitSummoned(unit u)
         {
-            return IsUnitType(u, UNIT_TYPE_SUMMONED) || UnitHasBuffBJ(u, ID2.BuffTimedLife) || UnitHasBuffBJ(u, ID2.BuffSummonedUnit);
+            int id = GetUnitTypeId(u);
+            return id == ID.Mutation || id == ID.Lobster
+                || id == ID.Treant1 || id == ID.Treant2 || id == ID.GiantSpider || id == ID.ForestSpider
+                || id == ID2.SkeletonWarrior || id == ID2.SkeletonArcher || id == ID2.SkeletalMage
+                || id == ID2.GreaterSkeletonWarrior || id == ID2.GreaterSkeletonArcher || id == ID2.GreaterSkeletalMage
+                || id == ID2.SkeletalHero || id == ID2.SkeletalGeneral
+                || id == ID2.VampireLesser || id == ID2.Vampire || id == ID2.Tentacle;
         }
+
+        /*static public bool IsUnitSummoned(unit u)
+        {
+            return IsUnitType(u, UNIT_TYPE_SUMMONED) || UnitHasBuffBJ(u, ID2.BuffTimedLife) || UnitHasBuffBJ(u, ID2.BuffSummonedUnit);
+        }*/
 
         static public bool IsUnitSummonedOrDummy(unit u)
         {
-            return GetUnitPointValue(u) == General.DummyPointValue || IsUnitType(u, UNIT_TYPE_SUMMONED) || UnitHasBuffBJ(u, ID2.BuffTimedLife) || UnitHasBuffBJ(u, ID2.BuffSummonedUnit);
+            return GetUnitPointValue(u) == General.DummyPointValue || IsUnitSummoned(u);
         }
 
         static public float Sin(float FactorFromZeroToOne)

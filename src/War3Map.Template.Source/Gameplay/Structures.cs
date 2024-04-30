@@ -362,11 +362,12 @@ namespace War3Map.Template.Source
 
             if (unitId == ID.lordBuriza)
             {
-                General.InvokeDelayed(() =>
-                {
-                    UnitInfo.RegisterNewUnit(unit);
-                    UnitInfo.ReorderUnit(unit);
-                }, 0.1f);
+                UnitInfo.registerNewAdhocUnit(unit);
+
+                player p = GetOwningPlayer(unit);
+                int goldCost = GetUnitGoldCost(unitId);
+                PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
+                pInfo.income += (float)goldCost / IncIncreaseGoldCostThreshold;
             }
         }
 

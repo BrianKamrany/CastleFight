@@ -107,7 +107,7 @@ namespace War3Map.Template.Source
                     float x = GetUnitX(u);
                     float y = GetUnitY(u);
                     unit uSpawned = CreateUnit(p, ID2.VampireLesser, x, y, 0f);
-                    UnitInfo.ReorderUnit(uSpawned);
+                    UnitInfo.registerNewAdhocUnit(uSpawned, summoned: true);
                     DestroyEffect(AddSpecialEffect(Models.PossessionMissile, x, y));
                     ExplodeUnitBJ(u);
                     return;
@@ -121,30 +121,8 @@ namespace War3Map.Template.Source
                     float x = GetUnitX(u);
                     float y = GetUnitY(u);
                     unit uSpawned = CreateUnit(p, ID2.Vampire, x, y, 0f);
+                    UnitInfo.registerNewAdhocUnit(uSpawned, summoned: true);
                     DestroyEffect(AddSpecialEffect(Models.PossessionMissile, x, y));
-                    General.InvokeDelayed(() =>
-                    {
-                        if (UnitAlive(uSpawned))
-                        {
-                            UnitInfo info = UnitInfo.GetUnitInfo(uSpawned);
-                            if (info != null)
-                            {
-                                if (info.IsTeamWest)
-                                {
-                                    UnitInfo.AdditionalSummonedUnitsToReorderWest.Add(info);
-                                }
-                                else
-                                {
-                                    UnitInfo.AdditionalSummonedUnitsToReorderEast.Add(info);
-                                }
-                                UnitInfo.ReorderUnit(uSpawned);
-                            }
-                            else
-                            {
-                                General.Error("Spawned Vampire has no UnitInfo.");
-                            }
-                        }
-                    }, 0.5f);
                     ExplodeUnitBJ(u);
                     return;
                 }
@@ -432,6 +410,15 @@ namespace War3Map.Template.Source
                     Instance.ArtilleriesEast.Add(u.BlzUnit);
                 }
             }
+            else if (id == ID.lordBuriza)
+            {
+                float x = GetUnitX(u.BlzUnit);
+                float y = GetUnitY(u.BlzUnit);
+
+                SetUnitX(u.BlzUnit, u.IsTeamWest ? x : x + 250);
+                SetUnitY(u.BlzUnit, u.IsTeamWest ? y + 300 : y + 300);
+                //SetUnitFacing(u.BlzUnit, u.IsTeamWest ? 0f : 180.0f);
+            }
         }
 
         public void OnUnitDamaged()
@@ -554,7 +541,7 @@ namespace War3Map.Template.Source
                     IssueImmediateOrder(uVictim, "berserk");
                 }
             }
-            else if (idVictim == ID.GreaterWindElemental)
+            else /*if (idVictim == ID.GreaterWindElemental)
             {
                 if (GetUnitLifePercent(uVictim) < 10f && GetUnitAbilityLevel(uVictim, ID2.AbilityParasiteWindElemental) == 0)
                 {
@@ -563,7 +550,7 @@ namespace War3Map.Template.Source
                     IssueImmediateOrder(uVictim, "parasiteon");
                 }
             }
-            else if (idVictim == ID.GreaterWaterElemental)
+            else*/ if (idVictim == ID.GreaterWaterElemental)
             {
                 if (BlzGetUnitAbilityCooldownRemaining(uVictim, ID.AbilityWaterIllusions) <= 0.0001f)
                 {
@@ -817,14 +804,29 @@ namespace War3Map.Template.Source
             else if (id == ID.lordBuriza)
             {
                 unit uTarget = GetSpellTargetUnit();
-                player p = GetOwningPlayer(u);
+                if (uTarget == null)
+                    return;
+
+                int uTargetType = GetUnitTypeId(uTarget);
+                bool assassin = uTargetType == ID.Assassin1 || uTargetType == ID.Assassin2;
+                bool heavyArmor = ConvertDefenseType(BlzGetUnitIntegerField(uTarget, UNIT_IF_DEFENSE_TYPE)) == DEFENSE_TYPE_LARGE;
+                float maxHp = GetUnitStateSwap(UNIT_STATE_MAX_LIFE, uTarget);
+                float hp = GetUnitStateSwap(UNIT_STATE_LIFE, uTarget);
+                bool injured = (maxHp == 0) ? true : (hp / maxHp) < 0.8;
+                bool legendary = GetUnitAbilityLevel(uTarget, ID.LegendaryAbility) > 0;
+                bool mercenary = uTargetType == ID.lordBuriza;
+                bool ignoreUnit = assassin || heavyArmor || injured || legendary || mercenary;
+
+                if (ignoreUnit)
+                    return;
 
                 float targetX = GetUnitX(u) + GetRandomInt(-50, 50);
                 float targetY = GetUnitY(u) - 100;
 
+                player p = GetOwningPlayer(u);
+                Buff.CastOnTarget(uTarget, ID.AbilityEnsnareLordBuriza, missileOriginUnit: u, asPlayer: p);
                 SetUnitX(uTarget, targetX);
                 SetUnitY(uTarget, targetY);
-                Buff.CastOnTarget(uTarget, ID.AbilityEnsnareLordBuriza, missileOriginUnit: u, asPlayer: p);
             }
             else if (id == ID.TrollTrapper)
             {
@@ -1365,7 +1367,7 @@ namespace War3Map.Template.Source
             else if (id == ID.StarfallObelisk)
             {
                 player p = GetOwningPlayer(u);
-                unit uTarget = Buff.FindTargetUnit(0, relativeTo: p, allowDoubleBuff: true, allied: false);
+                unit uTarget = Buff.FindTargetUnit(0, relativeTo: p, groundOnly: true, allowDoubleBuff: true, allied: false);
                 if (uTarget == null)
                 {
                     return;
@@ -1542,7 +1544,7 @@ namespace War3Map.Template.Source
                 DestroyEffect(AddSpecialEffect(Models.RaiseDead, x, y));
                 player p = GetOwningPlayer(u);
                 unit uSkele = CreateUnit(p, id, x, y, 0f);
-                UnitInfo.ReorderUnit(uSkele);
+                UnitInfo.registerNewAdhocUnit(uSkele, summoned: true);
             }
             else if (id == ID2.DeathPit)
             {

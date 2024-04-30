@@ -75,6 +75,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityWarlockParasite = FourCC("A00K");
         static public readonly int AbilityGjallarhornBloodlust = FourCC("A016");
         static public readonly int lordBuriza = FourCC("n02O");
+        //static public readonly int wyvern = FourCC("o009");
         static public readonly int TrollTrapper = FourCC("n01O");
         static public readonly int TrollTrapperUlti = FourCC("n02G");
         static public readonly int AbilityEnsnare = FourCC("A06H");
@@ -104,6 +105,11 @@ namespace War3Map.Template.Source
         static public readonly int ChaosChampionRoar = FourCC("A03R");
         static public readonly int TowerRuin = FourCC("h05I");
         static public readonly int Mutation = FourCC("n01S");
+        static public readonly int Lobster = FourCC("n00W");
+        static public readonly int Treant1 = FourCC("e00D");
+        static public readonly int Treant2 = FourCC("n01N");
+        static public readonly int GiantSpider = FourCC("n01N");
+        static public readonly int ForestSpider = FourCC("n00T");
         static public readonly int AbilityBanish = FourCC("A0BL");
         static public readonly int AbilityHex = FourCC("A018");
         static public readonly int AbilityStormBolt = FourCC("A06S");
@@ -114,6 +120,7 @@ namespace War3Map.Template.Source
         static public readonly int Eraser1 = FourCC("h01M");
         static public readonly int Eraser2 = FourCC("h01W");
         static public readonly int Eraser3 = FourCC("h01X");
+        static public readonly int broodMother = FourCC("n01W");
         static public readonly int ShrineOfDestruction = FourCC("h01E");
         static public readonly int ShrineOfDestructionAttackDummy = FourCC("h06C");
         static public readonly int HeroicShrine = FourCC("h05G");
@@ -435,6 +442,14 @@ namespace War3Map.Template.Source
         static public readonly int DummyRaisedGhoul3 = FourCC("u00E");
         static public readonly int AbilityLichSkeleArmor = FourCC("A089");
         static public readonly int AbilityLichSkeleDamage = FourCC("A088");
+        static public readonly int SkeletonWarrior = FourCC("u002");
+        static public readonly int SkeletonArcher = FourCC("n00D");
+        static public readonly int SkeletalMage = FourCC("u00A");
+        static public readonly int GreaterSkeletonWarrior = FourCC("u00B");
+        static public readonly int GreaterSkeletonArcher = FourCC("n01L");
+        static public readonly int GreaterSkeletalMage = FourCC("u003");
+        static public readonly int SkeletalHero = FourCC("n00C");
+        static public readonly int SkeletalGeneral = FourCC("n01M");
         static public readonly int[] RaisedSkeletonsLvl1 = { FourCC("u002"), FourCC("n00D"), FourCC("u00A") };
         static public readonly int[] RaisedSkeletonsLvl2 = { FourCC("u00B"), FourCC("n01L"), FourCC("u003"), FourCC("u00B"), FourCC("n01L"), FourCC("u003"), FourCC("n00C"), FourCC("n01M") };
         static public readonly int DeathPit = FourCC("h00A");
@@ -556,7 +571,7 @@ namespace War3Map.Template.Source
         };
         static public readonly Dictionary<int, int> MercToCost = new Dictionary<int, int>()
         {
-            { FourCC("n02O"), 200 } // Lord Buriza
+            { FourCC("n02O"), 225 } // Lord Buriza
         };
 
         static public readonly List<int> BloodFiendVariantsUnique = new List<int>() { FourCC("n00M"), FourCC("n00R"), FourCC("n00N"), FourCC("n00Q"), FourCC("n00O"), FourCC("n00P") };

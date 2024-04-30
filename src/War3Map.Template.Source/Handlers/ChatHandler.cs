@@ -257,16 +257,54 @@ namespace War3Map.Template.Source
                         unit building = CreateUnit(PlayerInfo.Players[0].BlzPlayer, buildingBlzId, -3800, 1000, 0f);
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
+                    string blzId = "e003";
+                    for (int i = 0; i < 0; i++)
+                    {
+                        General.Debug("Spawning " + blzId, 5f);
+                        int unitBlzId = FourCC(blzId);
+                        unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3800, 1000, 0f);
+                        //unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3250, 450, 0f);
+                        UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
+                    }/**/
+                    string blzId2 = "hfoo";
+                    //string blzId2 = "h03A";
+                    for (int i = 0; i < 6; i++)
+                    {
+                        General.Debug("Spawning " + blzId2, 5f);
+                        int unitBlzId = FourCC(blzId2);
+                        //unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2100, -450, 0f);
+                        unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2800, 1000, 0f);
+                        UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
+                    }/**/
+                    SetPlayerColorBJ(PlayerInfo.Players[0].BlzPlayer, PLAYER_COLOR_LIGHT_GRAY, true);
+                }
+
+                else if (s.StartsWith("y"))
+                {
+                    CreateFogModifierRect(PlayerInfo.Players[0].BlzPlayer, FOG_OF_WAR_VISIBLE, General.WholeMapRect, true, true);
+
+                    /*General.Debug("NumPlayers " + PlayerInfo.NumPlayers, 10f);
+                    General.Debug("NumActivePlayers " + PlayerInfo.NumActivePlayers, 10f);
+                    General.Debug("NumInvolvedPlayers " + PlayerInfo.NumInvolvedPlayers, 10f);*/
+
+                    //string blzId = s.Remove(0, 3).Trim(); h09P
+                    /*for (int i = 0; i < 5; i++)
+                    {
+                        General.Debug("Spawning " + blzId, 5f);
+                        int buildingBlzId = FourCC(blzId);
+                        unit building = CreateUnit(PlayerInfo.Players[0].BlzPlayer, buildingBlzId, -3800, 1000, 0f);
+                        IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
+                    }*/
                     string blzId = "h04I";
-                    for (int i = 0; i < 1; i++)
+                    for (int i = 0; i < 0; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);
                         unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3800, 1000, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }/**/
-                    //string blzId2 = "o004";
-                    string blzId2 = "hfoo";
+                    string blzId2 = "h03C";
+                    //string blzId2 = "h03A";
                     for (int i = 0; i < 10; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
