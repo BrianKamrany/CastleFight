@@ -26,7 +26,17 @@ namespace War3Map.Template.Source
         {
             string s = GetEventPlayerChatString();
 
-            if (s == "-mode" || s == "-modes")
+            if (s == "-c" || s == "-clear")
+            {
+                player player = GetTriggerPlayer();
+                force force = GetForceOfPlayer(player);
+                ClearTextMessagesBJ(force);
+                /*if (GetLocalPlayer() == player)
+                {
+                    ClearTextMessages();
+                }*/
+            }
+            else if (s == "-mode" || s == "-modes")
             {
                 player player = GetTriggerPlayer();
                 string modes = Modes.CreateFloatingTextString();
