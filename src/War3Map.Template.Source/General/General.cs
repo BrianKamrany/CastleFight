@@ -186,7 +186,7 @@ namespace War3Map.Template.Source
                 || id == ID2.GreaterSkeletonWarrior || id == ID2.GreaterSkeletonArcher || id == ID2.GreaterSkeletalMage
                 || id == ID2.SkeletalHero || id == ID2.SkeletalGeneral
                 || id == ID2.VampireLesser || id == ID2.Vampire
-                //|| id == ID2.GreaterFireEle || id == ID2.GreaterWaterElemental
+                || id == ID2.GreaterFireEle || id == ID.GreaterWaterElemental
                 || id == ID2.Tentacle;
         }
 

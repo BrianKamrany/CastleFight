@@ -303,7 +303,7 @@ namespace War3Map.Template.Source
             {
                 unit u = GetEnumUnit();
                 int id = GetUnitTypeId(u);
-                if (id == ID2.RepairGoblin || id == ID.LandMine || id == ID2.Tentacle || IsUnitType(u, UNIT_TYPE_SUMMONED))
+                if (id == ID2.RepairGoblin || id == ID.LandMine || id == ID2.Tentacle || General.IsUnitSummoned(u))
                 {
                     RemoveUnit(u);
                 }
