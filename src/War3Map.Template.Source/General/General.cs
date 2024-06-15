@@ -20,8 +20,8 @@ namespace War3Map.Template.Source
 
     class General
     {
-        //public static bool DebugMode = false;
-        public static bool DebugMode = true;
+        public static bool DebugMode = false;
+        //public static bool DebugMode = true;
 
         public static readonly float CliffHeight = 128f;
         public static readonly float PI = (float)System.Math.PI;
@@ -73,8 +73,9 @@ namespace War3Map.Template.Source
             }
         }
 
-        public static void MsgPlayer(player p, string s, float duration = 15f)
+        public static void MsgPlayer(player p, string s)
         {
+            float duration = 5f;
             DisplayTimedTextToPlayer(p, 0, 0, duration, s);
         }
 
@@ -88,8 +89,9 @@ namespace War3Map.Template.Source
 #endif
         }
 
-        public static void Error(string s, float duration = 30f)
+        public static void Error(string s)
         {
+            float duration = 5f;
 #if DEBUG
             if (DebugMode)
             {
@@ -101,7 +103,7 @@ namespace War3Map.Template.Source
                 if (!ErrorHappenedDisplayed)
                 {
                     ErrorHappenedDisplayed = true;
-                    DisplayTimedTextToPlayer(GetLocalPlayer(), 0, 0, duration, "|cffff0000Script warning occurred. See south-west corner.|r ");
+                    //DisplayTimedTextToPlayer(GetLocalPlayer(), 0, 0, duration, "|cffff0000Script warning occurred. See south-west corner.|r ");
                 }
             }
             CreateErrorFloatingText(s);

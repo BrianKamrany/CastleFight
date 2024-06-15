@@ -10,7 +10,7 @@ namespace War3Map.Template.Source
 {
     class CustomMultiboard
     {
-        protected static multiboard multiboard;
+        public static multiboard multiboard;
         protected static timer secondTimer;
         protected static multiboarditem roundTimer;
         protected static int timeRoundStarted;

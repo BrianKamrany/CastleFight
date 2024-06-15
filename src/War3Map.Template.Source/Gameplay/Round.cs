@@ -842,7 +842,7 @@ namespace War3Map.Template.Source
                 AdjustPlayerStateBJ(incomeTaxed, PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_RESOURCE_GOLD);
                 //PlayerInfo.Players[i].LastIncomeUntaxed = incomeInt;
                 PlayerInfo.Players[i].LastIncomeTaxed = incomeTaxed;
-                General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, "Income: |cffffcc00" + incomeTaxed + "|r", 3f);
+                General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, "Income: |cffffcc00" + incomeTaxed + "|r");
 
                 //AFK handling
                 if (PlayerInfo.Players[i].Active && !PlayerInfo.Players[i].AFK)

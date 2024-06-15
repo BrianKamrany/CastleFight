@@ -14,7 +14,7 @@ namespace War3Map.Template.Source
         //static public bool TaxCurrentlyActive = false;
         //static public bool CurrentlyReceivingIncome = false;
         static protected trigger TriggerGoldChanged;
-        static public float AFKTimeoutSeconds = 120f;
+        static public float AFKTimeoutSeconds = 180f;
 
         public string Name;
         public bool Active; //Not true if player left the game.

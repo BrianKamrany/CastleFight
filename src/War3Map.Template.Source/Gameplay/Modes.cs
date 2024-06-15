@@ -27,7 +27,7 @@ namespace War3Map.Template.Source
         static public int NumRounds = 1;
         static public int NumRaceBans = 0;
         static public int StartIncome = 5;
-        static public int StartGold = 250;
+        static public int StartGold = 275;
         static public int StartLumber = 125;
         static public int StartFood = 1;
         static public int ExtraPlayersWest = 0;

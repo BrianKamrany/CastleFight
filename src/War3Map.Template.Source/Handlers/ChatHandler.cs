@@ -4,6 +4,7 @@ using static War3Api.Blizzard;
 using War3Map.Template.Common.Constants;
 using System;
 using System.Drawing;
+using System.Text.RegularExpressions;
 
 namespace War3Map.Template.Source
 {
@@ -36,6 +37,21 @@ namespace War3Map.Template.Source
                     ClearTextMessages();
                 }*/
             }
+            else if (s == "-mb" || s == "-board" || s == "-multiboard")
+            {
+                player player = GetTriggerPlayer();
+                if (GetLocalPlayer() == player)
+                {
+                    MultiboardDisplay(CustomMultiboard.multiboard, false);
+                }
+            }
+            else if (s.StartsWith("-color"))
+            {
+                player player = GetTriggerPlayer();
+                string digits = s.Split(' ')[s.Split(' ').Length - 1];
+                int colorIndex = int.Parse(digits);
+                SetPlayerColorBJ(player, ID3.playerColors[colorIndex - 1], true);
+            }
             else if (s == "-mode" || s == "-modes")
             {
                 player player = GetTriggerPlayer();
@@ -44,7 +60,7 @@ namespace War3Map.Template.Source
                 for (int i = 0; i < modesArray.Length; i++)
                 {
                     string partialMode = modesArray[i];
-                    General.MsgPlayer(player, partialMode, 8f);
+                    General.MsgPlayer(player, partialMode);
                 }
 
                 /*force force = GetForceOfPlayer(player);
@@ -84,11 +100,11 @@ namespace War3Map.Template.Source
                 pInfo.DisplaySyncMsg = !pInfo.DisplaySyncMsg;
                 if (pInfo.DisplaySyncMsg)
                 {
-                    General.MsgPlayer(pInfo.BlzPlayer, "You will see sync messages from now on.", 3f);
+                    General.MsgPlayer(pInfo.BlzPlayer, "You will see sync messages from now on.");
                 }
                 else
                 {
-                    General.MsgPlayer(pInfo.BlzPlayer, "You will no longer see sync messages.", 3f);
+                    General.MsgPlayer(pInfo.BlzPlayer, "You will no longer see sync messages.");
                 }
             }
             else if (s == "-xr" || s == "-agree")
@@ -117,7 +133,7 @@ namespace War3Map.Template.Source
                 }
                 else
                 {
-                    General.MsgPlayer(pInfo.BlzPlayer, "Already reached the maximum number of rounds (9).", 3f);
+                    General.MsgPlayer(pInfo.BlzPlayer, "Already reached the maximum number of rounds (9).");
                 }
             }
             else if (s == "-draw")
@@ -146,7 +162,7 @@ namespace War3Map.Template.Source
                 }
                 else
                 {
-                    General.MsgPlayer(pInfo.BlzPlayer, "No round currently active.", 3f);
+                    General.MsgPlayer(pInfo.BlzPlayer, "No round currently active.");
                 }
             }
             else if(s.StartsWith("-cam"))
@@ -267,8 +283,8 @@ namespace War3Map.Template.Source
                         unit building = CreateUnit(PlayerInfo.Players[0].BlzPlayer, buildingBlzId, -3800, 1000, 0f);
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
-                    string blzId = "hfoo";
-                    for (int i = 0; i < 10; i++)
+                    string blzId = "n01W";
+                    for (int i = 0; i < 3; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);
@@ -276,9 +292,9 @@ namespace War3Map.Template.Source
                         //unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3250, 450, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }/**/
-                    string blzId2 = "n005";
+                    string blzId2 = "h03A";
                     //string blzId2 = "h03A";
-                    for (int i = 0; i < 3; i++)
+                    for (int i = 0; i < 2; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
                         int unitBlzId = FourCC(blzId2);
@@ -286,7 +302,7 @@ namespace War3Map.Template.Source
                         unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2800, 1000, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }/**/
-                    SetPlayerColorBJ(PlayerInfo.Players[0].BlzPlayer, PLAYER_COLOR_LIGHT_GRAY, true);
+                    //SetPlayerColorBJ(PlayerInfo.Players[0].BlzPlayer, PLAYER_COLOR_LIGHT_GRAY, true);
                 }
 
                 else if (s.StartsWith("y"))

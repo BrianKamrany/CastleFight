@@ -95,7 +95,7 @@ namespace War3Map.Template.Source
             {
                 SetUnitLifeBJ(uKiller, GetUnitStateSwap(UNIT_STATE_LIFE, uKiller) * 1.14f);
             }
-            else if (id == ID.AvengingSpirit2)
+            else if (id == ID.avatarofVengeance)
             {
                 SetUnitLifeBJ(uKiller, GetUnitStateSwap(UNIT_STATE_LIFE, uKiller) * 1.2f);
             }
@@ -158,7 +158,7 @@ namespace War3Map.Template.Source
                     }
                 }
             }
-            if (idVictim == ID.AvengingSpirit2)
+            if (idVictim == ID.avatarofVengeance)
             {
                 if (!IsUnitType(uKiller, UNIT_TYPE_STRUCTURE))
                     UnitDamageTarget(u, uKiller, 350f, false, false, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_NORMAL, WEAPON_TYPE_WHOKNOWS);
@@ -481,7 +481,7 @@ namespace War3Map.Template.Source
             }
             else if (idAttacker == ID.Warlock)
             {
-                if (BlzGetUnitAbilityCooldownRemaining(uAttacker, ID.AbilityWarlockParasite) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uAttacker) > 35f && !IsUnitType(uVictim, UNIT_TYPE_STRUCTURE))
+                if (BlzGetUnitAbilityCooldownRemaining(uAttacker, ID.AbilityWarlockParasite) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uAttacker) > 35f && !IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) && idVictim != ID2.Tentacle && idVictim != ID.AncientWondersWisp)
                 {
                     General.InvokeDelayed(() =>
                     {
@@ -740,10 +740,12 @@ namespace War3Map.Template.Source
             else if (abilID == ID.AbilityBroodMotherInfest)
             {
                 IssueImmediateOrder(u, "webon");
+                UnitInfo.ReorderUnit(u);
             }
             else if (abilID == ID.AbilityBroodMotherWeb)
             {
                 IssueImmediateOrder(u, "parasiteon");
+                UnitInfo.ReorderUnit(u);
             }
             if (id == ID.CastDummy)
             {
@@ -775,7 +777,7 @@ namespace War3Map.Template.Source
                 float x = GetUnitX(u);
                 float y = GetUnitY(u);
                 Explosion.Spawn(u, WarlockDmg, x, y, WarlockAoe, effectModel1: Models.WispExplode);
-                IssuePointOrder(u, "move", x + (west ? -1500f : 1500f), y);
+                IssuePointOrder(u, "move", x + (west ? -2000f : 2000f), y);
                 UnitRemoveAbility(u, ID.AbilityWarlockBrillianceAura);
                 General.InvokeDelayed(() =>
                 {
@@ -815,7 +817,7 @@ namespace War3Map.Template.Source
                 bool injured = (maxHp == 0) ? true : (hp / maxHp) < 0.8;
                 bool legendary = GetUnitAbilityLevel(uTarget, ID.LegendaryAbility) > 0;
                 bool mercenary = uTargetType == ID.lordBuriza;
-                bool ignoreUnit = assassin || heavyArmor || injured || legendary || mercenary;
+                bool ignoreUnit = assassin || heavyArmor || injured || legendary || mercenary || uTargetType == ID2.Magnataur;
 
                 if (ignoreUnit)
                     return;
@@ -1576,19 +1578,20 @@ namespace War3Map.Template.Source
                 }
                 float x = GetUnitX(uTarget);
                 float y = GetUnitY(uTarget);
-                /*UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x + 90f, y, 0f), ID2.BuffTimedLife, 15f);
-                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x - 90f, y, 0f), ID2.BuffTimedLife, 15f);
-                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x + 40f, y + 60f, 0f), ID2.BuffTimedLife, 15f);
-                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x + 40f, y - 60f, 0f), ID2.BuffTimedLife, 15f);
-                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x - 40f, y + 60f, 0f), ID2.BuffTimedLife, 15f);
-                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x - 40f, y - 60f, 0f), ID2.BuffTimedLife, 15f);*/
+                float duration = 10f;
+                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x + 90f, y, 0f), ID2.BuffTimedLife, duration);
+                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x - 90f, y, 0f), ID2.BuffTimedLife, duration);
+                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x + 40f, y + 60f, 0f), ID2.BuffTimedLife, duration);
+                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x + 40f, y - 60f, 0f), ID2.BuffTimedLife, duration);
+                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x - 40f, y + 60f, 0f), ID2.BuffTimedLife, duration);
+                UnitApplyTimedLife(CreateUnit(p, ID2.Tentacle, x - 40f, y - 60f, 0f), ID2.BuffTimedLife, duration);
 
-                CreateUnit(p, ID2.Tentacle, x + 90f, y, 0f);
+                /*CreateUnit(p, ID2.Tentacle, x + 90f, y, 0f);
                 CreateUnit(p, ID2.Tentacle, x - 90f, y, 0f);
                 CreateUnit(p, ID2.Tentacle, x + 40f, y + 60f, 0f);
                 CreateUnit(p, ID2.Tentacle, x + 40f, y - 60f, 0f);
                 CreateUnit(p, ID2.Tentacle, x - 40f, y + 60f, 0f);
-                CreateUnit(p, ID2.Tentacle, x - 40f, y - 60f, 0f);
+                CreateUnit(p, ID2.Tentacle, x - 40f, y - 60f, 0f);*/
             }
             else if (id == ID2.AncientAnnihilator)
             {
@@ -1928,7 +1931,7 @@ namespace War3Map.Template.Source
                     SetUnitX(u, PlayerConstants.SpawnWest.X);
                     SetUnitY(u, PlayerConstants.SpawnWest.Y);
                     IssueImmediateOrder(u, "stop");
-                    General.MsgPlayer(p, "Your builder may not leave the castle area!", 3f);
+                    General.MsgPlayer(p, "Your builder may not leave the castle area!");
                 }
                 else
                 {
@@ -1936,7 +1939,7 @@ namespace War3Map.Template.Source
                     SetUnitX(u, PlayerConstants.SpawnEast.X);
                     SetUnitY(u, PlayerConstants.SpawnEast.Y);
                     IssueImmediateOrder(u, "stop");
-                    General.MsgPlayer(p, "Your builder may not leave the castle area!", 3f);
+                    General.MsgPlayer(p, "Your builder may not leave the castle area!");
                 }
             }
         }

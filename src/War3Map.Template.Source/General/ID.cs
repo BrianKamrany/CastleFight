@@ -6,7 +6,7 @@ namespace War3Map.Template.Source
     static class ID
     {
         static public readonly int[] Builders = { FourCC("h00O"), FourCC("h051"), FourCC("h00P"), FourCC("h00C"), FourCC("h06P"), FourCC("h00E"), FourCC("h01A"), FourCC("h089"), FourCC("h017"), FourCC("h018"), FourCC("h019"), FourCC("u006"), FourCC("h075") };
-        static public readonly string[] BuildersNames = { "Chaos", "Elemental", "Elf", "Human", "Mechanical", "Naga", "Nature", "Night Elf", "Northern", "Undead", "Orc", "Corrupted", "Ultimate" };
+        static public readonly string[] BuildersNames = { "Chaos", "Elemental", "High Elven", "Human", "Mechanical", "Naga", "Nature", "Night Elf", "Northern", "Undead", "Orc", "Corrupted", "Ultimate" };
         static public readonly int SelectorRaceBan = FourCC("h09W");
         static public readonly int SelectorRace = FourCC("h033");
         static public readonly int Castle = FourCC("hcas");
@@ -113,7 +113,6 @@ namespace War3Map.Template.Source
         static public readonly int Eraser1 = FourCC("h01M");
         static public readonly int Eraser2 = FourCC("h01W");
         static public readonly int Eraser3 = FourCC("h01X");
-        static public readonly int broodMother = FourCC("n01W");
         static public readonly int ShrineOfDestruction = FourCC("h01E");
         static public readonly int ShrineOfDestructionAttackDummy = FourCC("h06C");
         static public readonly int HeroicShrine = FourCC("h05G");
@@ -228,7 +227,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityEntanglingRoots1 = FourCC("A07A");
         static public readonly int AbilityEntanglingRoots2 = FourCC("A07Q");
         static public readonly int AvengingSpirit1 = FourCC("e00B");
-        static public readonly int AvengingSpirit2 = FourCC("e00A");
+        static public readonly int avatarofVengeance = FourCC("e00A");
         static public readonly int Assassin1 = FourCC("n01Z");
         static public readonly int Assassin2 = FourCC("n020");
 
@@ -596,6 +595,8 @@ namespace War3Map.Template.Source
 
     static class ID3
     {
+        //24 options
+        static public readonly List<playercolor> playerColors = new List<playercolor>() { PLAYER_COLOR_RED, PLAYER_COLOR_BLUE, PLAYER_COLOR_CYAN, PLAYER_COLOR_PURPLE, PLAYER_COLOR_YELLOW, PLAYER_COLOR_ORANGE, PLAYER_COLOR_GREEN, PLAYER_COLOR_PINK, PLAYER_COLOR_LIGHT_GRAY, PLAYER_COLOR_LIGHT_BLUE, PLAYER_COLOR_AQUA, PLAYER_COLOR_BROWN, PLAYER_COLOR_MAROON, PLAYER_COLOR_NAVY, PLAYER_COLOR_TURQUOISE, PLAYER_COLOR_VIOLET, PLAYER_COLOR_WHEAT, PLAYER_COLOR_PEACH, PLAYER_COLOR_MINT, PLAYER_COLOR_LAVENDER, PLAYER_COLOR_COAL, PLAYER_COLOR_SNOW, PLAYER_COLOR_EMERALD, PLAYER_COLOR_PEANUT };
         static public readonly int AbilityMasterElementsFrost = FourCC("A0HU");
         static public readonly int AbilityMasterElementsFire = FourCC("A0HW");
         static public readonly int AbilityMasterElementsSpearGround = FourCC("A0HT");
@@ -759,6 +760,15 @@ namespace War3Map.Template.Source
         static public readonly Dictionary<int, int> StructureUpgradesTo_Q = new Dictionary<int, int>() {
             {FourCC("h05Z"), FourCC("h06F")}
         };
+    }
+
+    static class ID4
+    {
+        static public readonly int broodMother = FourCC("n01W");
+        static public readonly int redDragon = FourCC("n001");
+        static public readonly int emeraldDragon = FourCC("n02A");
+        static public readonly int azureDragon = FourCC("n010");
+        static public readonly int satyr = FourCC("n00A");
     }
 
     static class LightningCode

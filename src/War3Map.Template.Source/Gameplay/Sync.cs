@@ -120,11 +120,11 @@ namespace War3Map.Template.Source
                         {
                             if (targ == u)
                             {
-                                General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, pInfo.PlayerColor + pInfo.Name + "|r unsynced |cffffcc00" + GetUnitName(u) + "|r", 3f);
+                                General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, pInfo.PlayerColor + pInfo.Name + "|r unsynced |cffffcc00" + GetUnitName(u) + "|r");
                             }
                             else
                             {
-                                General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, pInfo.PlayerColor + pInfo.Name + "|r synced |cffffcc00" + GetUnitName(u) + "|r to |cffffcc00" + GetUnitName(targ) + "|r", 3f);
+                                General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, pInfo.PlayerColor + pInfo.Name + "|r synced |cffffcc00" + GetUnitName(u) + "|r to |cffffcc00" + GetUnitName(targ) + "|r");
                             }
                         }
                     }
@@ -137,11 +137,11 @@ namespace War3Map.Template.Source
                         {
                             if (targ == u)
                             {
-                                General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, pInfo.PlayerColor + pInfo.Name + "|r unsynced |cffffcc00" + GetUnitName(u) + "|r", 3f);
+                                General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, pInfo.PlayerColor + pInfo.Name + "|r unsynced |cffffcc00" + GetUnitName(u) + "|r");
                             }
                             else
                             {
-                                General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, pInfo.PlayerColor + pInfo.Name + "|r synced |cffffcc00" + GetUnitName(u) + "|r to |cffffcc00" + GetUnitName(targ) + "|r", 3f);
+                                General.MsgPlayer(PlayerInfo.Players[i].BlzPlayer, pInfo.PlayerColor + pInfo.Name + "|r synced |cffffcc00" + GetUnitName(u) + "|r to |cffffcc00" + GetUnitName(targ) + "|r");
                             }
                         }
                     }
