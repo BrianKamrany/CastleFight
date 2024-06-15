@@ -74,33 +74,43 @@ namespace War3Map.Template.Source
             }
             //TriggerAddAction(TriggerGoldChanged, OnPlayerReceivedGold);
 
-            Players[0].PlayerColor = "|cffFF0303";
-            Players[1].PlayerColor = "|c005555FF";
-            Players[2].PlayerColor = "|cff00ebff";
-            Players[3].PlayerColor = "|c00700081";
-            Players[4].PlayerColor = "|c00FFFC01";
-            Players[5].PlayerColor = "|c00fEBA0E";
+            SetPlayerColorBJ(Players[0].BlzPlayer, ID3.playerColors[0], true);
+            SetPlayerColorBJ(Players[1].BlzPlayer, ID3.playerColors[1], true);
+            SetPlayerColorBJ(Players[2].BlzPlayer, ID3.playerColors[2], true);
+            SetPlayerColorBJ(Players[3].BlzPlayer, ID3.playerColors[6], true);
+            SetPlayerColorBJ(Players[4].BlzPlayer, ID3.playerColors[7], true);
+            SetPlayerColorBJ(Players[5].BlzPlayer, ID3.playerColors[8], true);
+
+            Players[0].PlayerColor = "|c00FF0402";
+            Players[1].PlayerColor = "|c000042FF";
+            Players[2].PlayerColor = "|c001BE6BA";
+            Players[3].PlayerColor = "|c0020BF00";
+            Players[4].PlayerColor = "|c00E35BAF";
+            Players[5].PlayerColor = "|c00949697";
 
             Players[0].PlayerColorR = 255;
-            Players[1].PlayerColorR = 5;
-            Players[2].PlayerColorR = 0;
-            Players[3].PlayerColorR = 112;
-            Players[4].PlayerColorR = 255;
-            Players[5].PlayerColorR = 254;
+            Players[0].PlayerColorG = 4;
+            Players[0].PlayerColorB = 2;
 
-            Players[0].PlayerColorG = 3;
-            Players[1].PlayerColorG = 5;
-            Players[2].PlayerColorG = 235;
-            Players[3].PlayerColorG = 0;
-            Players[4].PlayerColorG = 252;
-            Players[5].PlayerColorG = 186;
-
-            Players[0].PlayerColorB = 3;
+            Players[1].PlayerColorR = 0;
+            Players[1].PlayerColorG = 66;
             Players[1].PlayerColorB = 255;
-            Players[2].PlayerColorB = 255;
-            Players[3].PlayerColorB = 129;
-            Players[4].PlayerColorB = 1;
-            Players[5].PlayerColorB = 14;
+
+            Players[2].PlayerColorR = 27;
+            Players[2].PlayerColorG = 230;
+            Players[2].PlayerColorB = 186;
+
+            Players[3].PlayerColorR = 32;
+            Players[3].PlayerColorG = 191;
+            Players[3].PlayerColorB = 0;
+
+            Players[4].PlayerColorR = 227;
+            Players[4].PlayerColorG = 91;
+            Players[4].PlayerColorB = 175;
+
+            Players[5].PlayerColorR = 148;
+            Players[5].PlayerColorG = 150;
+            Players[5].PlayerColorB = 151;
 
             UpdateNumActivePlayers();
 
