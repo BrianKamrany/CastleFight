@@ -337,6 +337,24 @@ namespace War3Map.Template.Source
 
         public void StartNextRound()
         {
+            if (Modes.mp == 2)
+            {
+                PlayerInfo.Players[1].Name = PlayerInfo.Players[0].Name;
+                SetPlayerName(PlayerInfo.Players[1].BlzPlayer, PlayerInfo.Players[0].Name);
+                PlayerInfo.Players[4].Name = PlayerInfo.Players[3].Name;
+                SetPlayerName(PlayerInfo.Players[4].BlzPlayer, PlayerInfo.Players[3].Name);
+            }
+            if (Modes.mp == 3)
+            {
+                PlayerInfo.Players[1].Name = PlayerInfo.Players[0].Name;
+                SetPlayerName(PlayerInfo.Players[1].BlzPlayer, PlayerInfo.Players[0].Name);
+                PlayerInfo.Players[2].Name = PlayerInfo.Players[0].Name;
+                SetPlayerName(PlayerInfo.Players[2].BlzPlayer, PlayerInfo.Players[0].Name);
+                PlayerInfo.Players[4].Name = PlayerInfo.Players[3].Name;
+                SetPlayerName(PlayerInfo.Players[4].BlzPlayer, PlayerInfo.Players[3].Name);
+                PlayerInfo.Players[5].Name = PlayerInfo.Players[3].Name;
+                SetPlayerName(PlayerInfo.Players[5].BlzPlayer, PlayerInfo.Players[3].Name);
+            }
             CleanUpLastRound(); //Call again because trained units can survive due to race condition or something.  Note: it's golden shrine of justice
             BattleEnded = false;
             UnitLifetimeHandler.RegisterUnitsEnabled = false;

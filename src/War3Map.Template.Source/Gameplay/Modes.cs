@@ -30,6 +30,7 @@ namespace War3Map.Template.Source
         static public int StartGold = 275;
         static public int StartLumber = 125;
         static public int StartFood = 1;
+        static public int mp = 0;
         static public int ExtraPlayersWest = 0;
         static public int ExtraPlayersEast = 0;
         static public float IncomeInterval = 10f;
@@ -314,8 +315,9 @@ namespace War3Map.Template.Source
                             temp = 3;
                         }
                         AnyModesEntered = true;
-                        ExtraPlayersWest = temp - 1;
-                        ExtraPlayersEast = temp - 1;
+                        mp = temp;
+                        ExtraPlayersWest = mp - 1;
+                        ExtraPlayersEast = mp - 1;
                         General.MsgAll("Extra players added (both sides): " + col + ExtraPlayersWest + "|r");
                     }
                 }
