@@ -138,6 +138,22 @@ namespace War3Map.Template.Source
         {
             this.BlzPlayer = BlzPlayer;
             this.Name = GetPlayerName(BlzPlayer);
+            int index = indexOf('#', this.Name);
+            if (index != -1)
+            {
+                this.Name = this.Name.Substring(0, index);
+            }
+        }
+        public int indexOf(char character, string input)
+        {
+            for (int i = 0; i < input.Length; i++)
+            {
+                if (input[i] == character)
+                {
+                    return i;
+                }
+            }
+            return -1;
         }
 
         /*static public void ResetCamForAllPlayers(float? OverrideX = null, float? OverrideY = null)
