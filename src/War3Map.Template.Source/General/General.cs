@@ -65,7 +65,7 @@ namespace War3Map.Template.Source
             return TimerGetElapsed(GameTimeTimer);
         }
 
-        public static void MsgAll(string s, float duration = 15f)
+        public static void MsgAll(string s, float duration = 10f)
         {
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
@@ -75,7 +75,7 @@ namespace War3Map.Template.Source
 
         public static void MsgPlayer(player p, string s)
         {
-            float duration = 5f;
+            float duration = 3f;
             DisplayTimedTextToPlayer(p, 0, 0, duration, s);
         }
 

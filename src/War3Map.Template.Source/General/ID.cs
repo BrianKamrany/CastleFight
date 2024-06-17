@@ -558,7 +558,7 @@ namespace War3Map.Template.Source
         static public readonly Dictionary<int, int> ItemToCost = new Dictionary<int, int>()
         {
             { FourCC("I006"),550 },//Orb
-            { FourCC("I00F"),1400 },//Quad FourCC("I007")
+            { FourCC("I00F"),1200 },//Quad FourCC("I007")
             { FourCC("I00G"),600 },//Double FourCC("I008")
             { FourCC("I004"),1500 },//Cheese
             { FourCC("I009"),500 },//Repair
@@ -769,6 +769,8 @@ namespace War3Map.Template.Source
         static public readonly int emeraldDragon = FourCC("n02A");
         static public readonly int azureDragon = FourCC("n010");
         static public readonly int satyr = FourCC("n00A");
+        static public readonly int huntress = FourCC("e001");
+        static public readonly int ranger = FourCC("e003");
     }
 
     static class LightningCode

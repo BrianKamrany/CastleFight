@@ -267,7 +267,7 @@ namespace War3Map.Template.Source
                 {
                     Sacrifice.DebugAddCharge(4);
                 }
-                else if (s.StartsWith("x"))
+                else if (s.StartsWith("x")) //xbri
                 {
                     CreateFogModifierRect(PlayerInfo.Players[0].BlzPlayer, FOG_OF_WAR_VISIBLE, General.WholeMapRect, true, true);
 
@@ -283,8 +283,8 @@ namespace War3Map.Template.Source
                         unit building = CreateUnit(PlayerInfo.Players[0].BlzPlayer, buildingBlzId, -3800, 1000, 0f);
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
-                    string blzId = "n01W";
-                    for (int i = 0; i < 3; i++)
+                    string blzId = "e001";
+                    for (int i = 0; i < 1; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);
@@ -292,9 +292,9 @@ namespace War3Map.Template.Source
                         //unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3250, 450, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }/**/
-                    string blzId2 = "h03A";
+                    string blzId2 = "hfoo";
                     //string blzId2 = "h03A";
-                    for (int i = 0; i < 2; i++)
+                    for (int i = 0; i < 10; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
                         int unitBlzId = FourCC(blzId2);
