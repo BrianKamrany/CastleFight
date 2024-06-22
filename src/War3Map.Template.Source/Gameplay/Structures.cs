@@ -303,6 +303,7 @@ namespace War3Map.Template.Source
             else if (id == ID3.PowerPlant)
             {
                 UpdatePowerPlantBuff(u);
+                CreateUnit(p, ID4.powerPlantTeleport, GetUnitX(u), GetUnitY(u), 0f);
             }
 
             //In case structure was built after PP

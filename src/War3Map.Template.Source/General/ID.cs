@@ -772,6 +772,7 @@ namespace War3Map.Template.Source
         static public readonly int huntress = FourCC("e001");
         static public readonly int ranger = FourCC("e003");
         static public readonly int orcishSiegeDecimator = FourCC("o00G");
+        static public readonly int powerPlantTeleport = FourCC("h09V");
     }
 
     static class LightningCode
