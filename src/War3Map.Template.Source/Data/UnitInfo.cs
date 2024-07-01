@@ -191,6 +191,20 @@ namespace War3Map.Template.Source
                 BlzUnit = CreateUnit(p, id, x, y, 0f);
                 UnitInfo.registerNewAdhocUnit(BlzUnit, summoned: true);
             }
+            else if (id == ID4.bastionOfHellUnit)
+            {
+                General.Error("1");
+                player p = GetOwningPlayer(BlzUnit);
+                float x = GetUnitX(BlzUnit);
+                float y = GetUnitY(BlzUnit);
+                RemoveUnit(BlzUnit);
+                General.Error("2");
+                int idxx = ID4.legendaryUnits[GetRandomInt(0, ID4.legendaryUnits.Length - 1)];
+                //DestroyEffect(AddSpecialEffect(Models.RaiseDead, x, y));
+                unit BlzUnitxxx = CreateUnit(p, idxx, x, y, 0f);
+                General.Error("3");
+                return UnitInfo.registerNewAdhocUnit(BlzUnitxxx);
+            }
             else if (id == ID2.DummyRaisedGhoul3)
             {
                 player p = GetOwningPlayer(BlzUnit);

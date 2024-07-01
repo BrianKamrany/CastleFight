@@ -385,7 +385,8 @@ namespace War3Map.Template.Source
             {FourCC("h04L"), FourCC("n019")},
             {FourCC("h03X"), FourCC("h02W")},
             {FourCC("h004"), FourCC("hmtm")},
-            {FourCC("h04D"), FourCC("o00E")}
+            {FourCC("h04D"), FourCC("o00E")},
+            {FourCC("h079"), FourCC("u00M")}
         };
 
         static public readonly Dictionary<int, int> AbilityToBuffId = new Dictionary<int, int>()
@@ -484,8 +485,10 @@ namespace War3Map.Template.Source
         static public readonly int AbilityTaunt = FourCC("A0BI");
         static public readonly int AbilityTauntDummy = FourCC("A0BJ");
         static public readonly int GreaterFireEle = FourCC("h030");
-        static public readonly int FireEle = FourCC("h02Z");
         static public readonly int AbilityFireElementalSplit = FourCC("A0GQ");
+        static public readonly int FireEle = FourCC("h02Z");
+        static public readonly int AbilityFireElementalSplit1 = FourCC("A0IN");
+        static public readonly int DummyFireElementalSplit1 = FourCC("u00N");
         static public readonly int RepairGoblin = FourCC("n01U");
         static public readonly int SparePartHeap = FourCC("h069");
         static public readonly int AbilityHealPrayer = FourCC("A0I0");
@@ -627,6 +630,7 @@ namespace War3Map.Template.Source
             { ID.AbilityBearHealDummy, OrderId("rejuvination") },
             { ID.AbilityBearSleepDummy, OrderId("sleep") },
             { ID.AbilitySummonTreants, OrderId("spiritwolf") },
+            { ID2.AbilityFireElementalSplit1, OrderId("spiritwolf") },
             { ID.AbilityTornado, OrderId("waterelemental") },
             { ID.AbilityElementalFrostNova, OrderId("frostnova") },
             { ID.AbilityElementalChainLightning, OrderId("chainlightning") },
@@ -745,7 +749,8 @@ namespace War3Map.Template.Source
             {FourCC("h05E"), FourCC("h06D")},
             {FourCC("h02H"), FourCC("h05E")},
             {FourCC("h04L"), FourCC("h04N")},
-            {FourCC("h03X"), FourCC("h03Y")}
+            {FourCC("h03X"), FourCC("h03Y")},
+            {FourCC("h025"), FourCC("h079")}
         };
         static public readonly Dictionary<int, int> StructureUpgradesTo_E = new Dictionary<int, int>() {
             {FourCC("h05X"), FourCC("h09I")},
@@ -764,6 +769,8 @@ namespace War3Map.Template.Source
 
     static class ID4
     {
+        static public readonly int[] legendaryUnits = { FourCC("e004"), FourCC("n027"), FourCC("n01P"), FourCC("n02I"), FourCC("u00D"), FourCC("h03V"), FourCC("h074"), FourCC("n024"), FourCC("h00W"), FourCC("n02J"), FourCC("e00C"), FourCC("n02G") };
+
         static public readonly int broodMother = FourCC("n01W");
         static public readonly int redDragon = FourCC("n001");
         static public readonly int emeraldDragon = FourCC("n02A");
@@ -773,6 +780,9 @@ namespace War3Map.Template.Source
         static public readonly int ranger = FourCC("e003");
         static public readonly int orcishSiegeDecimator = FourCC("o00G");
         static public readonly int powerPlantTeleport = FourCC("h09V");
+        static public readonly int itemBlastStaff = FourCC("I001");
+        static public readonly int bastionOfHell = FourCC("h079");
+        static public readonly int bastionOfHellUnit = FourCC("u00M");
     }
 
     static class LightningCode

@@ -588,6 +588,13 @@ namespace War3Map.Template.Source
                     IssueImmediateOrder(uAttacker, "spiritwolf");
                 }
             }
+            else if (idAttacker == ID2.FireEle)
+            {
+                if (GetRandomInt(0, 99) < 1)
+                {
+                    IssueImmediateOrder(uAttacker, "spiritwolf");
+                }
+            }
             else if (idVictim == ID.Goliath)
             {
                 if (!UnitHasBuffBJ(uAttacker, ID.BuffGoliathIgnite))
@@ -1979,6 +1986,14 @@ namespace War3Map.Template.Source
                 float y = GetUnitY(unitSummoned);
                 RemoveUnit(unitSummoned);
                 unit unitReplacement = CreateUnit(player, ID2.GreaterFireEle, x, y, 0f);
+                UnitInfo.registerNewAdhocUnit(unitReplacement, summoned: true);
+            } else if (idSummoner == ID2.FireEle)
+            {
+                player player = GetOwningPlayer(unitSummoner);
+                float x = GetUnitX(unitSummoned);
+                float y = GetUnitY(unitSummoned);
+                RemoveUnit(unitSummoned);
+                unit unitReplacement = CreateUnit(player, ID2.FireEle, x, y, 0f);
                 UnitInfo.registerNewAdhocUnit(unitReplacement, summoned: true);
             } else if (idSummoned == ID2.Lobster)
             {

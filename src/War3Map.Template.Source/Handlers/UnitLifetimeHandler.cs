@@ -39,7 +39,11 @@ namespace War3Map.Template.Source
                 }
                 else
                 {
-                    UnitInfo.RegisterNewUnit(u);
+                    int id = GetUnitTypeId(u);
+                    if (id != ID4.bastionOfHellUnit)
+                    {
+                        UnitInfo.RegisterNewUnit(u);
+                    }
                 }
             }
         }
