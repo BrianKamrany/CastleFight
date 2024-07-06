@@ -49,7 +49,7 @@ namespace War3Map.Template.Source
             new string[] { "h00S", "h04V" },
             new string[] { "h00J", "h03U", "h01K" },
             new string[] { "h045", "h013", "h02H" },
-            new string[] { null },
+            new string[] { "h025" },
             new string[] { "h037", "h05V" },
             new string[] { "h09X", "h05U" },
         };
@@ -473,6 +473,7 @@ namespace War3Map.Template.Source
         static public readonly int ItemDmg4x = FourCC("I007");
         static public readonly int ItemDmg6x = FourCC("I00F");
         static public readonly int ItemStoneScroll = FourCC("I005");
+        public static HashSet<item> itemLightningOrbAcquired = new HashSet<item>();
         static public readonly int ItemLightningOrb = FourCC("I006");
         static public readonly int ItemCrystalBall = FourCC("I00H");
         static public readonly int AbilityAuraDmg2x = FourCC("A06D");

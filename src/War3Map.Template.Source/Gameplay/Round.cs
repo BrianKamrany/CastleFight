@@ -681,6 +681,7 @@ namespace War3Map.Template.Source
 
             //Spawn builders
             ID.ultimateBuilderUniqueBuildings.Clear();
+            ID2.itemLightningOrbAcquired.Clear();
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
                 if (PlayerInfo.Players[i].Involved)

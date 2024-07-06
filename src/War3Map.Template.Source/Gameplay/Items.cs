@@ -69,8 +69,26 @@ namespace War3Map.Template.Source
             }
             else if (itemID == ID2.ItemLightningOrb)
             {
+                if (ID2.itemLightningOrbAcquired.Contains(it))
+                    return;
+
                 unit u = GetManipulatingUnit();
                 UnitAddItemByIdSwapped(ID2.ItemCrystalBall, u);
+                ID2.itemLightningOrbAcquired.Add(it);
+            }
+            else if (itemID == ID4.itemBlastStaff)
+            {
+                if (ID2.itemLightningOrbAcquired.Contains(it))
+                    return;
+
+                unit u = GetManipulatingUnit();
+                player p = GetOwningPlayer(u);
+                PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
+
+                int goldCost;
+                ID2.ItemToCost.TryGetValue(ID4.itemBlastStaff, out goldCost);
+                pInfo.income += (float) goldCost / Structures.IncIncreaseGoldCostThreshold;
+                ID2.itemLightningOrbAcquired.Add(it);
             }
         }
 
