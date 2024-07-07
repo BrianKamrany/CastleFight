@@ -67,10 +67,11 @@ namespace War3Map.Template.Source
                 "|cffffcc00-afk|r: Allies get control over your builder until you click.\n" +
                 "|cffffcc00-zoomX|r: Changes the zoom of the battlefield camera.\n" +
                 "|cffffcc00-sync|r: Toggle sync messages (default: on).\n" +
-                "|cffffcc00-c|r or |cffffcc00-clear|r: Clears messages on the screen.\n" +
-                "|cffffcc00-builder|r: Selects all builders that you control.\n" +
                 "|cffffcc00-draw|r: Vote for ending the round early (no winner).\n" +
                 "|cffffcc00-xr|r: Vote for an extra round.\n" +
+                "|cffffcc00-builder|r: Selects all builders that you control.  Mp2 or Mp3 only.\n" +
+                "|cffffcc00-clear|r or |cffffcc00-c|r: Clears messages on the screen.\n" +
+                "|cffffcc00-color X|r: Changes the color of your units and buildings.  X = number between 1 and 24.\n" +
                 "");
         }
 
