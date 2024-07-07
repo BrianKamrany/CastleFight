@@ -386,7 +386,8 @@ namespace War3Map.Template.Source
             {FourCC("h03X"), FourCC("h02W")},
             {FourCC("h004"), FourCC("hmtm")},
             {FourCC("h04D"), FourCC("o00E")},
-            {FourCC("h079"), FourCC("u00M")}
+            {FourCC("h079"), FourCC("u00M")},
+            {FourCC("h07A"), FourCC("z004")}
         };
 
         static public readonly Dictionary<int, int> AbilityToBuffId = new Dictionary<int, int>()
@@ -751,7 +752,8 @@ namespace War3Map.Template.Source
             {FourCC("h02H"), FourCC("h05E")},
             {FourCC("h04L"), FourCC("h04N")},
             {FourCC("h03X"), FourCC("h03Y")},
-            {FourCC("h025"), FourCC("h079")}
+            {FourCC("h025"), FourCC("h079")},
+            {FourCC("h026"), FourCC("h07A")}
         };
         static public readonly Dictionary<int, int> StructureUpgradesTo_E = new Dictionary<int, int>() {
             {FourCC("h05X"), FourCC("h09I")},
@@ -771,6 +773,7 @@ namespace War3Map.Template.Source
     static class ID4
     {
         static public readonly int[] legendaryUnits = { FourCC("e004"), FourCC("n027"), FourCC("n01P"), FourCC("n02I"), FourCC("u00D"), FourCC("h03V"), FourCC("h074"), FourCC("n024"), FourCC("h00W"), FourCC("n02J"), FourCC("e00C"), FourCC("n02G") };
+        static public readonly attacktype[] attackTypes = { ATTACK_TYPE_NORMAL, ATTACK_TYPE_PIERCE, ATTACK_TYPE_MAGIC, ATTACK_TYPE_SIEGE, ATTACK_TYPE_HERO, ATTACK_TYPE_CHAOS };
 
         static public readonly int broodMother = FourCC("n01W");
         static public readonly int redDragon = FourCC("n001");
@@ -784,6 +787,9 @@ namespace War3Map.Template.Source
         static public readonly int itemBlastStaff = FourCC("I001");
         static public readonly int bastionOfHell = FourCC("h079");
         static public readonly int bastionOfHellUnit = FourCC("u00M");
+        static public readonly int universalCreatureCube = FourCC("h07A");
+        static public readonly int creatureOfTheUniverse = FourCC("z004");
+        static public readonly int greaterDemonCage = FourCC("h026");
     }
 
     static class LightningCode

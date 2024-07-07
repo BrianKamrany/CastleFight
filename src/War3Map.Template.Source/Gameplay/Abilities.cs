@@ -426,6 +426,7 @@ namespace War3Map.Template.Source
             unit uAttacker = GetEventDamageSource();
             int idAttacker = GetUnitTypeId(uAttacker);
             unit uVictim = GetTriggerUnit();
+
             if (idAttacker == ID3.MasterOfElements && !IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) && GetEventDamage() > 2f)
             {
                 if (GetRandomInt(0, 1) == 0)
@@ -464,6 +465,11 @@ namespace War3Map.Template.Source
                 {
                     IssueImmediateOrder(uVictim, "spiritwolf");
                 }
+            }
+            else if(idAttacker == ID4.creatureOfTheUniverse)
+            {
+                attacktype attackType = ID4.attackTypes[GetRandomInt(0, ID4.attackTypes.Length - 1)];
+                UnitDamageTarget(uAttacker, uVictim, 50f, false, true, attackType, DAMAGE_TYPE_FIRE, WEAPON_TYPE_METAL_MEDIUM_STAB);
             }
             else if (idAttacker == ID.Keeper)
             {

@@ -68,15 +68,18 @@ namespace War3Map.Template.Source
             }
             else if (s == "-builder" || s == "-builders")
             {
-                group group = CreateGroup();
-                for (int i = 0; i < PlayerInfo.NumPlayers; i++)
+                if (Modes.mp == 2 || Modes.mp == 3)
                 {
-                    unit unit = PlayerInfo.Players[i].BlzBuilder;
-                    GroupAddUnitSimple(unit, group);
+                    group group = CreateGroup();
+                    for (int i = 0; i < PlayerInfo.NumPlayers; i++)
+                    {
+                        unit unit = PlayerInfo.Players[i].BlzBuilder;
+                        GroupAddUnitSimple(unit, group);
+                    }
+                    player player = GetTriggerPlayer();
+                    SelectGroupForPlayerBJ(group, player);
+                    DestroyGroup(group);
                 }
-                player player = GetTriggerPlayer();
-                SelectGroupForPlayerBJ(group, player);
-                DestroyGroup(group);
             }
             else if (s == "-afk")
             {
@@ -283,7 +286,7 @@ namespace War3Map.Template.Source
                         unit building = CreateUnit(PlayerInfo.Players[0].BlzPlayer, buildingBlzId, -3800, 1000, 0f);
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
-                    string blzId = "h02Z";
+                    string blzId = "z004";
                     for (int i = 0; i < 1; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
@@ -294,7 +297,7 @@ namespace War3Map.Template.Source
                     }/**/
                     string blzId2 = "hfoo";
                     //string blzId2 = "h03A";
-                    for (int i = 0; i < 5; i++)
+                    for (int i = 0; i < 10; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
                         int unitBlzId = FourCC(blzId2);
