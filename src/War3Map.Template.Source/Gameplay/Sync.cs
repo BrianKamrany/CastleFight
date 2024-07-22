@@ -209,14 +209,7 @@ namespace War3Map.Template.Source
             }
             debugVarRelease = 6;
 
-            if (GetUnitX(u) < 0f)
-            {
-                IssuePointOrder(u, "attack", PlayerConstants.CastleEast.X, PlayerConstants.CastleEast.Y);
-            }
-            else
-            {
-                IssuePointOrder(u, "attack", PlayerConstants.CastleWest.X, PlayerConstants.CastleWest.Y);
-            }
+            UnitInfo.ReorderUnit(u);
             debugVarRelease = 7;
 
             UnitInfo info = UnitInfo.GetUnitInfo(u);

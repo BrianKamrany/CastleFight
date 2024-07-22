@@ -516,8 +516,7 @@ namespace War3Map.Template.Source
                     General.InvokeDelayed(() => 
                     {
                         Abilities.Instance.ActiveAssassins.Add(temp);
-                        bool teamWest = GetPlayerId(p) < 3;
-                        IssuePointOrder(temp, "move", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                        UnitInfo.ReorderUnitMove(temp);
                     }, 1f);
                 }
             }

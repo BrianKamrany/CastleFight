@@ -15,6 +15,7 @@ namespace War3Map.Template.Common.Constants
         //public static readonly Vector2 MercenaryCampWest = new Vector2(-5525f, -275f);
         //public static readonly Vector2 MercenaryCampEast = new Vector2(5400f, -275f);
         public static readonly Vector2 CastleEast = new Vector2(4900f, 0f);
+        //public static readonly Vector2 CastleEastBottom = new Vector2(4600f, -1000f);
 
         public const float FlagWestX = -215f;
         public const float FlagEastX = -150f;

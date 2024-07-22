@@ -855,7 +855,7 @@ namespace War3Map.Template.Source
                     finalIncome *= 1f + Structures.TreasureBoxIncreasedIncome[relevantTreasureBoxes - 1];
                 }
                 //int incomeInt = R2I(finalIncome);
-                int incomeTaxed = CalculateProgressiveTax(finalIncome);
+                int incomeTaxed = Modes.highTaxes ? CalculateProgressiveHighTax(finalIncome) : CalculateProgressiveTax(finalIncome);
                 //int taxToPayInt = R2I(incomeInt * Round.Instance.CurrentTaxFactor / 100f);
                 //incomeTaxed -= taxToPayInt;
                 AdjustPlayerStateBJ(incomeTaxed, PlayerInfo.Players[i].BlzPlayer, PLAYER_STATE_RESOURCE_GOLD);
@@ -884,6 +884,40 @@ namespace War3Map.Template.Source
             UpdateIncomeText();
         }
 
+        /*private static int calculateHighTax(double income)
+        {
+            if (income < 25)
+                return (int)Math.Round(income);
+
+            double taxRate = 10.0d;
+            int multiplier = (int)(income / 25);
+            if (multiplier > 10)
+                multiplier = 10;
+
+            double tax = income * (taxRate / 100 * multiplier);
+
+            return (int)Math.Round(income - tax);
+        }*/
+
+        private static int CalculateProgressiveHighTax(double income)
+        {
+            if (income == 5)
+                return 5;
+
+            double[] max = { 0, 12.5, 25, 37.5, 50, 62.5, 75, 87.5, 100, 112.5, 125, 137.5, 9000 };
+            double[] rate = { 0, 0, .10, .20, .30, .40, .50, .60, .70, .74, .78, .80, .84 };
+            double left = income;
+            double tax = 0.0d;
+            for (int i = 1; i < max.Length && left > 0; i++)
+            {
+                double df = Math.Min(max[i] - max[i - 1], left);
+                tax += rate[i] * df;
+                left -= df;
+            }
+
+            return (int)Math.Round(income - tax);
+        }
+
         // https://stackoverflow.com/questions/29322416/basic-java-income-tax
         private static int CalculateProgressiveTax(double income)
         {
@@ -901,7 +935,7 @@ namespace War3Map.Template.Source
                 left -= df;
             }
 
-            return (int) Math.Round(income - tax);
+            return (int)Math.Round(income - tax);
         }
 
         public static int CalculateBountyTax(int bounty)

@@ -426,6 +426,13 @@ namespace War3Map.Template.Source
             IssuePointOrder(u, "attack", p.TeamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, p.TeamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
         }
 
+        static public void ReorderUnitMove(unit u)
+        {
+            player owner = GetOwningPlayer(u);
+            PlayerInfo p = PlayerInfo.FromBlzPlayer(owner);
+            IssuePointOrder(u, "move", p.TeamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, p.TeamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+        }
+
         static public void ReorderUnitSideways(unit u)
         {
             player owner = GetOwningPlayer(u);
@@ -557,7 +564,7 @@ namespace War3Map.Template.Source
                 {
                     if (!Sync.IsUnitWaitingForSyncMasterToSpawn(UnitsWestGround[i].BlzUnit))
                     {
-                        IssuePointOrder(UnitsWestGround[i].BlzUnit, "attack", PlayerConstants.CastleEast.X, PlayerConstants.CastleEast.Y);
+                        UnitInfo.ReorderUnit(UnitsWestGround[i].BlzUnit);
                     }
                 }
                 UnitsWestGround[i].PreviousX = x;
@@ -569,7 +576,7 @@ namespace War3Map.Template.Source
                 {
                     if (!Sync.IsUnitWaitingForSyncMasterToSpawn(UnitsWestAir[i].BlzUnit))
                     {
-                        IssuePointOrder(UnitsWestAir[i].BlzUnit, "attack", PlayerConstants.CastleEast.X, PlayerConstants.CastleEast.Y);
+                        UnitInfo.ReorderUnit(UnitsWestAir[i].BlzUnit);
                     }
                 }
                 UnitsWestAir[i].PreviousX = x;
@@ -605,7 +612,7 @@ namespace War3Map.Template.Source
                 {
                     if (!Sync.IsUnitWaitingForSyncMasterToSpawn(AdditionalSummonedUnitsToReorderWest[i].BlzUnit))
                     {
-                        IssuePointOrder(AdditionalSummonedUnitsToReorderWest[i].BlzUnit, "attack", PlayerConstants.CastleEast.X, PlayerConstants.CastleEast.Y);
+                        UnitInfo.ReorderUnit(AdditionalSummonedUnitsToReorderWest[i].BlzUnit);
                     }
                 }
                 AdditionalSummonedUnitsToReorderWest[i].PreviousX = x;

@@ -22,6 +22,7 @@ namespace War3Map.Template.Source
         //static public bool Taxes = true;
         static public bool Statues = false;
         static public bool noMercenaries = false;
+        static public bool highTaxes = false;
         static public bool AllUlti = false;
         static public bool KnownUlti = true;
         static public int NumRounds = 1;
@@ -66,6 +67,7 @@ namespace War3Map.Template.Source
             }
             if (NumRaceBans > 0) s += "|cffffcc00" + NumRaceBans + "|r race bans|n";
             if (desync) s += "Desync|n";
+            if (highTaxes) s += "High taxes|n";
             if (UniqueRaces) s += "Unique races|n";
             if (noMercenaries) s += "No mercenaries|n";
             //if (Statues) s += "Sacrificial statues|n";
@@ -285,6 +287,12 @@ namespace War3Map.Template.Source
                     noMercenaries = true;
                     General.MsgAll("No mercenaries.");
                 }
+                else if (tokens[i].StartsWith("ht"))
+                {
+                    AnyModesEntered = true;
+                    highTaxes = true;
+                    General.MsgAll("High taxes.");
+                }
                 else if (tokens[i].StartsWith("it"))
                 {
                     tokens[i] = tokens[i].Remove(0, 2);
@@ -357,10 +365,6 @@ namespace War3Map.Template.Source
                     int temp;
                     if (int.TryParse(tokens[i], out temp) && temp > -1)
                     {
-                        if (temp > 5000)
-                        {
-                            temp = 5000;
-                        }
                         AnyModesEntered = true;
                         StartGold = temp;
                         General.MsgAll("Starting gold set to " + col + StartGold + "|r");
@@ -372,10 +376,6 @@ namespace War3Map.Template.Source
                     int temp;
                     if (int.TryParse(tokens[i], out temp) && temp > -1)
                     {
-                        if (temp > 5000)
-                        {
-                            temp = 5000;
-                        }
                         AnyModesEntered = true;
                         StartLumber = temp;
                         General.MsgAll("Starting lumber set to " + col + StartLumber + "|r");

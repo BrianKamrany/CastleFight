@@ -362,7 +362,7 @@ namespace War3Map.Template.Source
                 else
                 {
                     bool teamWest = GetPlayerId(p) < 3;
-                    IssuePointOrder(uAss, "move", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                    UnitInfo.ReorderUnitMove(uAss);
                 }
             }
             for (int i = Instance.AssassinsWithoutMana.Count - 1; i >= 0; i--)
@@ -717,7 +717,7 @@ namespace War3Map.Template.Source
             {
                 player p = GetOwningPlayer(u);
                 bool teamWest = PlayerInfo.FromBlzPlayer(p).TeamWest;
-                IssuePointOrder(u, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                UnitInfo.ReorderUnit(u);
                 if (abilID == ID.AbilityRessurection || abilID == ID.AbilityPrayerDummy3Resurect)
                 {
                     UnitInfo.AddMissingUnitInfosNearPoint(GetUnitX(u), GetUnitY(u));
@@ -1124,7 +1124,7 @@ namespace War3Map.Template.Source
                 for (int i = ID.WispSpawnLocationsX.Length - 1; i >= 0; i--)
                 {
                     unit wisp = CreateUnit(p, ID.AncientWondersWisp, ID.WispSpawnLocationsX[i], ID.WispSpawnLocationsY[i], 0f);
-                    IssuePointOrder(wisp, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                    UnitInfo.ReorderUnit(wisp);
                 }
             }
             else if (id == ID.ManaGenerator)
@@ -1287,7 +1287,7 @@ namespace War3Map.Template.Source
                 {
                     IssueImmediateOrder(u, "healoff");
                     bool teamWest = PlayerInfo.FromBlzPlayer(GetOwningPlayer(u)).TeamWest;
-                    IssuePointOrder(u, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                    UnitInfo.ReorderUnit(u);
                     General.InvokeDelayed(() => { IssueImmediateOrder(u, "healon"); }, 14f);
                 }, 1f);
                 IssueImmediateOrder(u, "healoff");
@@ -1300,7 +1300,7 @@ namespace War3Map.Template.Source
                 {
                     IssueImmediateOrder(u, "healoff");
                     bool teamWest = PlayerInfo.FromBlzPlayer(GetOwningPlayer(u)).TeamWest;
-                    IssuePointOrder(u, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                    UnitInfo.ReorderUnit(u);
                     General.InvokeDelayed(() => { IssueImmediateOrder(u, "healon"); }, 6f);
                 }, 1f);
                 IssueImmediateOrder(u, "healoff");
@@ -1706,13 +1706,13 @@ namespace War3Map.Template.Source
                     General.InvokeDelayed(() =>
                     {
                         bool teamWest = PlayerInfo.FromBlzPlayer(p).TeamWest;
-                        IssuePointOrder(u, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                        UnitInfo.ReorderUnit(u);
                     }, 1f);
                 }
                 else
                 {
                     bool teamWest = PlayerInfo.FromBlzPlayer(p).TeamWest;
-                    IssuePointOrder(u, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                    UnitInfo.ReorderUnit(u);
                 }
             }
             else if (abilID == ID2.AbilityParasiteWindElemental)
@@ -1732,7 +1732,7 @@ namespace War3Map.Template.Source
                 {
                     bool teamWest = PlayerInfo.FromBlzPlayer(GetOwningPlayer(u)).TeamWest;
                     IssueImmediateOrder(u, "healoff");
-                    IssuePointOrder(u, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                    UnitInfo.ReorderUnit(u);
                 }, 1f);
                 General.InvokeDelayed(() => { IssueImmediateOrder(u, "healon"); }, 20f);
             }
@@ -1742,7 +1742,7 @@ namespace War3Map.Template.Source
                 {
                     bool teamWest = PlayerInfo.FromBlzPlayer(GetOwningPlayer(u)).TeamWest;
                     IssueImmediateOrder(u, "healoff");
-                    IssuePointOrder(u, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                    UnitInfo.ReorderUnit(u);
                 }, 1f);
                 General.InvokeDelayed(() => { IssueImmediateOrder(u, "healon"); }, 15f);
             }
@@ -1759,7 +1759,7 @@ namespace War3Map.Template.Source
                     {
                         bool teamWest = PlayerInfo.FromBlzPlayer(GetOwningPlayer(u)).TeamWest;
                         IssueImmediateOrder(u, "healoff");
-                        IssuePointOrder(u, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                        UnitInfo.ReorderUnit(u);
                     }
                 }, 1f);
                 General.InvokeDelayed(() => { IssueImmediateOrder(u, "healon"); }, 7f);
@@ -1830,7 +1830,7 @@ namespace War3Map.Template.Source
                 }
                 else
                 {
-                    IssuePointOrder(u, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                    UnitInfo.ReorderUnit(u);
                 }
             }, 4f);
         }
@@ -1852,7 +1852,7 @@ namespace War3Map.Template.Source
             else
             {
                 bool teamWest = PlayerInfo.FromBlzPlayer(GetOwningPlayer(u)).TeamWest;
-                IssuePointOrder(u, "attack", teamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, teamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                UnitInfo.ReorderUnit(u);
             }
         }
 
@@ -1967,7 +1967,7 @@ namespace War3Map.Template.Source
                 {
                     player p = GetOwningPlayer(u);
                     PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
-                    IssuePointOrder(u, "attack", pInfo.TeamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, pInfo.TeamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+                    UnitInfo.ReorderUnit(u);
                     //Buff.CastOnTarget(u, ID.AbilityDisableAttack, abilityLevel: 2);
                     //General.MsgPlayer(p, "You are not supposed to control your fighters. Whenever you try, they will be blocked from attacking for 3 seconds.");
                     if (pInfo.BlzBuilder != null)
