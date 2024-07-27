@@ -22,7 +22,7 @@ namespace War3Map.Template.Source
                     return;
                 if (damage > 0f)
                 {
-                    UnitDamageTarget(damager, u, damage, false, true, ATTACK_TYPE_NORMAL, DAMAGE_TYPE_FIRE, WEAPON_TYPE_WHOKNOWS); //ATTACK_TYPE_NORMAL = spell
+                    UnitDamageTarget(damager, u, damage, false, true, ATTACK_TYPE_MAGIC, DAMAGE_TYPE_LIGHTNING, WEAPON_TYPE_WHOKNOWS);
                 }
                 if (splatter)
                 {

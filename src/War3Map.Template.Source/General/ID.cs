@@ -125,6 +125,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityFurbolgRejuvenationDummy2 = FourCC("A0AX");
         static public readonly int AbilitySummonTreants = FourCC("A0BU");
         static public readonly int AbilitySummonTreantsAncient = FourCC("A0G9");
+        static public readonly int dryad = FourCC("e006");
         static public readonly int Keeper = FourCC("e009");
         static public readonly int lunaticGoblin = FourCC("n01V");
         static public readonly int AncientKeeper = FourCC("e00C");
@@ -156,6 +157,7 @@ namespace War3Map.Template.Source
         static public readonly int GreaterWindElemental = FourCC("o00E");
         static public readonly int AbilityKaboomWind = FourCC("A0EN");
         static public readonly int GreaterWaterElemental = FourCC("h02Y");
+        static public readonly int waterElemental = FourCC("h02X");
         static public readonly int AbilityWaterIllusions = FourCC("A0CU");
         static public readonly int ElementalTower = FourCC("h061");
         static public readonly int AbilityElementalFrostNova = FourCC("A0GA");
@@ -790,6 +792,7 @@ namespace War3Map.Template.Source
         static public readonly int universalCreatureCube = FourCC("h07A");
         static public readonly int creatureOfTheUniverse = FourCC("z004");
         static public readonly int greaterDemonCage = FourCC("h026");
+        static public readonly int mountainGiant = FourCC("e00F");
     }
 
     static class LightningCode

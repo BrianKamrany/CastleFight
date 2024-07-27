@@ -30,7 +30,7 @@ namespace War3Map.Template.Source
         static public readonly int[] JusticeShrineReviveChances = { 16, 28, 37, 44, 50 };
         static public readonly float WarlockCooldown = 12f;
         static public readonly float WarlockDmg = 270f;
-        static public readonly float WarlockAoe = 400f;
+        static public readonly float WarlockAoe = 370f;
         static public readonly float GjallarhornAoe = 600f;
         static public readonly float MassEnsnareAoe = 400f;
         static public readonly float PeriodicTimerDeltaTime = 3f;
@@ -459,7 +459,19 @@ namespace War3Map.Template.Source
             {
                 ElectrifiedWeaponTargetPerAttacker.Add(uAttacker, uVictim);
             }
-            if (idVictim == ID.Keeper)
+            /*if (idAttacker == ID.Warlock)
+            {
+                if (BlzGetUnitAbilityCooldownRemaining(uAttacker, ID.AbilityWarlockParasite) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uAttacker) > 35f && !IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) && idVictim != ID2.Tentacle && idVictim != ID.AncientWondersWisp)
+                {
+                    General.InvokeDelayed(() =>
+                    {
+                        IssueImmediateOrder(uAttacker, "stop");
+                        IssueTargetOrder(uAttacker, "parasite", uVictim);
+                    }, 0.1f);
+
+                }
+            }
+            else*/ if (idVictim == ID.Keeper)
             {
                 if (BlzGetUnitAbilityCooldownRemaining(uVictim, ID.AbilitySummonTreants) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uVictim) > 100f)
                 {
@@ -484,18 +496,6 @@ namespace War3Map.Template.Source
                 //IssueImmediateOrder(uAttacker, "selfdestruct");
                 //IssueTargetOrder(uAttacker, "selfdestruct", uVictim);
                 IssuePointOrderById(uAttacker, OrderId("selfdestruct"), GetUnitX(uAttacker), GetUnitY(uAttacker));
-            }
-            else if (idAttacker == ID.Warlock)
-            {
-                if (BlzGetUnitAbilityCooldownRemaining(uAttacker, ID.AbilityWarlockParasite) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uAttacker) > 35f && !IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) && idVictim != ID2.Tentacle && idVictim != ID.AncientWondersWisp)
-                {
-                    General.InvokeDelayed(() =>
-                    {
-                        IssueImmediateOrder(uAttacker, "stop");
-                        IssueTargetOrder(uAttacker, "parasite", uVictim);
-                    }, 0.1f);
-
-                }
             }
             else if (idVictim == ID.AncientKeeper)
             {

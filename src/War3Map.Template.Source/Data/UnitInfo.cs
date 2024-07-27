@@ -2,6 +2,7 @@
 using static War3Api.Common;
 using static War3Api.Blizzard;
 using War3Map.Template.Common.Constants;
+using System.Numerics;
 
 namespace War3Map.Template.Source
 {
@@ -419,19 +420,123 @@ namespace War3Map.Template.Source
             UnitLifetimeHandler.RegisterUnitsEnabled = RegisterUnitsEnabled_bak;
         }
 
-        static public void ReorderUnit(unit u)
+        static public void ReorderUnitGeneric(unit u, string command)
         {
             player owner = GetOwningPlayer(u);
             PlayerInfo p = PlayerInfo.FromBlzPlayer(owner);
-            IssuePointOrder(u, "attack", p.TeamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, p.TeamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+            bool teamWest = p.TeamWest;
+            if (teamWest)
+            {
+                IssuePointOrder(u, command, PlayerConstants.CastleEast.X, PlayerConstants.CastleEast.Y);
+            }
+            else
+            {
+                IssuePointOrder(u, command, PlayerConstants.CastleWest.X, PlayerConstants.CastleWest.Y);
+            }
+
+        }
+
+        static public void ReorderUnit(unit u)
+        {
+            ReorderUnitGeneric(u, "attack");
         }
 
         static public void ReorderUnitMove(unit u)
         {
+            ReorderUnitGeneric(u, "move");
+
+        }/**/
+
+        /*static public void ReorderUnitMove(unit u)
+        {
+            General.Error("move");
             player owner = GetOwningPlayer(u);
             PlayerInfo p = PlayerInfo.FromBlzPlayer(owner);
-            IssuePointOrder(u, "move", p.TeamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, p.TeamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
-        }
+            bool teamWest = p.TeamWest;
+            //float unitXAdjusted = true ? GetUnitX(u) + 500 : GetUnitX(u) + 0;
+
+            float unitXAdjusted = GetUnitX(u) + 500;
+            float unitY = GetUnitY(u);
+            if (true)
+            {
+                Vector2 quartile;
+                if (unitXAdjusted < PlayerConstants.quartile25.X)
+                {
+                    General.Error("1");
+                    quartile = PlayerConstants.quartile25;
+                }
+                else if (unitXAdjusted < PlayerConstants.quartile50.X)
+                {
+                    General.Error("2");
+                    quartile = PlayerConstants.quartile50;
+                }
+                else if (unitXAdjusted < PlayerConstants.quartile75.X)
+                {
+                    General.Error("3");
+                    quartile = PlayerConstants.quartile75;
+                }
+                else
+                {
+                    General.Error("4");
+                    quartile = PlayerConstants.CastleEast;
+                }
+
+                float targetX = quartile.X;
+                float targetY = quartile.Y;
+                IssuePointOrder(u, "move", targetX, targetY);
+            }
+            else
+            {
+
+            }
+            //IssuePointOrder(u, "move", p.TeamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, p.TeamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+        }*/
+
+        /*static public void ReorderUnit(unit u)
+        {
+
+            General.Error("move");
+            player owner = GetOwningPlayer(u);
+            PlayerInfo p = PlayerInfo.FromBlzPlayer(owner);
+            bool teamWest = p.TeamWest;
+            //float unitXAdjusted = true ? GetUnitX(u) + 500 : GetUnitX(u) + 0;
+
+            float unitXAdjusted = GetUnitX(u) + 500;
+            float unitY = GetUnitY(u);
+            if (true)
+            {
+                Vector2 quartile;
+                if (unitXAdjusted < PlayerConstants.quartile25.X)
+                {
+                    General.Error("1");
+                    quartile = PlayerConstants.quartile25;
+                }
+                else if (unitXAdjusted < PlayerConstants.quartile50.X)
+                {
+                    General.Error("2");
+                    quartile = PlayerConstants.quartile50;
+                }
+                else if (unitXAdjusted < PlayerConstants.quartile75.X)
+                {
+                    General.Error("3");
+                    quartile = PlayerConstants.quartile75;
+                }
+                else
+                {
+                    General.Error("4");
+                    quartile = PlayerConstants.CastleEast;
+                }
+
+                float targetX = quartile.X;
+                float targetY = quartile.Y;
+                IssuePointOrder(u, "move", targetX, targetY);
+            }
+            else
+            {
+
+            }
+            //IssuePointOrder(u, "move", p.TeamWest ? PlayerConstants.CastleEast.X : PlayerConstants.CastleWest.X, p.TeamWest ? PlayerConstants.CastleEast.Y : PlayerConstants.CastleWest.Y);
+        }*/
 
         static public void ReorderUnitSideways(unit u)
         {
