@@ -9,6 +9,10 @@ namespace War3Map.Template.Source
     {
         static public void Spawn(unit damager, float damage, float PosX, float PosY, float range, bool damageAllies = false, bool damageSelf = false, bool splatter = false, float igniteDmg = 0f, float igniteDuration = 0f, string igniteModel = "", string effectModel1 = "", string effectModel2 = "", System.Action<unit, unit> TargetFunc = null)
         {
+            SpawnWithDamageType(damager, damage, ATTACK_TYPE_MAGIC, PosX, PosY, range, damageAllies, damageSelf, splatter, igniteDmg, igniteDuration, igniteModel, effectModel1, effectModel2, TargetFunc);
+        }
+        static public void SpawnWithDamageType(unit damager, float damage, attacktype attacktype, float PosX, float PosY, float range, bool damageAllies = false, bool damageSelf = false, bool splatter = false, float igniteDmg = 0f, float igniteDuration = 0f, string igniteModel = "", string effectModel1 = "", string effectModel2 = "", System.Action<unit, unit> TargetFunc = null)
+        {
             player damagerPlayer = GetOwningPlayer(damager);
             location l = Location(PosX, PosY);
             group g = GetUnitsInRangeOfLocAll(range, l);
@@ -22,7 +26,7 @@ namespace War3Map.Template.Source
                     return;
                 if (damage > 0f)
                 {
-                    UnitDamageTarget(damager, u, damage, false, true, ATTACK_TYPE_MAGIC, DAMAGE_TYPE_LIGHTNING, WEAPON_TYPE_WHOKNOWS);
+                    UnitDamageTarget(damager, u, damage, false, true, attacktype, DAMAGE_TYPE_LIGHTNING, WEAPON_TYPE_WHOKNOWS);
                 }
                 if (splatter)
                 {

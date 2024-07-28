@@ -471,7 +471,7 @@ namespace War3Map.Template.Source
 
                 }
             }
-            else*/ if (idVictim == ID.Keeper)
+            else*/ if (idVictim == ID.Keeper && !(idAttacker == ID2.Tentacle || idVictim == ID2.Tentacle))
             {
                 if (BlzGetUnitAbilityCooldownRemaining(uVictim, ID.AbilitySummonTreants) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uVictim) > 100f)
                 {
@@ -481,9 +481,9 @@ namespace War3Map.Template.Source
             else if(idAttacker == ID4.creatureOfTheUniverse)
             {
                 attacktype attackType = ID4.attackTypes[GetRandomInt(0, ID4.attackTypes.Length - 1)];
-                UnitDamageTarget(uAttacker, uVictim, 50f, false, true, attackType, DAMAGE_TYPE_FIRE, WEAPON_TYPE_METAL_MEDIUM_STAB);
+                UnitDamageTarget(uAttacker, uVictim, 80f, false, true, attackType, DAMAGE_TYPE_FIRE, WEAPON_TYPE_METAL_MEDIUM_STAB);
             }
-            else if (idAttacker == ID.Keeper)
+            else if (idAttacker == ID.Keeper && !(idAttacker == ID2.Tentacle || idVictim == ID2.Tentacle))
             {
                 if (BlzGetUnitAbilityCooldownRemaining(uAttacker, ID.AbilitySummonTreants) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uAttacker) > 100f)
                 {
@@ -511,14 +511,14 @@ namespace War3Map.Template.Source
                     IssueImmediateOrder(uAttacker, "spiritwolf");
                 }
             }
-            else if (idVictim == ID.NagaSiren)
+            else if (idVictim == ID.NagaSiren && !(idAttacker == ID2.Tentacle || idVictim == ID2.Tentacle))
             {
                 if (BlzGetUnitAbilityCooldownRemaining(uVictim, ID.AbilitySummonLobsters) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uVictim) > 70f)
                 {
                     IssueImmediateOrder(uVictim, "spiritwolf");
                 }
             }
-            else if (idAttacker == ID.NagaSiren)
+            else if (idAttacker == ID.NagaSiren && !(idAttacker == ID2.Tentacle || idVictim == ID2.Tentacle))
             {
                 if (BlzGetUnitAbilityCooldownRemaining(uAttacker, ID.AbilitySummonLobsters) <= 0.0001f && GetUnitStateSwap(UNIT_STATE_MANA, uAttacker) > 70f)
                 {
@@ -587,14 +587,14 @@ namespace War3Map.Template.Source
                     Buff.CastOnTarget(uVictim, ID.energyTowerChainLightning, p, missileOriginUnit: uAttacker, uniqueDummy: true);
                 }
             }
-            else if (idAttacker == ID2.GreaterFireEle)
+            else if (idAttacker == ID2.GreaterFireEle && !(idAttacker == ID2.Tentacle || idVictim == ID2.Tentacle))
             {
                 if (GetRandomInt(0, 99) < 2)
                 {
                     IssueImmediateOrder(uAttacker, "spiritwolf");
                 }
             }
-            else if (idAttacker == ID2.FireEle)
+            else if (idAttacker == ID2.FireEle && !(idAttacker == ID2.Tentacle || idVictim == ID2.Tentacle))
             {
                 if (GetRandomInt(0, 99) < 1)
                 {
@@ -798,7 +798,15 @@ namespace War3Map.Template.Source
                     UnitAddAbility(u, ID.AbilityWarlockBrillianceAura);
                 }, WarlockCooldown);
             }
-            else if (id == ID.HolyWarrior)
+            else if (id == ID4.creatureOfTheUniverse)
+            {
+                unit uTarget = GetSpellTargetUnit();
+                int uTargetType = GetUnitTypeId(uTarget);
+                float x = GetUnitX(uTarget);
+                float y = GetUnitY(uTarget);
+                Explosion.Spawn(u, 100, x, y, 150, effectModel1: Models.Starfall);
+            }
+            else if(id == ID.HolyWarrior)
             {
                 player p = GetOwningPlayer(u);
                 float x = GetUnitX(u);
@@ -822,6 +830,9 @@ namespace War3Map.Template.Source
                 if (uTarget == null)
                     return;
 
+                float x = GetUnitX(uTarget);
+                float y = GetUnitY(uTarget);
+
                 int uTargetType = GetUnitTypeId(uTarget);
                 bool assassin = uTargetType == ID.Assassin1 || uTargetType == ID.Assassin2;
                 bool heavyArmor = ConvertDefenseType(BlzGetUnitIntegerField(uTarget, UNIT_IF_DEFENSE_TYPE)) == DEFENSE_TYPE_LARGE;
@@ -832,16 +843,23 @@ namespace War3Map.Template.Source
                 bool mercenary = uTargetType == ID.lordBuriza;
                 bool ignoreUnit = assassin || heavyArmor || injured || legendary || mercenary || uTargetType == ID2.Magnataur;
 
-                if (ignoreUnit)
-                    return;
-
-                float targetX = GetUnitX(u) + GetRandomInt(-50, 50);
-                float targetY = GetUnitY(u) - 100;
-
-                player p = GetOwningPlayer(u);
-                Buff.CastOnTarget(uTarget, ID.AbilityEnsnareLordBuriza, missileOriginUnit: u, asPlayer: p);
-                SetUnitX(uTarget, targetX);
-                SetUnitY(uTarget, targetY);
+                Explosion.SpawnWithDamageType(u, 200, ATTACK_TYPE_SIEGE, x, y, 100, effectModel1: Models.CannonTower);
+                
+                if (!ignoreUnit)
+                {
+                    player p = GetOwningPlayer(u);
+                    Buff.CastOnTarget(uTarget, ID.AbilityEnsnareLordBuriza, missileOriginUnit: u, asPlayer: p);
+                }
+                General.InvokeDelayed(() =>
+                {
+                    if (!ignoreUnit)
+                    {
+                        float targetX = GetUnitX(u) + GetRandomInt(-50, 50);
+                        float targetY = GetUnitY(u) - 100;
+                        SetUnitX(uTarget, targetX);
+                        SetUnitY(uTarget, targetY);
+                    }
+                }, 0.1f);
             }
             else if (id == ID.TrollTrapper)
             {

@@ -793,6 +793,8 @@ namespace War3Map.Template.Source
         static public readonly int creatureOfTheUniverse = FourCC("z004");
         static public readonly int greaterDemonCage = FourCC("h026");
         static public readonly int mountainGiant = FourCC("e00F");
+        static public readonly int mortar = FourCC("hmtm");
+        static public readonly int catapult = FourCC("o001");
     }
 
     static class LightningCode
@@ -844,6 +846,8 @@ namespace War3Map.Template.Source
         static public readonly string RockMissle = @"Abilities\Weapons\AncientProtectorMissile\AncientProtectorMissile.mdl";
         static public readonly string Bloodlust = @"Abilities\Spells\Orc\Bloodlust\BloodlustTarget.mdl";
         static public readonly string WispExplode = @"Units\NightElf\Wisp\WispExplode.mdl";
+        static public readonly string Starfall = @"Abilities\Spells\NightElf\Starfall\StarfallTarget.mdl";
+        static public readonly string CannonTower = @"Abilities\Weapons\CannonTowerMissile\CannonTowerMissile.mdl";
         static public readonly string FeralSpirit = @"Abilities\Spells\Orc\FeralSpirit\feralspirittarget.mdl";
         static public readonly string AnnihilationMissle = @"Abilities\Spells\Undead\OrbOfDeath\AnnihilationMissile.mdl";
         static public readonly string SunderingBlades = @"Abilities\Spells\Human\SunderingBlades\SunderingBlades.mdl";

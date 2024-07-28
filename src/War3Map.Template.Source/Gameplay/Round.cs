@@ -905,7 +905,7 @@ namespace War3Map.Template.Source
                 return 5;
 
             double[] max = { 0, 12.5, 25, 37.5, 50, 62.5, 75, 87.5, 100, 112.5, 125, 137.5, 9000 };
-            double[] rate = { 0, 0, .10, .20, .30, .40, .50, .60, .70, .74, .78, .80, .84 };
+            double[] rate = { 0, 0, .10, .20, .30, .40, .50, .60, .70, .74, .78, .80, .90 };
             double left = income;
             double tax = 0.0d;
             for (int i = 1; i < max.Length && left > 0; i++)
