@@ -938,7 +938,7 @@ namespace War3Map.Template.Source
             return (int)Math.Round(income - tax);
         }
 
-        public static int CalculateBountyTax(int bounty)
+        public static int CalculateReverseBountyTax(int bounty)
         {
             if (bounty == 1)
                 return 1;
@@ -951,6 +951,10 @@ namespace War3Map.Template.Source
             else
                 taxedBounty = bounty;
 
+            if (Modes.highTaxes)
+            {
+                taxedBounty = (1 - 0.2) * taxedBounty;
+            }
             return (int) Math.Round(taxedBounty);
         }
 

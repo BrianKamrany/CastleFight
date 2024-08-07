@@ -66,7 +66,8 @@ namespace War3Map.Template.Source
                     int dice = BlzGetUnitIntegerField(u, UNIT_IF_GOLD_BOUNTY_AWARDED_NUMBER_OF_DICE);
                     int sides = BlzGetUnitIntegerField(u, UNIT_IF_GOLD_BOUNTY_AWARDED_SIDES_PER_DIE);
                     int bounty = bountyBase + dice * sides;
-                    int taxedBounty = Round.CalculateBountyTax(bounty);
+
+                    int taxedBounty = Round.CalculateReverseBountyTax(bounty);
                     int adjustment = -1 * (bounty - taxedBounty);
                     player blzp = GetOwningPlayer(uKiller);
                     if (GetUnitTypeId(u) != ID.lordBuriza && adjustment != 0)
