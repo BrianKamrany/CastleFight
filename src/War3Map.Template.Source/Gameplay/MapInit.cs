@@ -39,6 +39,7 @@ namespace War3Map.Template.Source
                 "|cffffcc00-rrX|r: Random races, X = number of victories required.\n" +
                 "|cffffcc00-prX|r: Pick races, X = number of victories required.\n" +
                 "|cffffcc00-ur|r: Unique races.\n" +
+                "|cffffcc00-ht|r: High taxes, recommended for -it8 and -it7.\n" +
                 //"|cffffcc00-artillery|r: Artillery, frost launcher, and shrine of destruction.\n" +
                 "|cffffcc00-treasurebox|r: Treasure boxes.\n" +
                 "|cffffcc00-nomerc|r: No mercenaries.\n" +
