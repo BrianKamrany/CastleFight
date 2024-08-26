@@ -421,12 +421,74 @@ namespace War3Map.Template.Source
             }
         }
 
+        static unit lastAttackerDamagerAscended = null;
+        static unit lastAttackerDamagerAscended2 = null;
         public void OnUnitDamaged()
         {
             unit uAttacker = GetEventDamageSource();
             int idAttacker = GetUnitTypeId(uAttacker);
             unit uVictim = GetTriggerUnit();
+            int idVictim = GetUnitTypeId(uVictim);
 
+            if (idAttacker == ID4.AscendedArcher)
+            {
+                if (lastAttackerDamagerAscended != null && lastAttackerDamagerAscended == uAttacker)
+                    return;
+
+                lastAttackerDamagerAscended = uAttacker;
+
+                //player p = GetOwningPlayer(uAttacker);
+                //Buff.CastOnTarget(uVictim, ID.energyTowerChainLightning, p, missileOriginUnit: uAttacker, uniqueDummy: true);
+                float currentLife = GetUnitStateSwap(UNIT_STATE_LIFE, uVictim);
+                float damage = 400;
+                if (currentLife > damage)
+                {
+                    SetUnitLifeBJ(uVictim, GetUnitStateSwap(UNIT_STATE_LIFE, uVictim) - damage);
+                } else
+                {
+                    player p = GetOwningPlayer(uAttacker);
+                    PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
+                    UnitDamageTarget(pInfo.BlzBuilder, uVictim, damage, true, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_DIVINE, WEAPON_TYPE_WHOKNOWS);
+                }
+                SetUnitAnimation(uAttacker, "Stand, Channel");
+                DestroyEffect(AddSpecialEffect(Models.HolyLight, GetUnitX(uVictim), GetUnitY(uVictim)));
+                //DestroyEffect(AddSpecialEffect(Models.HolyLight, GetUnitX(uVictim), GetUnitY(uVictim)));
+
+                General.InvokeDelayed(() =>
+                {
+                    lastAttackerDamagerAscended = null;
+                }, 1f);
+            }
+            if (UnitHasBuffBJ(uAttacker, ID4.AscensionBuff))
+            {
+                if (lastAttackerDamagerAscended2 != null && lastAttackerDamagerAscended2 == uAttacker)
+                    return;
+
+                lastAttackerDamagerAscended2 = uAttacker;
+
+                //player p = GetOwningPlayer(uAttacker);
+                //Buff.CastOnTarget(uVictim, ID.energyTowerChainLightning, p, missileOriginUnit: uAttacker, uniqueDummy: true);
+                float currentLife = GetUnitStateSwap(UNIT_STATE_LIFE, uVictim);
+                float damage = 50;
+                if (currentLife > damage)
+                {
+                    SetUnitLifeBJ(uVictim, GetUnitStateSwap(UNIT_STATE_LIFE, uVictim) - damage);
+                }
+                else
+                {
+                    player p = GetOwningPlayer(uAttacker);
+                    PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
+                    UnitDamageTarget(pInfo.BlzBuilder, uVictim, damage, true, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_DIVINE, WEAPON_TYPE_WHOKNOWS);
+                }
+                //SetUnitAnimation(uAttacker, "Stand, Channel");
+                //DestroyEffect(AddSpecialEffect(Models.HolyLight, GetUnitX(uVictim), GetUnitY(uVictim)));
+                //DestroyEffect(AddSpecialEffect(Models.HolyLight, GetUnitX(uVictim), GetUnitY(uVictim)));
+
+                General.InvokeDelayed(() =>
+                {
+                    lastAttackerDamagerAscended2 = null;
+                }, 1f);
+            }
             if (idAttacker == ID3.MasterOfElements && !IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) && GetEventDamage() > 2f)
             {
                 if (GetRandomInt(0, 1) == 0)
@@ -478,7 +540,7 @@ namespace War3Map.Template.Source
                     IssueImmediateOrder(uVictim, "spiritwolf");
                 }
             }
-            else if(idAttacker == ID4.creatureOfTheUniverse)
+            else if (idAttacker == ID4.creatureOfTheUniverse)
             {
                 attacktype attackType = ID4.attackTypes[GetRandomInt(0, ID4.attackTypes.Length - 1)];
                 UnitDamageTarget(uAttacker, uVictim, 80f, false, true, attackType, DAMAGE_TYPE_FIRE, WEAPON_TYPE_METAL_MEDIUM_STAB);

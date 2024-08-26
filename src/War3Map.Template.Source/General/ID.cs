@@ -248,6 +248,7 @@ namespace War3Map.Template.Source
         static public readonly int OrderRally = OrderId("setrally");
 
         static public readonly Dictionary<int, int> StructureTrainUnit = new Dictionary<int, int>() {
+            {FourCC("h07E"), FourCC("n02Q")},
             {FourCC("n02C"), FourCC("n00T")},
             {FourCC("h02U"), FourCC("o004")},
             {FourCC("h05J"), FourCC("h06Q")},
@@ -547,16 +548,16 @@ namespace War3Map.Template.Source
         static public readonly int AbilitySharedBuilderBuyMercenary = FourCC("A0II");
         static public readonly Dictionary<int, int> AbilityShopBuyToItem = new Dictionary<int, int>()
         {
-            { FourCC("IBA2"),FourCC("I006") },//Orb
-            { FourCC("IBA1"),FourCC("I00F") },//6X Quad FourCC("I007")
-            { FourCC("IBA0"),FourCC("I00G") },//Triple Double FourCC("I008")
-            { FourCC("IBA4"),FourCC("I004") },//Cheese
-            { FourCC("IBA8"),FourCC("I009") },//Repair
-            { FourCC("IBA5"),FourCC("I005") },//Scroll
-            { FourCC("IBA6"),FourCC("I00A") },//Horn
-            { FourCC("IBA3"),FourCC("I003") },//Drum
-            { FourCC("IBA7"),FourCC("I001") }, //Staff
-            { FourCC("IBA9"),FourCC("I00E") }, //Unholy Artifact
+            { FourCC("IBA2"), FourCC("I006") },//Orb
+            { FourCC("IBA1"), FourCC("I00F") },//6X Quad FourCC("I007")
+            { FourCC("IBA0"), FourCC("I00G") },//Triple Double FourCC("I008")
+            { FourCC("IBA4"), FourCC("I004") },//Cheese
+            { FourCC("IBA8"), FourCC("I009") },//Repair
+            { FourCC("IBA5"), FourCC("I005") },//Scroll
+            { FourCC("IBA6"), FourCC("I00A") },//Horn
+            { FourCC("IBA3"), FourCC("I003") },//Drum
+            { FourCC("IBA7"), FourCC("I001") }, //Staff
+            { FourCC("IBA9"), FourCC("I00E") }, //Unholy Artifact
         };
         static public readonly Dictionary<int, int> AbilityBuyToMerc = new Dictionary<int, int>()
         {
@@ -564,16 +565,16 @@ namespace War3Map.Template.Source
         };
         static public readonly Dictionary<int, int> ItemToCost = new Dictionary<int, int>()
         {
-            { FourCC("I006"),550 },//Orb
-            { FourCC("I00F"),1200 },//Quad FourCC("I007")
-            { FourCC("I00G"),600 },//Double FourCC("I008")
-            { FourCC("I004"),1500 },//Cheese
-            { FourCC("I009"),500 },//Repair
-            { FourCC("I005"),250 },//Scroll
-            { FourCC("I00A"),650 },//Horn
-            { FourCC("I003"),650 },//Drum
-            { FourCC("I001"),150 }, //Staff
-            { FourCC("I00E"),650 }, //Unholy Artifact
+            { FourCC("I006"), 600 },//Orb
+            { FourCC("I00F"), 1200 },//Quad FourCC("I007")
+            { FourCC("I00G"), 600 },//Double FourCC("I008")
+            { FourCC("I004"), 1500 },//Cheese
+            { FourCC("I009"), 500 },//Repair
+            { FourCC("I005"), 250 },//Scroll
+            { FourCC("I00A"), 650 },//Horn
+            { FourCC("I003"), 650 },//Drum
+            { FourCC("I001"), 150 }, //Staff
+            { FourCC("I00E"), 650 }, //Unholy Artifact
         };
         static public readonly Dictionary<int, int> MercToCost = new Dictionary<int, int>()
         {
@@ -687,6 +688,7 @@ namespace War3Map.Template.Source
         };
 
         static public readonly Dictionary<int, int> StructureUpgradesTo_R = new Dictionary<int, int>() {
+            {FourCC("h08Y"), FourCC("h07E")},
             {FourCC("h05X"), FourCC("h09J")},
             {FourCC("n02C"), FourCC("h002")},
             {FourCC("h02U"), FourCC("h031")},
@@ -795,6 +797,10 @@ namespace War3Map.Template.Source
         static public readonly int mountainGiant = FourCC("e00F");
         static public readonly int mortar = FourCC("hmtm");
         static public readonly int catapult = FourCC("o001");
+        static public readonly int Lightforge = FourCC("h07E");
+        static public readonly int AscendedArcher = FourCC("n02Q");
+        static public readonly int AscensionAbility = FourCC("A0IQ");
+        static public readonly int AscensionBuff = FourCC("B02V");
     }
 
     static class LightningCode
