@@ -437,10 +437,16 @@ namespace War3Map.Template.Source
 
                 lastAttackerDamagerAscended = uAttacker;
 
-                //player p = GetOwningPlayer(uAttacker);
-                //Buff.CastOnTarget(uVictim, ID.energyTowerChainLightning, p, missileOriginUnit: uAttacker, uniqueDummy: true);
+                float damage = 600;
+                if (IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) || GetUnitAbilityLevel(uVictim, ID.LegendaryAbility) > 0)
+                {
+                    damage = damage / 2;
+                }
+
+                SetUnitAnimation(uAttacker, "Stand, Channel");
+                DestroyEffect(AddSpecialEffect(Models.HolyLight, GetUnitX(uVictim), GetUnitY(uVictim)));
+
                 float currentLife = GetUnitStateSwap(UNIT_STATE_LIFE, uVictim);
-                float damage = 400;
                 if (currentLife > damage)
                 {
                     SetUnitLifeBJ(uVictim, GetUnitStateSwap(UNIT_STATE_LIFE, uVictim) - damage);
@@ -448,28 +454,28 @@ namespace War3Map.Template.Source
                 {
                     player p = GetOwningPlayer(uAttacker);
                     PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
-                    UnitDamageTarget(pInfo.BlzBuilder, uVictim, damage, true, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_DIVINE, WEAPON_TYPE_WHOKNOWS);
+                    UnitDamageTarget(pInfo.BlzBuilder, uVictim, 1000, true, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_DIVINE, WEAPON_TYPE_WHOKNOWS);
                 }
-                SetUnitAnimation(uAttacker, "Stand, Channel");
-                DestroyEffect(AddSpecialEffect(Models.HolyLight, GetUnitX(uVictim), GetUnitY(uVictim)));
-                //DestroyEffect(AddSpecialEffect(Models.HolyLight, GetUnitX(uVictim), GetUnitY(uVictim)));
 
                 General.InvokeDelayed(() =>
                 {
                     lastAttackerDamagerAscended = null;
-                }, 1f);
+                }, 0.1f);
             }
-            if (UnitHasBuffBJ(uAttacker, ID4.AscensionBuff))
+            else if (UnitHasBuffBJ(uAttacker, ID4.AscensionBuff))
             {
                 if (lastAttackerDamagerAscended2 != null && lastAttackerDamagerAscended2 == uAttacker)
                     return;
 
                 lastAttackerDamagerAscended2 = uAttacker;
 
-                //player p = GetOwningPlayer(uAttacker);
-                //Buff.CastOnTarget(uVictim, ID.energyTowerChainLightning, p, missileOriginUnit: uAttacker, uniqueDummy: true);
+                float damage = 100;
+                if (IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) || GetUnitAbilityLevel(uVictim, ID.LegendaryAbility) > 0)
+                {
+                    damage = damage / 2;
+                }
+
                 float currentLife = GetUnitStateSwap(UNIT_STATE_LIFE, uVictim);
-                float damage = 50;
                 if (currentLife > damage)
                 {
                     SetUnitLifeBJ(uVictim, GetUnitStateSwap(UNIT_STATE_LIFE, uVictim) - damage);
@@ -478,16 +484,13 @@ namespace War3Map.Template.Source
                 {
                     player p = GetOwningPlayer(uAttacker);
                     PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
-                    UnitDamageTarget(pInfo.BlzBuilder, uVictim, damage, true, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_DIVINE, WEAPON_TYPE_WHOKNOWS);
+                    UnitDamageTarget(pInfo.BlzBuilder, uVictim, 1000, true, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_DIVINE, WEAPON_TYPE_WHOKNOWS);
                 }
-                //SetUnitAnimation(uAttacker, "Stand, Channel");
-                //DestroyEffect(AddSpecialEffect(Models.HolyLight, GetUnitX(uVictim), GetUnitY(uVictim)));
-                //DestroyEffect(AddSpecialEffect(Models.HolyLight, GetUnitX(uVictim), GetUnitY(uVictim)));
 
                 General.InvokeDelayed(() =>
                 {
                     lastAttackerDamagerAscended2 = null;
-                }, 1f);
+                }, 0.1f);
             }
             if (idAttacker == ID3.MasterOfElements && !IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) && GetEventDamage() > 2f)
             {
@@ -655,6 +658,7 @@ namespace War3Map.Template.Source
                 {
                     IssueImmediateOrder(uAttacker, "spiritwolf");
                 }
+                UnitInfo.ReorderUnitDelayed(uAttacker);
             }
             else if (idAttacker == ID2.FireEle && !(idAttacker == ID2.Tentacle || idVictim == ID2.Tentacle))
             {
@@ -662,6 +666,7 @@ namespace War3Map.Template.Source
                 {
                     IssueImmediateOrder(uAttacker, "spiritwolf");
                 }
+                UnitInfo.ReorderUnitDelayed(uAttacker);
             }
             else if (idVictim == ID.Goliath)
             {
@@ -867,6 +872,7 @@ namespace War3Map.Template.Source
                 float x = GetUnitX(uTarget);
                 float y = GetUnitY(uTarget);
                 Explosion.Spawn(u, 100, x, y, 150, effectModel1: Models.Starfall);
+                UnitInfo.ReorderUnitDelayed(u);
             }
             else if(id == ID.HolyWarrior)
             {

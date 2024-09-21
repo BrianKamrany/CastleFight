@@ -23,6 +23,7 @@ namespace War3Map.Template.Source
         protected trigger trgUpgraded;
         protected trigger trgTrainCancel;
         protected trigger trgUnitSold;
+        protected trigger trgTraining;
 
         protected bool GaveGoldToFirstPlayer = false;
         protected bool GaveGoldToSecondPlayer = false;
@@ -38,6 +39,10 @@ namespace War3Map.Template.Source
             trgConstructed = CreateTrigger();
             TriggerRegisterAnyUnitEventBJ(trgConstructed, EVENT_PLAYER_UNIT_CONSTRUCT_FINISH);
             TriggerAddAction(trgConstructed, OnConstructed);
+
+            trgTraining = CreateTrigger();
+            TriggerRegisterAnyUnitEventBJ(trgTraining, EVENT_PLAYER_UNIT_TRAIN_START);
+            TriggerAddAction(trgTraining, OnTraining);
 
             trgTrained = CreateTrigger();
             TriggerRegisterAnyUnitEventBJ(trgTrained, EVENT_PLAYER_UNIT_TRAIN_FINISH);
@@ -313,6 +318,19 @@ namespace War3Map.Template.Source
                 {
                     UnitAddAbility(u, ID3.AbilitySpellDamageReductionPP);
                 }
+            }
+        }
+
+        public void OnTraining()
+        {
+            unit u = GetTriggerUnit();
+            int id = GetUnitTypeId(u);
+            player p = GetOwningPlayer(u);
+            //PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
+
+            if (id == ID4.Lightforge)
+            {
+                SetUnitAnimation(u, "stand");
             }
         }
 

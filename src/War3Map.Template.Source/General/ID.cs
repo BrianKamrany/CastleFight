@@ -24,7 +24,7 @@ namespace War3Map.Template.Source
             new int[] { FourCC("h00S"), FourCC("h088"), FourCC("h07M"), FourCC("h07O"), FourCC("h00B"), FourCC("h011"), FourCC("h08P"), FourCC("h07H"), FourCC("h073"), FourCC("h07I") },
             new int[] { FourCC("h049"), FourCC("h03U"), FourCC("h03K"), FourCC("h03T"), FourCC("h03I"), FourCC("h03S"), FourCC("h048"), FourCC("h047"), FourCC("h03Q"), FourCC("h03O") },
             new int[] { FourCC("h01R"), FourCC("h01K"), FourCC("h01N"), FourCC("h01L"), FourCC("h01T"), FourCC("h01S"), FourCC("h00A"), FourCC("h01P"), FourCC("h01O"), FourCC("h01Q") },
-            new int[] { FourCC("h029"), FourCC("h02B"), FourCC("h02H"), FourCC("h02P"), FourCC("h02K"), FourCC("h02I"), FourCC("h02N"), FourCC("h02R"), FourCC("o000"), FourCC("h02O") },
+            new int[] { FourCC("h029"), FourCC("h02B"), FourCC("h05E"), FourCC("h02P"), FourCC("h02K"), FourCC("h02I"), FourCC("h02N"), FourCC("h02R"), FourCC("o000"), FourCC("h02O") },
             new int[] { FourCC("h04V"), FourCC("h04L"), FourCC("h04O"), FourCC("h04S"), FourCC("h04Q"), FourCC("h04U"), FourCC("h04K"), FourCC("h04R"), FourCC("n01J"), FourCC("h04T") }
         };
 
@@ -41,15 +41,15 @@ namespace War3Map.Template.Source
             new string[] { "h00S", "h088", "h07M", "h07O", "h00B", "h011", "h08P", "h07H", "h073", "h07I" },
             new string[] { "h049", "h03U", "h03K", "h03T", "h03I", "h03S",   null, "h047", "h03Q", "h03O" },
             new string[] { "h01R", "h01K", "h01N", "h01L", "h01T", "h01S", "h00A", "h01P", "h01O", "h01Q" },
-            new string[] { "h029", "h02B", "h02H", "h02P", "h02K", "h02I", "h02N", "h02R", "o000", "h02O" },
+            new string[] { "h029", "h02B", "h05E", "h02P", "h02K", "h02I", "h02N", "h02R", "o000", "h02O" },
             new string[] { "h04V", "h04L", "h04O", "h04S", "h04Q", "h04U", "h04K", "h04R", "n01J", "h04T" }
         };
 
         public static string[][] StartersForUltimateBuilder = {
             new string[] { "h00S", "h04V" },
             new string[] { "h00J", "h03U", "h01K" },
-            new string[] { "h045", "h013", "h02H" },
-            new string[] { "h025" },
+            new string[] { "h045", "h013", "h05E" },
+            new string[] { "h025", "h08X" },
             new string[] { "h037", "h05V" },
             new string[] { "h09X", "h05U" },
         };
@@ -776,7 +776,7 @@ namespace War3Map.Template.Source
 
     static class ID4
     {
-        static public readonly int[] legendaryUnits = { FourCC("e004"), FourCC("n027"), FourCC("n01P"), FourCC("n02I"), FourCC("u00D"), FourCC("h03V"), FourCC("h074"), FourCC("n024"), FourCC("h00W"), FourCC("n02J"), FourCC("e00C"), FourCC("n02G") };
+        static public readonly int[] legendaryUnits = { FourCC("e004"), FourCC("n027"), FourCC("n01P"), FourCC("n02I"), FourCC("u00D"), FourCC("h03V"), FourCC("h074"), FourCC("n024"), FourCC("h00W"), FourCC("n02J"), FourCC("e00C"), FourCC("n02G"), FourCC("n02Q") };
         static public readonly attacktype[] attackTypes = { ATTACK_TYPE_NORMAL, ATTACK_TYPE_PIERCE, ATTACK_TYPE_MAGIC, ATTACK_TYPE_SIEGE, ATTACK_TYPE_HERO, ATTACK_TYPE_CHAOS };
 
         static public readonly int broodMother = FourCC("n01W");
@@ -801,6 +801,8 @@ namespace War3Map.Template.Source
         static public readonly int AscendedArcher = FourCC("n02Q");
         static public readonly int AscensionAbility = FourCC("A0IQ");
         static public readonly int AscensionBuff = FourCC("B02V");
+        static public readonly int ArcheryRange = FourCC("h08X");
+        static public readonly int TrappersHut = FourCC("h05E");
     }
 
     static class LightningCode

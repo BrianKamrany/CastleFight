@@ -420,7 +420,7 @@ namespace War3Map.Template.Source
             UnitLifetimeHandler.RegisterUnitsEnabled = RegisterUnitsEnabled_bak;
         }
 
-        static public void ReorderUnitGeneric(unit u, string command)
+        static private void ReorderUnitGeneric(unit u, string command)
         {
             player owner = GetOwningPlayer(u);
             PlayerInfo p = PlayerInfo.FromBlzPlayer(owner);
@@ -434,6 +434,14 @@ namespace War3Map.Template.Source
                 IssuePointOrder(u, command, PlayerConstants.CastleWest.X, PlayerConstants.CastleWest.Y);
             }
 
+        }
+
+        static public void ReorderUnitDelayed(unit u)
+        {
+            General.InvokeDelayed(() =>
+            {
+                ReorderUnitGeneric(u, "attack");
+            }, 1f);
         }
 
         static public void ReorderUnit(unit u)
