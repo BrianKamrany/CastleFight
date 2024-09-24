@@ -546,7 +546,8 @@ namespace War3Map.Template.Source
             else if (idAttacker == ID4.creatureOfTheUniverse)
             {
                 attacktype attackType = ID4.attackTypes[GetRandomInt(0, ID4.attackTypes.Length - 1)];
-                UnitDamageTarget(uAttacker, uVictim, 80f, false, true, attackType, DAMAGE_TYPE_FIRE, WEAPON_TYPE_METAL_MEDIUM_STAB);
+                UnitDamageTarget(uAttacker, uVictim, 80f, false, true, attackType, DAMAGE_TYPE_UNKNOWN, WEAPON_TYPE_WHOKNOWS);
+                UnitInfo.ReorderUnitDelayed(uAttacker);
             }
             else if (idAttacker == ID.Keeper && !(idAttacker == ID2.Tentacle || idVictim == ID2.Tentacle))
             {
