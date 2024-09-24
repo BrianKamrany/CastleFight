@@ -520,6 +520,15 @@ namespace War3Map.Template.Source
             unit uVictim = GetTriggerUnit();
             int idVictim = GetUnitTypeId(uVictim);
             int idAttacker = GetUnitTypeId(uAttacker);
+
+            if (UnitHasBuffBJ(uVictim, ID4.MoonshineBlessing))
+            {
+                UnitRemoveBuffBJ(ID4.MoonshineBlessing, uVictim);
+                player p = GetOwningPlayer(uVictim);
+                float x = GetUnitX(uVictim);
+                float y = GetUnitY(uVictim);
+                Buff.CastInstant(x, y, ID.AbilitySilverGlade, asPlayer: p);
+            }
             if (GetUnitAbilityLevel(uAttacker, ID.AbilityObeliskElementsDummy2) > 0)
             {
                 ElectrifiedWeaponTargetPerAttacker.Add(uAttacker, uVictim);
@@ -1462,9 +1471,10 @@ namespace War3Map.Template.Source
                 {
                     return;
                 }
-                float x = GetUnitX(uTarget);
-                float y = GetUnitY(uTarget);
-                Buff.CastInstant(x, y, ID.AbilitySilverGlade, asPlayer: p);
+                Buff.CastOnTarget(uTarget, ID4.AbilitySilverGladeFirstStage);
+                //float x = GetUnitX(uTarget);
+                //float y = GetUnitY(uTarget);
+                //Buff.CastInstant(x, y, ID.AbilitySilverGlade, asPlayer: p);
             }
             else if (id == ID.StarfallObelisk)
             {

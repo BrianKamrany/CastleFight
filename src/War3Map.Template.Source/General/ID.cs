@@ -618,6 +618,7 @@ namespace War3Map.Template.Source
 
         static public readonly Dictionary<int, int> AbilityToOrderId = new Dictionary<int, int>()
         {
+            { ID4.AbilitySilverGladeFirstStage, OrderId("bloodlust") },
             { ID.AbilityGjallarhornBloodlust, OrderId("bloodlust") },
             { ID.AbilityPrayerDummy1, OrderId("purge") },
             { ID.AbilityPrayerDummy2, OrderId("roar") },
@@ -803,6 +804,8 @@ namespace War3Map.Template.Source
         static public readonly int AscensionBuff = FourCC("B02V");
         static public readonly int ArcheryRange = FourCC("h08X");
         static public readonly int TrappersHut = FourCC("h05E");
+        static public readonly int MoonshineBlessing = FourCC("B02W");
+        static public readonly int AbilitySilverGladeFirstStage = FourCC("A0IR");
     }
 
     static class LightningCode
