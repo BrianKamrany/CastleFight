@@ -806,6 +806,7 @@ namespace War3Map.Template.Source
         static public readonly int TrappersHut = FourCC("h05E");
         static public readonly int MoonshineBlessing = FourCC("B02W");
         static public readonly int AbilitySilverGladeFirstStage = FourCC("A0IR");
+        static public readonly int AbilityCityofDecay = FourCC("A0IS"); // old A01T
     }
 
     static class LightningCode
