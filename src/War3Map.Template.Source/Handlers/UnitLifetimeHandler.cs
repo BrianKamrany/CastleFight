@@ -55,7 +55,7 @@ namespace War3Map.Template.Source
                 unit u = GetDyingUnit();
                 if (GetUnitTypeId(u) == ID.AncientWondersWisp)
                 {
-                    Explosion.Spawn(u, 200f, GetUnitX(u), GetUnitY(u), 425f, effectModel1: Models.WispExplode);
+                    Explosion.Spawn(u, 200f, GetUnitX(u), GetUnitY(u), 350f, effectModel1: Models.WispExplode);
                 }
                 else if (!General.IsUnitMissleOrDummy(u) && !IsUnitType(u, UNIT_TYPE_STRUCTURE))
                 {

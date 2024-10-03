@@ -36,13 +36,14 @@ namespace War3Map.Template.Source
         static public int ExtraPlayersEast = 0;
         static public float IncomeInterval = 10f;
         static public float TimeLimit = 10000f;
+        static public String enteredModes = "";
 
         public Modes()
         {
 
         }
 
-        static public void CreateFloatingText()
+        /*static public void CreateFloatingText()
         {
             string s = CreateFloatingTextString();
             texttag text = CreateTextTag();
@@ -50,7 +51,7 @@ namespace War3Map.Template.Source
             SetTextTagPos(text, 220f, 2444f, 0f);
             SetTextTagVisibility(text, true);
             SetTextTagText(text, s, 0.0276f);
-        }
+        }*/
 
         static public string CreateFloatingTextString()
         {
@@ -85,7 +86,7 @@ namespace War3Map.Template.Source
             return s;
         }
 
-        static public string GetShortModeString()
+        /*static public string GetShortModeString()
         {
             string s = "";
             if (AllUlti)
@@ -104,7 +105,7 @@ namespace War3Map.Template.Source
             if (!KnownUlti) s += " hu";
             if (TimeLimit < 10000) s += " gld" + ((int)TimeLimit) / 60;
             return s;
-        }
+        }*/
 
         static public void ApplyDefaultModes(bool SkipTimer)
         {
@@ -123,6 +124,7 @@ namespace War3Map.Template.Source
 
         static public void ParseModes(string s)
         {
+            enteredModes = s;
             bool skip = false;
             string col = "|cffffcc00";
             List<string> tokens = new List<string>();

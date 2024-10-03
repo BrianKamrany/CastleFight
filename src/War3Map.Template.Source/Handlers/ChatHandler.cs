@@ -55,13 +55,15 @@ namespace War3Map.Template.Source
             else if (s == "-mode" || s == "-modes")
             {
                 player player = GetTriggerPlayer();
-                string modes = Modes.CreateFloatingTextString();
+                General.MsgPlayer(player, Modes.enteredModes);
+
+                /*string modes = Modes.CreateFloatingTextString();
                 string[] modesArray = modes.Split("|n");
                 for (int i = 0; i < modesArray.Length; i++)
                 {
                     string partialMode = modesArray[i];
                     General.MsgPlayer(player, partialMode);
-                }
+                }*/
 
                 /*force force = GetForceOfPlayer(player);
                 ShowTextTagForceBJ(true, Modes.CreateFloatingText(), force);*/

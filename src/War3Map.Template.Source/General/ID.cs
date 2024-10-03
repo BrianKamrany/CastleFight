@@ -792,14 +792,14 @@ namespace War3Map.Template.Source
         static public readonly int itemBlastStaff = FourCC("I001");
         static public readonly int bastionOfHell = FourCC("h079");
         static public readonly int bastionOfHellUnit = FourCC("u00M");
-        static public readonly int universalCreatureCube = FourCC("h07A");
+        static public readonly int UniversalCube = FourCC("h07A");
         static public readonly int creatureOfTheUniverse = FourCC("z004");
         static public readonly int greaterDemonCage = FourCC("h026");
         static public readonly int mountainGiant = FourCC("e00F");
         static public readonly int mortar = FourCC("hmtm");
         static public readonly int catapult = FourCC("o001");
         static public readonly int Lightforge = FourCC("h07E");
-        static public readonly int AscendedArcher = FourCC("n02Q");
+        static public readonly int LightArcher = FourCC("n02Q");
         static public readonly int AscensionAbility = FourCC("A0IQ");
         static public readonly int AscensionBuff = FourCC("B02V");
         static public readonly int ArcheryRange = FourCC("h08X");

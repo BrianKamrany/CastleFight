@@ -430,7 +430,7 @@ namespace War3Map.Template.Source
             unit uVictim = GetTriggerUnit();
             int idVictim = GetUnitTypeId(uVictim);
 
-            if (idAttacker == ID4.AscendedArcher)
+            if (idAttacker == ID4.LightArcher)
             {
                 if (lastAttackerDamagerAscended != null && lastAttackerDamagerAscended == uAttacker)
                     return;

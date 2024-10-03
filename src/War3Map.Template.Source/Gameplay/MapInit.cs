@@ -96,6 +96,18 @@ namespace War3Map.Template.Source
                 FogModifierStop(temp);
                 DestroyFogModifier(temp);
             }
+
+            float duration = 14;
+            General.MsgAll("Welcome to Castle Fight X!", duration);
+            General.MsgAll(" ");
+            General.MsgAll("Differences between X and EU/DE:", duration);
+            General.MsgAll("1) Replaced syncing with stashing.  Units get stored in structures and then released.  Production is not lost!", duration);
+            General.MsgAll("2) Structures can be upgraded using a hotkey.  No need to cancel production first!", duration);
+            General.MsgAll("3) Added an unholy aura item.  Orb of Lightning now has global range!", duration);
+            General.MsgAll("4) Added one legendary unit, one legendary special, and three new units.  More to come!", duration);
+            General.MsgAll("5) Ultimate builders always roll 1 legendary unit, 1 legendary special, and 2 specials.", duration);
+            General.MsgAll(" ");
+            General.MsgAll(" ");
         }
 
         public void TimeElapsedOne()
@@ -194,7 +206,7 @@ namespace War3Map.Template.Source
                 DestroyTimerDialog(ModeSelectionTimerDialog);
                 DestroyTimer(ModeSelectionTimer);
                 Modes.Active = false;
-                Modes.CreateFloatingText();
+                //Modes.CreateFloatingText();
                 Round.Instance.StartNextRound();
             }
         }

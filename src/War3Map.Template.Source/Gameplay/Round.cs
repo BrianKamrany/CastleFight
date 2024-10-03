@@ -822,6 +822,9 @@ namespace War3Map.Template.Source
             }
             structures = new Structures();
 
+            General.MsgAll(" ");
+            General.MsgAll(Modes.enteredModes);
+            General.MsgAll(" ");
             General.MsgAll("May the battle begin!");
             BattleActive = true;
 
@@ -1007,13 +1010,13 @@ namespace War3Map.Template.Source
 
         public void UpdateIncomeText()
         {
-            if (IncomeTexttag == null)
+            /*if (IncomeTexttag == null)
             {
                 IncomeTexttag = CreateTextTag();
                 SetTextTagPermanent(IncomeTexttag, true);
                 SetTextTagPos(IncomeTexttag, 220f, 1900f, 0f);
                 SetTextTagVisibility(IncomeTexttag, true);
-            }
+            }*/
             int playersWest = 0;
             int playersEast = 0;
             int avgWest = 0;
@@ -1036,7 +1039,7 @@ namespace War3Map.Template.Source
                 }
             }
             CustomMultiboard.updateIncomeDisplay(avgWest, avgEast);
-            if (playersWest > 0)
+            /*if (playersWest > 0)
             {
                 avgWest /= playersWest;
             }
@@ -1045,7 +1048,7 @@ namespace War3Map.Template.Source
                 avgEast /= playersEast;
             }
             string s = "Avg. inc. West: |cffffcc00" + avgWest + "|r   East: |cffffcc00" + avgEast + "|r|nr%";
-            SetTextTagText(IncomeTexttag, s, 0.0276f);
+            SetTextTagText(IncomeTexttag, s, 0.0276f);*/
 
         }
 
