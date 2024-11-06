@@ -280,7 +280,7 @@ namespace War3Map.Template.Source
                     General.Debug("NumActivePlayers " + PlayerInfo.NumActivePlayers, 10f);
                     General.Debug("NumInvolvedPlayers " + PlayerInfo.NumInvolvedPlayers, 10f);*/
 
-                    string blzId = "u007";
+                    string blzId = "e00I";
                     for (int i = 0; i < 1; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
@@ -302,8 +302,8 @@ namespace War3Map.Template.Source
                         //unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3250, 450, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }*/
-                    string blzId2 = "u002";
-                    for (int i = 0; i < 6; i++)
+                    string blzId2 = "n001";
+                    for (int i = 0; i < 4; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
                         int unitBlzId = FourCC(blzId2);
@@ -322,7 +322,6 @@ namespace War3Map.Template.Source
                      }*/
                     //SetPlayerColorBJ(PlayerInfo.Players[0].BlzPlayer, PLAYER_COLOR_LIGHT_GRAY, true);
                 }
-
                 else if (s.StartsWith("y"))
                 {
                     CreateFogModifierRect(PlayerInfo.Players[0].BlzPlayer, FOG_OF_WAR_VISIBLE, General.WholeMapRect, true, true);

@@ -333,6 +333,8 @@ namespace War3Map.Template.Source
                 DestroyFogModifier(RoundEndVisibility[i]);
             }
             RoundEndVisibility.Clear();
+
+            MapInit.turnToDay();
         }
 
         public void StartNextRound()
@@ -356,6 +358,7 @@ namespace War3Map.Template.Source
                 SetPlayerName(PlayerInfo.Players[5].BlzPlayer, PlayerInfo.Players[3].Name);
             }
             CleanUpLastRound(); //Call again because trained units can survive due to race condition or something.  Note: it's golden shrine of justice
+            
             BattleEnded = false;
             UnitLifetimeHandler.RegisterUnitsEnabled = false;
             BuildersBanned = 0;

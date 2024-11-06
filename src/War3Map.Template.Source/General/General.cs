@@ -8,20 +8,10 @@ using static War3Api.Blizzard;
 
 namespace War3Map.Template.Source
 {
-    class Colors
-    {
-        public static readonly string RadioMsg = "|cff3C9FC9";
-        public static readonly string Doom = "|cffFC7500";
-        public static readonly string Yellow = "|cffFCCA00";
-        public static readonly string Green = "|cff87FC00";
-        public static readonly string Red = "|cffFC0032";
-        public static readonly string Teal = "|cff00FCEC";
-    }
-
     class General
     {
-        public static bool DebugMode = false;
-        //public static bool DebugMode = true;
+        //public static bool DebugMode = false;
+        public static bool DebugMode = true;
 
         public static readonly float CliffHeight = 128f;
         public static readonly float PI = (float)System.Math.PI;
@@ -245,5 +235,15 @@ namespace War3Map.Template.Source
             }
             return values;
         }
+    }
+
+    class Colors
+    {
+        public static readonly string RadioMsg = "|cff3C9FC9";
+        public static readonly string Doom = "|cffFC7500";
+        public static readonly string Yellow = "|cffFCCA00";
+        public static readonly string Green = "|cff87FC00";
+        public static readonly string Red = "|cffFC0032";
+        public static readonly string Teal = "|cff00FCEC";
     }
 }

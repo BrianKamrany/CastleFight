@@ -93,11 +93,11 @@ namespace War3Map.Template.Source
             }
             else if (id == ID.AvengingSpirit1)
             {
-                SetUnitLifeBJ(uKiller, GetUnitStateSwap(UNIT_STATE_LIFE, uKiller) * 1.14f);
+                SetUnitLifeBJ(uKiller, GetUnitStateSwap(UNIT_STATE_MAX_LIFE, uKiller) * 1.14f);
             }
             else if (id == ID.avatarofVengeance)
             {
-                SetUnitLifeBJ(uKiller, GetUnitStateSwap(UNIT_STATE_LIFE, uKiller) * 1.2f);
+                SetUnitLifeBJ(uKiller, GetUnitStateSwap(UNIT_STATE_MAX_LIFE, uKiller) * 1.2f);
             }
             else if (id == ID2.Vampire)
             {
@@ -1478,6 +1478,7 @@ namespace War3Map.Template.Source
             }
             else if (id == ID.StarfallObelisk)
             {
+                MapInit.turnToNight();
                 player p = GetOwningPlayer(u);
                 unit uTarget = Buff.FindTargetUnit(0, relativeTo: p, groundOnly: true, allowDoubleBuff: true, allied: false);
                 if (uTarget == null)

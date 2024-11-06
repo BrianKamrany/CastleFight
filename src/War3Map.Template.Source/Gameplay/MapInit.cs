@@ -116,8 +116,7 @@ namespace War3Map.Template.Source
             SetGameSpeed(MAP_SPEED_FASTEST);
             EnableMinimapFilterButtons(true, true);
             SetCreepCampFilterState(false);
-            SetTimeOfDay(12);
-            SuspendTimeOfDay(true);
+            turnToDay();
             InitDone = true;
             for (int i = 0; i < PlayerInfo.NumPlayers; i++)
             {
@@ -209,6 +208,18 @@ namespace War3Map.Template.Source
                 //Modes.CreateFloatingText();
                 Round.Instance.StartNextRound();
             }
+        }
+
+        public static void turnToNight()
+        {
+            SetTimeOfDay(0);
+            SuspendTimeOfDay(true);
+        }
+
+        public static void turnToDay()
+        {
+            SetTimeOfDay(12.1f);
+            SuspendTimeOfDay(true);
         }
     }
 }

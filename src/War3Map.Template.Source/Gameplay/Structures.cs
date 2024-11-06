@@ -545,6 +545,10 @@ namespace War3Map.Template.Source
                     UnitApplyTimedLife(AllTrainedUnits[i], ID2.BuffTimedLife, 99f);
                 }
             }
+            else if (id == ID4.amazon)
+            {
+                MapInit.turnToNight();
+            }
             else
             {
                 for (int i = AllTrainedUnits.Count - 1; i >= 0; i--)
