@@ -1871,14 +1871,29 @@ namespace War3Map.Template.Source
                     if (ID2.ItemToCost.TryGetValue(itemID, out cost))
                     {
                         player p = GetOwningPlayer(u);
-                        int availableGold = GetPlayerState(p, PLAYER_STATE_RESOURCE_GOLD);
-                        if (availableGold >= cost)
+                        if (itemID == FourCC("I00I"))
                         {
-                            unit shop = GetPlayerId(p) < 3 ? Round.Instance.CastleWest : Round.Instance.CastleEast;
-                            player prevShopOwner = GetOwningPlayer(shop);
-                            SetUnitOwner(shop, p, false);
-                            IssueImmediateOrderById(shop, itemID);
-                            SetUnitOwner(shop, prevShopOwner, false);
+                            int availableLumber = GetPlayerState(p, PLAYER_STATE_RESOURCE_LUMBER);
+                            if (availableLumber >= cost)
+                            {
+                                unit shop = GetPlayerId(p) < 3 ? Round.Instance.CastleWest : Round.Instance.CastleEast;
+                                player prevShopOwner = GetOwningPlayer(shop);
+                                SetUnitOwner(shop, p, false);
+                                IssueImmediateOrderById(shop, itemID);
+                                SetUnitOwner(shop, prevShopOwner, false);
+                            }
+
+                        } else
+                        {
+                            int availableGold = GetPlayerState(p, PLAYER_STATE_RESOURCE_GOLD);
+                            if (availableGold >= cost)
+                            {
+                                unit shop = GetPlayerId(p) < 3 ? Round.Instance.CastleWest : Round.Instance.CastleEast;
+                                player prevShopOwner = GetOwningPlayer(shop);
+                                SetUnitOwner(shop, p, false);
+                                IssueImmediateOrderById(shop, itemID);
+                                SetUnitOwner(shop, prevShopOwner, false);
+                            }
                         }
                     }
                 }

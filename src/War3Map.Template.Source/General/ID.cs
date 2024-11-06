@@ -558,6 +558,7 @@ namespace War3Map.Template.Source
             { FourCC("IBA3"), FourCC("I003") },//Drum
             { FourCC("IBA7"), FourCC("I001") }, //Staff
             { FourCC("IBA9"), FourCC("I00E") }, //Unholy Artifact
+            { FourCC("A0IU"), FourCC("I00I") }, //Gold
         };
         static public readonly Dictionary<int, int> AbilityBuyToMerc = new Dictionary<int, int>()
         {
@@ -575,6 +576,7 @@ namespace War3Map.Template.Source
             { FourCC("I003"), 650 },//Drum
             { FourCC("I001"), 150 }, //Staff
             { FourCC("I00E"), 650 }, //Unholy Artifact
+            { FourCC("I00I"), 1000 }, //Gold
         };
         static public readonly Dictionary<int, int> MercToCost = new Dictionary<int, int>()
         {
@@ -808,6 +810,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilitySilverGladeFirstStage = FourCC("A0IR");
         static public readonly int AbilityCityofDecay = FourCC("A0IS"); // old A01T
         static public readonly int amazon = FourCC("e004");
+        static public readonly int ItemGold = FourCC("I00I");
     }
 
     static class LightningCode

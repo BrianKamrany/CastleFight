@@ -67,6 +67,13 @@ namespace War3Map.Template.Source
                 }, 30f);
                 RemoveItem(it);
             }
+            else if (itemID == ID4.ItemGold)
+            {
+                unit u = GetManipulatingUnit();
+                player p = GetOwningPlayer(u);
+                AdjustPlayerStateBJ(200, p, PLAYER_STATE_RESOURCE_GOLD);
+                RemoveItem(it);
+            }
             else if (itemID == ID2.ItemLightningOrb)
             {
                 if (ID2.itemLightningOrbAcquired.Contains(it))
