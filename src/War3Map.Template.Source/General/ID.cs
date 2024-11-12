@@ -74,7 +74,7 @@ namespace War3Map.Template.Source
         static public readonly int AbilityWarlockBrillianceAura = FourCC("A00F");
         static public readonly int AbilityWarlockParasite = FourCC("A00K");
         static public readonly int AbilityGjallarhornBloodlust = FourCC("A016");
-        static public readonly int lordBuriza = FourCC("n02O");
+        static public readonly int lordBurizaHarpoonist = FourCC("n02O");
         static public readonly int TrollTrapper = FourCC("n01O");
         static public readonly int TrollTrapperUlti = FourCC("n02G");
         static public readonly int AbilityEnsnare = FourCC("A06H");

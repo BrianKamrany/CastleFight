@@ -410,7 +410,7 @@ namespace War3Map.Template.Source
                     Instance.ArtilleriesEast.Add(u.BlzUnit);
                 }
             }
-            else if (id == ID.lordBuriza)
+            else if (id == ID.lordBurizaHarpoonist)
             {
                 float x = GetUnitX(u.BlzUnit);
                 float y = GetUnitY(u.BlzUnit);
@@ -902,7 +902,7 @@ namespace War3Map.Template.Source
                 DestroyEffect(e1);
                 Buff.CastOnTargetsInArea(x, y, GjallarhornAoe, ID.AbilityGjallarhornBloodlust, asPlayer: p);
             }
-            else if (id == ID.lordBuriza)
+            else if (id == ID.lordBurizaHarpoonist)
             {
                 unit uTarget = GetSpellTargetUnit();
                 if (uTarget == null)
@@ -918,16 +918,19 @@ namespace War3Map.Template.Source
                 float hp = GetUnitStateSwap(UNIT_STATE_LIFE, uTarget);
                 bool injured = (maxHp == 0) ? true : (hp / maxHp) < 0.8;
                 bool legendary = GetUnitAbilityLevel(uTarget, ID.LegendaryAbility) > 0;
-                bool mercenary = uTargetType == ID.lordBuriza;
+                bool mercenary = uTargetType == ID.lordBurizaHarpoonist;
                 bool ignoreUnit = assassin || heavyArmor || injured || legendary || mercenary || uTargetType == ID2.Magnataur;
 
-                Explosion.SpawnWithDamageType(u, 200, ATTACK_TYPE_SIEGE, x, y, 100, effectModel1: Models.CannonTower);
+                /*General.InvokeDelayed(() =>
+                {
+                    Explosion.SpawnWithDamageType(u, 200, ATTACK_TYPE_SIEGE, x, y, 100);
+                }, 3f);*/
                 
-                if (!ignoreUnit)
+                /*if (!ignoreUnit)
                 {
                     player p = GetOwningPlayer(u);
                     Buff.CastOnTarget(uTarget, ID.AbilityEnsnareLordBuriza, missileOriginUnit: u, asPlayer: p);
-                }
+                }*/
                 General.InvokeDelayed(() =>
                 {
                     if (!ignoreUnit)
@@ -936,8 +939,10 @@ namespace War3Map.Template.Source
                         float targetY = GetUnitY(u) - 100;
                         SetUnitX(uTarget, targetX);
                         SetUnitY(uTarget, targetY);
+                        player p = GetOwningPlayer(u);
+                        Buff.CastOnTarget(uTarget, ID.AbilityEnsnareLordBuriza, missileOriginUnit: u, asPlayer: p);
                     }
-                }, 0.1f);
+                }, 0.25f);
             }
             else if (id == ID.TrollTrapper)
             {

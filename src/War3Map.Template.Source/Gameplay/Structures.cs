@@ -379,7 +379,7 @@ namespace War3Map.Template.Source
             unit unit = GetSoldUnit();
             int unitId = GetUnitTypeId(unit);
 
-            if (unitId == ID.lordBuriza)
+            if (unitId == ID.lordBurizaHarpoonist)
             {
                 UnitInfo.registerNewAdhocUnit(unit);
 

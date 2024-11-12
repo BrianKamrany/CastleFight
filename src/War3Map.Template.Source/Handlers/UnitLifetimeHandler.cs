@@ -70,7 +70,7 @@ namespace War3Map.Template.Source
                     int taxedBounty = Round.CalculateReverseBountyTax(bounty);
                     int adjustment = -1 * (bounty - taxedBounty);
                     player blzp = GetOwningPlayer(uKiller);
-                    if (GetUnitTypeId(u) != ID.lordBuriza && adjustment != 0)
+                    if (GetUnitTypeId(u) != ID.lordBurizaHarpoonist && adjustment != 0)
                     {
                         //General.MsgAll("Unit has died: " + bounty + " : " + adjustment);
                         AdjustPlayerStateBJ(adjustment, blzp, PLAYER_STATE_RESOURCE_GOLD);
