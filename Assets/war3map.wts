@@ -1872,21 +1872,9 @@ Upgrade to Greater Demon Cage [|cffffcc00R|r]
 }
 
 STRING 379
-// Units: h027 (Emerald Dragon Roost), Hotkey (Hotkey)
+// Units: h027 (Emerald Drake Roost), Hotkey (Hotkey)
 {
 A
-}
-
-STRING 380
-// Units: h027 (Emerald Dragon Roost), Name (Name)
-{
-Emerald Dragon Roost
-}
-
-STRING 381
-// Units: h027 (Emerald Dragon Roost), Tip (Tooltip - Basic)
-{
-Build Emerald Dragon Roost [|cffffcc00A|r]
 }
 
 STRING 383
@@ -2250,19 +2238,19 @@ Q
 }
 
 STRING 458
-// Units: h02Z (Elemental Of Fire), Hotkey (Hotkey)
+// Units: h02Z (Elemental of Fire), Hotkey (Hotkey)
 {
 Q
 }
 
 STRING 459
-// Units: h02Z (Elemental Of Fire), Name (Name)
+// Abilities: A0ED (Elemental Of Fire), Name (Name)
 {
 Elemental Of Fire
 }
 
 STRING 460
-// Units: h02Z (Elemental Of Fire), Tip (Tooltip - Basic)
+// Units: h02Z (Elemental of Fire), Tip (Tooltip - Basic)
 {
 Trains Fire Elemental
 }
@@ -2595,12 +2583,6 @@ STRING 529
 // Units: h03I (Azure Nest), Tip (Tooltip - Basic)
 {
 Build Azure Nest [|cffffcc00A|r]
-}
-
-STRING 530
-// Units: h03I (Azure Nest), Ubertip (Tooltip - Extended)
-{
-|cffFFFF80Trains: |cffFFFF00Azure Drake|n|n|cffFFAC00Azure Drake:|r|n|cffFFFF80Attack:|r Chaos (|cffFFFF00250|r rng,|cffFFFF00 33|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00650|r|n|cffFFFF80Abilities:|r|n-Flying|n-Splash Damage|n-Chilling Attack
 }
 
 STRING 531
@@ -3558,7 +3540,7 @@ Upgrade to Graveyard [|cffffcc00R|r]
 }
 
 STRING 736
-// Units: h05E (Trapper's Hut), Hotkey (Hotkey)
+// Units: h05F (Lernaean Fountain), Hotkey (Hotkey)
 {
 R
 }
@@ -3576,7 +3558,7 @@ Upgrade to High Citadel of Necromancy [|cffffcc00R|r]
 }
 
 STRING 740
-// Units: h05F (Lernaean Fountain), Hotkey (Hotkey)
+// Units: h05R (Red Shield Generator), Hotkey (Hotkey)
 {
 R
 }
@@ -3672,7 +3654,7 @@ Upgrade to Gunner's Hall [|cffffcc00E|r]
 }
 
 STRING 760
-// Units: h05R (Red Shield Generator), Hotkey (Hotkey)
+// Units: h05T (Gun Smith), Hotkey (Hotkey)
 {
 R
 }
@@ -3683,14 +3665,8 @@ STRING 761
 Trapper's Hut
 }
 
-STRING 762
-// Units: h05E (Trapper's Hut), Tip (Tooltip - Basic)
-{
-Upgrade to Trapper's Hut [|cffffcc00R|r]
-}
-
 STRING 764
-// Units: h05T (Gun Smith), Hotkey (Hotkey)
+// Units: h06D (Forest Trapper's Hole), Hotkey (Hotkey)
 {
 R
 }
@@ -3804,7 +3780,7 @@ Build Energy Tower [|cffffcc00Y|r]
 }
 
 STRING 789
-// Units: h05M (Demolition Lab), Hotkey (Hotkey)
+// Units: h05E (Trapper's Hut), Hotkey (Hotkey)
 {
 E
 }
@@ -3852,7 +3828,7 @@ FireOrb
 }
 
 STRING 797
-// Units: h06D (Forest Trapper's Hole), Hotkey (Hotkey)
+// Units: h06H (Skull Shrine2), Hotkey (Hotkey)
 {
 R
 }
@@ -3876,7 +3852,7 @@ LightningOrb
 }
 
 STRING 802
-// Units: h06H (Skull Shrine2), Hotkey (Hotkey)
+// Units: h06I (Spell Stealer's Place), Hotkey (Hotkey)
 {
 R
 }
@@ -4098,7 +4074,7 @@ SodDummy
 }
 
 STRING 848
-// Units: h06I (Spell Stealer's Place), Hotkey (Hotkey)
+// Units: h06L (Modern Igloo), Hotkey (Hotkey)
 {
 R
 }
@@ -4170,7 +4146,7 @@ Book of Conjuration 2
 }
 
 STRING 861
-// Units: h06L (Modern Igloo), Hotkey (Hotkey)
+// Units: h06O (Serenity), Hotkey (Hotkey)
 {
 R
 }
@@ -4188,7 +4164,7 @@ Upgrade to Skull Shrine [|cffffcc00R|r]
 }
 
 STRING 865
-// Units: h06O (Serenity), Hotkey (Hotkey)
+// Units: h06Y (Dragonhawk Portal), Hotkey (Hotkey)
 {
 R
 }
@@ -4224,7 +4200,7 @@ pwned!
 }
 
 STRING 875
-// Units: h06Y (Dragonhawk Portal), Hotkey (Hotkey)
+// Units: h06Z (Protection Center), Hotkey (Hotkey)
 {
 R
 }
@@ -4254,7 +4230,7 @@ ClapDummy
 }
 
 STRING 881
-// Units: h06Z (Protection Center), Hotkey (Hotkey)
+// Units: h071 (Enigma), Hotkey (Hotkey)
 {
 R
 }
@@ -4398,7 +4374,7 @@ Nuke Start Dummy
 }
 
 STRING 911
-// Units: h071 (Enigma), Hotkey (Hotkey)
+// Units: h072 (Holy Altar), Hotkey (Hotkey)
 {
 R
 }
@@ -4416,7 +4392,7 @@ Build Dragonhawk Portal [|cffffcc00R|r]
 }
 
 STRING 915
-// Units: h072 (Holy Altar), Hotkey (Hotkey)
+// Units: h07D (Moon Altar), Hotkey (Hotkey)
 {
 R
 }
@@ -4470,7 +4446,7 @@ Enigma
 }
 
 STRING 927
-// Units: h07D (Moon Altar), Hotkey (Hotkey)
+// Units: h07L (Guild of Shadows), Hotkey (Hotkey)
 {
 R
 }
@@ -4596,7 +4572,7 @@ A strong High-elven Wizard that uses strong magic to heal friends and disable fo
 }
 
 STRING 952
-// Units: h07L (Guild of Shadows), Hotkey (Hotkey)
+// Units: h07N (Scorched Mansion), Hotkey (Hotkey)
 {
 R
 }
@@ -4614,7 +4590,7 @@ Upgrade to Moon Altar [|cffffcc00R|r]
 }
 
 STRING 956
-// Abilities: Ahrp (Repair), Hotkey (Hotkey - Normal)
+// Items: I004 (Cheese), Hotkey (Hotkey)
 {
 F
 }
@@ -4656,7 +4632,7 @@ Build Starfall Obelisk [|cffffcc00X|r]
 }
 
 STRING 964
-// Units: h07N (Scorched Mansion), Hotkey (Hotkey)
+// Units: h07O (Pillaged Hut), Hotkey (Hotkey)
 {
 R
 }
@@ -4674,7 +4650,7 @@ Upgrade to Guild of Shadows [|cffffcc00R|r]
 }
 
 STRING 968
-// Units: h07M (House of Shadows), Hotkey (Hotkey)
+// Units: h05M (Demolition Lab), Hotkey (Hotkey)
 {
 E
 }
@@ -4692,7 +4668,7 @@ Build House of Shadows [|cffffcc00E|r]
 }
 
 STRING 972
-// Units: h07O (Pillaged Hut), Hotkey (Hotkey)
+// Units: h08Y (Master Archery Range), Hotkey (Hotkey)
 {
 R
 }
@@ -4710,7 +4686,7 @@ Upgrade to Scorched Mansion [|cffffcc00R|r]
 }
 
 STRING 976
-// Units: h08Y (Master Archery Range), Hotkey (Hotkey)
+// Units: h092 (Spellbreaker Kodo Farm), Hotkey (Hotkey)
 {
 R
 }
@@ -4725,12 +4701,6 @@ STRING 978
 // Units: h07O (Pillaged Hut), Tip (Tooltip - Basic)
 {
 Build Pillaged Hut [|cffffcc00R|r]
-}
-
-STRING 979
-// Units: h07O (Pillaged Hut), Ubertip (Tooltip - Extended)
-{
-|cffFFFF80Trains: |cffFFFF00Avenging Spirit|n|cffFFFF80Upgrades: |cffFFFF001|n|n|cffFFAC00Avenging Spirit:|r|n|cffFFFF80Attack:|r Magic (|cffFFFF00melee|r,|cffFFFF00 37|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00425|r|n|cffFFFF80Abilities:|r|n-Corrosive Attack (|cffFFFF00-4 armor|r)|n-Spell Reduction|n-Evade (|cffFFFF0030%|r)|n-Heal on Kill (|cffFFFF0014%|r)
 }
 
 STRING 980
@@ -4956,7 +4926,7 @@ STRING 1016
 }
 
 STRING 1017
-// Units: h092 (Spellbreaker Kodo Farm), Hotkey (Hotkey)
+// Units: h097 (Precious Golem Factory), Hotkey (Hotkey)
 {
 R
 }
@@ -4980,7 +4950,7 @@ Elf Build2
 }
 
 STRING 1024
-// Units: h097 (Precious Golem Factory), Hotkey (Hotkey)
+// Units: h09J (Mine Layer Factory), Hotkey (Hotkey)
 {
 R
 }
@@ -5016,7 +4986,7 @@ Golem Factory: Gold
 }
 
 STRING 1031
-// Units: h09J (Mine Layer Factory), Hotkey (Hotkey)
+// Units: h09L (Bomber Factory), Hotkey (Hotkey)
 {
 R
 }
@@ -5124,7 +5094,7 @@ Tank Factory: Runes2
 }
 
 STRING 1053
-// Units: h09L (Bomber Factory), Hotkey (Hotkey)
+// Units: h09P (Arsenal), Hotkey (Hotkey)
 {
 R
 }
@@ -5136,7 +5106,7 @@ Rocket Tank Factory
 }
 
 STRING 1057
-// Units: h09I (Assault Tank Factory), Hotkey (Hotkey)
+// Units: h07M (House of Shadows), Hotkey (Hotkey)
 {
 E
 }
@@ -5154,7 +5124,7 @@ Upgrade to Assault Tank Factory [|cffffcc00E|r]
 }
 
 STRING 1061
-// Units: h09P (Arsenal), Hotkey (Hotkey)
+// Units: h09Y (Corrupted Ancient of Annihilation), Hotkey (Hotkey)
 {
 R
 }
@@ -5178,7 +5148,7 @@ Aircraft: Fence
 }
 
 STRING 1066
-// Units: h09Y (Corrupted Ancient of Annihilation), Hotkey (Hotkey)
+// Units: h0A1 (Marksmen's Encampment), Hotkey (Hotkey)
 {
 R
 }
@@ -5214,7 +5184,7 @@ Arsenal: Trash2
 }
 
 STRING 1073
-// Units: h0A1 (Marksmen's Encampment), Hotkey (Hotkey)
+// Units: h079 (Bastion of Hell), Hotkey (Hotkey)
 {
 R
 }
@@ -5298,7 +5268,7 @@ STRING 1088
 }
 
 STRING 1089
-// Items: I001 (Neptun's Trident), Hotkey (Hotkey)
+// Units: h07A (Universal Cube), Hotkey (Hotkey)
 {
 R
 }
@@ -5328,7 +5298,7 @@ Human BUild
 }
 
 STRING 1095
-// Abilities: A0GU (Sacrifice), Hotkey (Hotkey - Normal)
+// Units: h07E (Lightforge), Hotkey (Hotkey)
 {
 R
 }
@@ -6671,20 +6641,8 @@ STRING 1386
 Q
 }
 
-STRING 1387
-// Units: n02A (Emerald Dragon ), Name (Name)
-{
-Emerald Dragon 
-}
-
-STRING 1388
-// Units: n02A (Emerald Dragon ), Tip (Tooltip - Basic)
-{
-Trains Emerald Dragon
-}
-
 STRING 1390
-// Units: n02A (Emerald Dragon ), Hotkey (Hotkey)
+// Units: n02A (Emerald Drake), Hotkey (Hotkey)
 {
 Q
 }
@@ -7380,25 +7338,25 @@ Trains Flamegunner Sergeant
 }
 
 STRING 1542
-// Items: I000 (Gold), Description (Description)
+// Items: I000 (Gold (Other)), Description (Description)
 {
 Gold
 }
 
 STRING 1543
-// Items: I000 (Gold), Name (Name)
+// Items: I000 (Gold (Other)), Tip (Tooltip - Basic)
 {
 Gold
 }
 
 STRING 1544
-// Items: I000 (Gold), Tip (Tooltip - Basic)
+// Items: I000 (Gold (Other)), Ubertip (Tooltip - Extended)
 {
 Gold
 }
 
 STRING 1545
-// Items: I000 (Gold), Ubertip (Tooltip - Extended)
+// Items: I00I (Gold), Name (Name)
 {
 Gold
 }
@@ -7410,7 +7368,7 @@ Launches one magic projectile per second at a random nearby enemy. Projectiles d
 }
 
 STRING 1547
-// Abilities: A0HG (Range Check 700), Hotkey (Hotkey - Normal)
+// Items: I006 (Thundergod's Embrace), Hotkey (Hotkey)
 {
 R
 }
@@ -7422,7 +7380,7 @@ Blast Staff
 }
 
 STRING 1550
-// Items: I001 (Neptun's Trident), Ubertip (Tooltip - Extended)
+// Abilities: IBA7 (Channel), Ubertip (Tooltip - Normal - Extended)
 {
 Launches one magic projectile per second at a random nearby enemy. Projectiles deal 60 spell damage.
 }
@@ -7464,7 +7422,7 @@ Allowing you to build one more legendary structure.
 }
 
 STRING 1561
-// Items: I004 (Cheese), Hotkey (Hotkey)
+// Items: I00A (Rise's Cloudy Saxophone), Hotkey (Hotkey)
 {
 S
 }
@@ -7473,12 +7431,6 @@ STRING 1562
 // Items: I004 (Cheese), Name (Name)
 {
 Cheese
-}
-
-STRING 1563
-// Items: I004 (Cheese), Tip (Tooltip - Basic)
-{
-Buy Cheese [|cffffcc00S|r]
 }
 
 STRING 1564
@@ -7494,7 +7446,7 @@ When used, the scroll heals 400 hitpoints, 200 mana and gives 8 bonus armor for 
 }
 
 STRING 1566
-// Items: I005 (Invigorating Scroll of Stone), Hotkey (Hotkey)
+// Units: h09I (Assault Tank Factory), Hotkey (Hotkey)
 {
 E
 }
@@ -7518,7 +7470,7 @@ Allows your worker to fire a chainlightning at target enemy unit once every minu
 }
 
 STRING 1571
-// Items: I006 (Thundergod's Embrace), Hotkey (Hotkey)
+// Items: I00E (Skurje's Diabolical Horn), Hotkey (Hotkey)
 {
 D
 }
@@ -7599,12 +7551,6 @@ STRING 1587
 // Items: I009 (Rune of Repair), Name (Name)
 {
 Rune of Repair
-}
-
-STRING 1588
-// Items: I009 (Rune of Repair), Tip (Tooltip - Basic)
-{
-Buy Rune of Repair [|cffffcc00Q|r]
 }
 
 STRING 1589
@@ -7836,13 +7782,13 @@ Incinerate
 }
 
 STRING 1632
-// Abilities: Ahrp (Repair), Unhotkey (Hotkey - Turn Off)
+// Abilities: Ahrp (Repair), Hotkey (Hotkey - Normal)
 {
 F
 }
 
 STRING 1633
-// Abilities: A00A (Repair), Hotkey (Hotkey - Normal)
+// Abilities: Ahrp (Repair), Unhotkey (Hotkey - Turn Off)
 {
 F
 }
@@ -7890,7 +7836,7 @@ Kills all enemies in the target area and reveals stealthed enemies in a larger a
 }
 
 STRING 1644
-// Abilities: A00A (Repair), Unhotkey (Hotkey - Turn Off)
+// Abilities: A00A (Repair), Hotkey (Hotkey - Normal)
 {
 F
 }
@@ -7908,7 +7854,7 @@ Repairs buildings.
 }
 
 STRING 1647
-// Abilities: A071 (Repair), Hotkey (Hotkey - Normal)
+// Abilities: A00A (Repair), Unhotkey (Hotkey - Turn Off)
 {
 F
 }
@@ -8517,7 +8463,7 @@ Leg-anti-hex
 }
 
 STRING 1760
-// Abilities: A071 (Repair), Unhotkey (Hotkey - Turn Off)
+// Abilities: A071 (Repair), Hotkey (Hotkey - Normal)
 {
 F
 }
@@ -8535,7 +8481,7 @@ Repairs buildings.
 }
 
 STRING 1763
-// Abilities: A08G (Repair), Hotkey (Hotkey - Normal)
+// Abilities: A071 (Repair), Unhotkey (Hotkey - Turn Off)
 {
 F
 }
@@ -8679,7 +8625,7 @@ Blesses a friendly random unit with the resistance of the wilderness, giving it 
 }
 
 STRING 1789
-// Abilities: A08G (Repair), Unhotkey (Hotkey - Turn Off)
+// Abilities: A08G (Repair), Hotkey (Hotkey - Normal)
 {
 F
 }
@@ -8697,7 +8643,7 @@ Repairs buildings.
 }
 
 STRING 1792
-// Abilities: A09K (MEH: Gobbo Machinist (repair)), Hotkey (Hotkey - Normal)
+// Abilities: A08G (Repair), Unhotkey (Hotkey - Turn Off)
 {
 F
 }
@@ -8799,7 +8745,7 @@ TypeMurloc
 }
 
 STRING 1809
-// Abilities: A09K (MEH: Gobbo Machinist (repair)), Unhotkey (Hotkey - Turn Off)
+// Abilities: A09K (MEH: Gobbo Machinist (repair)), Hotkey (Hotkey - Normal)
 {
 F
 }
@@ -8811,7 +8757,7 @@ MEH: Gobbo Machinist (repair)
 }
 
 STRING 1811
-// Abilities: A0HQ (Range Check 900), Hotkey (Hotkey - Normal)
+// Abilities: A09K (MEH: Gobbo Machinist (repair)), Unhotkey (Hotkey - Turn Off)
 {
 F
 }
@@ -8835,7 +8781,7 @@ Stacking Life Bonus
 }
 
 STRING 1815
-// Abilities: A09N (Parasite), Hotkey (Hotkey - Normal)
+// Items: I00I (Gold), Hotkey (Hotkey)
 {
 C
 }
@@ -8847,7 +8793,7 @@ Energy Shield
 }
 
 STRING 1818
-// Abilities: A09N (Parasite), Unhotkey (Hotkey - Turn Off)
+// Abilities: A09N (Parasite), Hotkey (Hotkey - Normal)
 {
 C
 }
@@ -9141,7 +9087,7 @@ NAT: Banish
 }
 
 STRING 1874
-// Abilities: A0BM (NAT: Banish (dummy)), Hotkey (Hotkey - Normal)
+// Abilities: A09N (Parasite), Unhotkey (Hotkey - Turn Off)
 {
 C
 }
@@ -9165,7 +9111,7 @@ Turns an enemy unit ethereal. Ethereal creatures cannot attack, but they can cas
 }
 
 STRING 1878
-// Abilities: A0BM (NAT: Banish (dummy)), Unhotkey (Hotkey - Turn Off)
+// Abilities: A0BM (NAT: Banish (dummy)), Hotkey (Hotkey - Normal)
 {
 C
 }
@@ -9908,12 +9854,6 @@ STRING 2007
 |n|cffFFFF80Attack:|r Spell (|cffFFFF00400|r rng|r,|cffFFFF00 1|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF009|r)|n|cffFFFF80Hitpoints: |cffFFFF00800|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Lightning Attack|r|nDeals 80 damage up to 5 targets in 600 range|n|n|cff80FF00Lightning Shield|r|nWhenever elemental is attacked by melee unit there is 30% chance on attacker get stunned for 4 seconds
 }
 
-STRING 2008
-// Abilities: A0ED (Elemental Of Fire), Name (Name)
-{
-Elemental Of Fire
-}
-
 STRING 2009
 // Abilities: A0ED (Elemental Of Fire), Tip (Tooltip - Normal)
 {
@@ -10352,12 +10292,6 @@ STRING 2101
 When used, the scroll heals 400 hitpoints, 200 mana and gives 8 bonus armor for 30 seconds to all allied units in a huge area.
 }
 
-STRING 2105
-// Abilities: IBA7 (Channel), Ubertip (Tooltip - Normal - Extended)
-{
-Launches one magic projectile per second at a random nearby enemy. Projectiles deal 60 spell damage.
-}
-
 STRING 2106
 // Abilities: IBA8 (Channel), Tip (Tooltip - Normal)
 {
@@ -10425,7 +10359,7 @@ The presence of a banshee decreases the damage of this unit.
 }
 
 STRING 2117
-// Buffs/Effects: B003 (), Bufftip (Tooltip)
+// Abilities: A05R (Plague), Name (Name)
 {
 Plague
 }
@@ -12264,7 +12198,7 @@ Pan to your Builder
 
 STRING 2510
 {
-|cFFffe600Castle Fight|r
+|cFFffe600Castle Fight X|r
 }
 
 STRING 2511
@@ -12456,7 +12390,7 @@ Sacrifice
 }
 
 STRING 2549
-// Items: I009 (Rune of Repair), Hotkey (Hotkey)
+// Units: n02O (Harpoonist), Hotkey (Hotkey)
 {
 Q
 }
@@ -12480,7 +12414,7 @@ Sacrifice
 }
 
 STRING 2555
-// Abilities: A0EK (Channel), Hotkey (Hotkey - Normal)
+// Units: z004 (Universal Creature), Hotkey (Hotkey)
 {
 Q
 }
@@ -12831,19 +12765,19 @@ W
 }
 
 STRING 2660
-// Abilities: A0GT (Sacrifice), Hotkey (Hotkey - Normal)
+// Items: I009 (Rune of Repair), Hotkey (Hotkey)
 {
 E
 }
 
 STRING 2661
-// Abilities: A0HN (Range Check 700), Hotkey (Hotkey - Normal)
+// Abilities: IBA2 (Channel), Hotkey (Hotkey - Normal)
 {
 R
 }
 
 STRING 2662
-// Abilities: A0GV (Sacrifice), Hotkey (Hotkey - Normal)
+// Abilities: IBA3 (Channel), Hotkey (Hotkey - Normal)
 {
 A
 }
@@ -13161,7 +13095,7 @@ Sacrifice
 }
 
 STRING 2758
-// Abilities: A0H8 (Sacrifice), Hotkey (Hotkey - Normal)
+// Abilities: IBA6 (Channel), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -13533,7 +13467,7 @@ For:|n- Elune's Lantern
 }
 
 STRING 2901
-// Abilities: A0HE (Range Check 800), Hotkey (Hotkey - Normal)
+// Abilities: A0H8 (Sacrifice), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -13557,7 +13491,7 @@ For:|n- Corrupted Protector|n- Turret of Souls
 }
 
 STRING 2905
-// Abilities: A0HF (Range Check 750), Hotkey (Hotkey - Normal)
+// Abilities: A0GV (Sacrifice), Hotkey (Hotkey - Normal)
 {
 A
 }
@@ -13599,7 +13533,7 @@ For:|n- Coral Statue|n- Ancient Protector
 }
 
 STRING 2913
-// Abilities: A0GR (Sacrifice), Hotkey (Hotkey - Normal)
+// Units: n02Q (Light Archer), Hotkey (Hotkey)
 {
 Q
 }
@@ -13647,7 +13581,7 @@ For:|n- Energy Tower|n- Gjallarhorn
 }
 
 STRING 2921
-// Abilities: A0HJ (Range Check 675), Hotkey (Hotkey - Normal)
+// Abilities: IBA8 (Channel), Hotkey (Hotkey - Normal)
 {
 E
 }
@@ -13707,7 +13641,7 @@ Range Check 180
 }
 
 STRING 2931
-// Abilities: A0HH (Range Check 180), Hotkey (Hotkey - Normal)
+// Items: I005 (Invigorating Scroll of Stone), Hotkey (Hotkey)
 {
 Q
 }
@@ -13737,7 +13671,7 @@ Range Check 600
 }
 
 STRING 2936
-// Abilities: A0GS (Sacrifice), Hotkey (Hotkey - Normal)
+// Items: I001 (Neptun's Trident), Hotkey (Hotkey)
 {
 W
 }
@@ -13767,7 +13701,7 @@ Range Check 800
 }
 
 STRING 2941
-// Abilities: A0HL (Range Check 800), Hotkey (Hotkey - Normal)
+// Abilities: A0HE (Range Check 800), Hotkey (Hotkey - Normal)
 {
 S
 }
@@ -13791,7 +13725,7 @@ Range Check 750
 }
 
 STRING 2945
-// Abilities: A0HM (Range Check 750), Hotkey (Hotkey - Normal)
+// Abilities: A0HF (Range Check 750), Hotkey (Hotkey - Normal)
 {
 A
 }
@@ -13893,7 +13827,7 @@ Range Check 675
 }
 
 STRING 2966
-// Abilities: A0HR (Range Check 675), Hotkey (Hotkey - Normal)
+// Abilities: A0GT (Sacrifice), Hotkey (Hotkey - Normal)
 {
 E
 }
@@ -14070,18 +14004,6 @@ STRING 3015
 // Units: h024 (Ancient of Hibernation), Ubertip (Tooltip - Extended)
 {
 |cffFFFF80Trains: |cffFFFF00Ancient Bear |n|n|cffFFAC00Ancient Bear |r|n|cffFFFF80Attack:|r Normal (|cffFFFF00melee|r,|cffFFFF00 57|r dps)|n|cffFFFF80Armor:|r Unarmored (|cffFFFF008|r)|n|cffFFFF80Hitpoints: |cffFFFF001100|r|n|cffFFFF80Abilities:|r|n-Feral Rage (Increased speed and damage taken, 20%)|n-Hibernation (Retreat and heal)|n-Cleave (|cffFFFF0035%|r)|n-Critical Strike (|cffFFFF0030%, 2x|r)|n-Bash (|cffFFFF0030%, 1sec, 65dmg|r)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
-}
-
-STRING 3016
-// Units: h025 (Fountain of Blood), Ubertip (Tooltip - Extended)
-{
-|cffFFFF80Trains: |cffFFFF00Blood Fiend|n|n|cffFFAC00Blood Fiend:|r|n|cffFFFF80Attack:|r Chaos (|cffFFFF00melee|r,|cffFFFF00 45|r dps)|n|cffFFFF80Armor:|r Differs (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00570|r|n|cffFFFF80Abilities:|r|n-Present of Chaos (random ability)
-}
-
-STRING 3017
-// Units: h026 (Greater Demon Cage), Ubertip (Tooltip - Extended)
-{
-|cfff0e68cTrains:|r |cffffff00Quill Demon|r|n|cffffff80Upgrades: |r|cffffff001|r|n|n|cffffac00Quill Demon:|r|n|cffffff80Attack: |rNormal|cffffff80 |r(|cffffff00310|r rng,|cffffff00 57|r dps)|n|cffffff80Armor:|r Light (|cffffff004|r)|nHitpoints: |cffffff00700|r|n|cffffff80Abilities:|r|n-Bouncing Attack (|cffffff002 targets|r)|n-Quill Aura (|cffffff0035%|r)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
 }
 
 STRING 3022
@@ -14342,12 +14264,6 @@ STRING 3087
 |cffFFFF80Trains: |cffFFFF00Suffocated Zombie|n|cffFFFF80Upgrades: |cffFFFF001|n|n|cffFFAC00Suffocated Zombie:|r|n|cffFFFF80Attack:|r Chaos (|cffFFFF00melee|r,|cffFFFF00 27|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00500|r|n|cffFFFF80Abilities:|r|n-Plague Attack (|cffFFFF008 dps|r)|n-Rot (|cffFFFF0012 dps|r)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
 }
 
-STRING 3088
-// Units: h05E (Trapper's Hut), Ubertip (Tooltip - Extended)
-{
-|cffFFFF80Trains: |cffFFFF00Troll Trapper|n|cffFFFF80Upgrades: |cffFFFF001|n|n|cffFFAC00Troll Trapper:|r|n|cffFFFF80Attack:|r Normal (|cffFFFF00325|r rng,|cffFFFF00 38|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00600|r|n|cffFFFF80Abilities:|r|n-Ensnare|n-Berserk (|cffFFFF00+200%|r)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
-}
-
 STRING 3089
 // Units: h05F (Lernaean Fountain), Ubertip (Tooltip - Extended)
 {
@@ -14553,7 +14469,7 @@ Build Eraser (Level 1) [|cffffcc00X|r]
 }
 
 STRING 3147
-// Abilities: A0HK (Range Check 950), Hotkey (Hotkey - Normal)
+// Abilities: IBA1 (Channel), Hotkey (Hotkey - Normal)
 {
 X
 }
@@ -14616,12 +14532,6 @@ STRING 3177
 // Abilities: A07U (Parasite), Ubertip (Tooltip - Normal - Extended)
 {
 Stars fall down from the sky around a random enemy unit damaging all enemies in its area for 9 seconds dealing 50 dps spell damage.|n|n|cffFFFF80Cooldown:|cffFFFF00 30 |rseconds
-}
-
-STRING 3182
-// Units: h027 (Emerald Dragon Roost), Ubertip (Tooltip - Extended)
-{
-|cffFFFF80Trains: |cffFFFF00Emerald Dragon |n|n|cffFFAC00Emerald Dragon |r|n|cffFFFF80Attack:|r Chaos (|cffFFFF00250|r rng|r,|cffFFFF00 46|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00700|r|n|cffFFFF80Abilities:|r|n-Splash
 }
 
 STRING 3184
@@ -14720,12 +14630,6 @@ STRING 3210
 |n|cffFFFF80Spawn Time:|r 34 seconds|n|n|cffFFFF80Attack:|r Pierce (|cffFFFF00500|r rng,|cffFFFF00 84|r dps)|n|cffFFFF80Armor:|r Unarmored (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00525|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Headshot|r|n20% chance on each attack to stun for 0.5 seconds and deal 125 extra damage.|n|n|cff80FF00Evade|r|n25% chance to evade an attack
 }
 
-STRING 3211
-// Units: n027 (Corrupted Annihilator), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffFFFF80Attack:|r Normal (|cffFFFF00melee|r,|cffFFFF00 111|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF006|r)|n|cffFFFF80Hitpoints: |cffFFFF001800|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Cleaving Attack|r|nEach hit deals 40% of the normal damage to all enemies in 225 range in front of this unit|n|n|cff80FF00Critical Strike|r|n15% chance on each attack to deal 2 times the normal damage|n|n|cff80FF00Weakening Attack|r|nThe attacks of this unit decrease damage by 100% for 20 seconds|n|n|cff80FF00Fan of Spikes|r|nImpales ground units in a cone in front of the Annihilator dealing 250 spell damage and stunning them for 3.5 seconds.|n|cff8080FFCooldown: |r15|n|cff8080FFMana cost: |r40
-}
-
 STRING 3212
 // Units: z003 (Flamegunner Sergeant), Ubertip (Tooltip - Extended)
 {
@@ -14792,12 +14696,6 @@ STRING 3225
 |n|cffFFFF80Spawn Time:|r 30 seconds|n|n|cffFFFF80Attack:|r Pierce (|cffFFFF00450|r rng,|cffFFFF00 46|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF003|r)|n|cffFFFF80Hitpoints: |cffFFFF00650|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Flying|r|nThis unit is flying|n|n|cff80FF00Solar Strike|r|nStrikes up to 4 non mechanical air units in a 400 AoE with sunlight, dealing 80 damage and stunning for 4 seconds|n|cff8080FFCooldown: |r14|n|cff8080FFMana cost: |r50
 }
 
-STRING 3227
-// Units: n02G (Forest Troll Trapper), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffFFFF80Attack:|r Normal (|cffFFFF00525|r rng,|cffFFFF00 100|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF0010|r)|n|cffFFFF80Hitpoints: |cffFFFF001600|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Critical Strike|r|n15% chance on each attack to deal 2 times the normal damage|n|n|cff80FF00Troll Regeneration |r|nThis unit has 5 hit points per second regeneration rate.|n|n|cff80FF00Mass Ensnare|r|nEnsnares up to 10 enemy air units in a small area, binding them to the ground so that they can be attacked by melee units. Lasts 16 seconds|n|cff8080FFCooldown: |r8|n|n|cff80FF00Berserk|r|nWhenever this unit kills an enemy it goes into a rampage, gaining 200% attack speed, 25% movement speed, but also takes 10% more damage. Rampage lasts 6 seconds
-}
-
 STRING 3228
 // Units: o002 (Grunt), Ubertip (Tooltip - Extended)
 {
@@ -14858,12 +14756,6 @@ STRING 3241
 |n|cffFFFF80Spawn Time:|r 25 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00400|r rng|r,|cffFFFF00 37|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF001|r)|n|cffFFFF80Hitpoints: |cffFFFF00450|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Rejuvenation|r|nHeals 200 hp over 10 seconds|n|cff8080FFCooldown: |r16|n|cff8080FFMana cost: |r50
 }
 
-STRING 3243
-// Units: z000 (Quill Demon), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 32 seconds|n|n|cffFFFF80Attack:|r Normal (|cffFFFF00310|r rng,|cffFFFF00 57|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00700|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Bouncing Attack|r|nThis unit's attacks can hit up to 2 enemies, dealing 50% less damage on each bounce|n|n|cff80FF00Quill Aura|r|nAll friendly units in 500 range gain a damage shield that reflects 20% melee damage
-}
-
 STRING 3244
 // Units: z002 (Flamegunner), Ubertip (Tooltip - Extended)
 {
@@ -14886,12 +14778,6 @@ STRING 3247
 // Units: n005 (Warlock), Ubertip (Tooltip - Extended)
 {
 |n|cffFFFF80Spawn Time:|r 30 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00160|r rng,|cffFFFF00 17|r dps)|n|cffFFFF80Armor:|r Unarmored (|cffFFFF001|r)|n|cffFFFF80Hitpoints: |cffFFFF00320|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Chamber|r|nDeals 270 damage to enemies in a 370 AoE|n|cff8080FFCooldown: |r12|n|cff8080FFMana cost: |r35
-}
-
-STRING 3254
-// Units: h074 (Holy Warrior), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|cffffff80|nAttack:|r Hero (|cffffff00melee|r,|cffffff00 87|r dps)|n|cffffff80Armor:|r Heavy (|cffffff0012|r)|nHitpoints: |cffffff001400|r|n|cffffff80Abilities:|r|n|n|cff80ff00Prayer|r|nBlesses Warior and nearby units, can return non-legendary allied units back to life, heals 50 hitpoints and restores 50 mana, adds 20% damage and 3 armor for 7 seconds, resurrects up to 3 units|n|cff8080ffCooldown: |r20|n|cff80ff00|nCleaving Attack|r|nEach hit deals 40% of the normal damage to all enemies|n|n|cff80ff00Protection Aura|r|nIncreases the armor of allies in 400 range by 7|n|cff80ff00|nBash|r|n50% chance on each attack to stun for 1 seconds and deal 100 extra damage|n|n|cff80ff00Legendary Spell Resistance|r|nSpell damage dealt to this unit is reduced by 70%
 }
 
 STRING 3255
@@ -14948,22 +14834,10 @@ STRING 3265
 |n|cffFFFF80Spawn Time:|r 21 seconds|n|n|cffFFFF80Attack:|r Normal (|cffFFFF00275|r rng,|cffFFFF00 20|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF003|r)|n|cffFFFF80Hitpoints: |cffFFFF00250|r
 }
 
-STRING 3266
-// Units: n01P (Ancient Hydra), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00500|r rng,|cffFFFF00 133|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF009|r)|n|cffFFFF80Hitpoints: |cffFFFF001750|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Splash Damage|r|nThis unit's attacks hit all units in a 250 AoE around its target. Units farther away from the target receive less damage|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Poison Attack|r|nDeals 4 damage per second and slows attack and movementspeed by 35%. Lasts 2 seconds|n|n|cff80FF00Split|r|nSplits upon death into 2 hydras, which will split again upon death
-}
-
 STRING 3267
 // Units: n01T (Shredder), Ubertip (Tooltip - Extended)
 {
 |n|cffFFFF80Spawn Time:|r 33 seconds|n|n|cffFFFF80Attack:|r Pierce (|cffFFFF00melee|r,|cffFFFF00 56|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF009|r)|n|cffFFFF80Hitpoints: |cffFFFF001000|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Inducted Rage|r|nEach time the Shredder is hit by a negative special building, it permanently gains 50% attackspeed and has a 60% chance that the special's effect is blocked. Attackspeed bonus is capped at 200%.|n|n|cff80FF00Detonate|r|nUpon death, Shredder deals up to 50 damage to enemies in 300 range. Targets farther away take less damage. Each time the Shredder gets hit by a negative special building the explosion damage gets doubled and the ranged gets increased slightly. Maximum is at 4 hits.|n|n|cff80FF00Shredder Attack|r|nEach hit deals full damage to all enemies in 160 range in front of this unit
-}
-
-STRING 3268
-// Units: n02I (Angry Hrimthrusa), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffffff80Attack:|r Pierce (|cffffff00400|r rng,|cffffff00 100|r dps)|n|cffffff80Armor:|r Heavy (|cffffff0010|r)|nHitpoints: |cffffff001600|r|n|cffffff80Abilities:|r|n|cff80ff00|nLegendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80ff00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80ff00Triple Shot|n|rAble to attack 3 targets at once|n|n|cff80ff00Frost Attack|r|nEach attack against ground units has a 10% chance to freeze the target to the ground for 7 seconds, dealing 15 damage per second
 }
 
 STRING 3269
@@ -15032,12 +14906,6 @@ STRING 3283
 |n|cffFFFF80Spawn Time:|r 33 seconds|n|n|cffFFFF80Attack:|r Pierce (|cffFFFF00200|r rng,|cffFFFF00 33|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF007|r)|n|cffFFFF80Hitpoints: |cffFFFF001200|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Melee Damage Aura|r|nIncreases the damage of allied melee units in 900 range by 30%
 }
 
-STRING 3285
-// Units: e00B (Avenging Spirit), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 26 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00melee|r,|cffFFFF00 37|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00425|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Corrosive Attack|r|nOn attack, reduces the armor of the attacked unit by 4 for 1.5 seconds|n|n|cff80FF00Spell Reduction|r|nReduces the duration of negative Spells cast onto this unit and makes it immune to certain spells|n|n|cff80FF00Evade|r|n30% chance to evade an attack|n|n|cff80FF00Heal on Kill|r|nEvery time this units kills an enemy it is healed by 14%.
-}
-
 STRING 3286
 // Units: n007 (Dragon Turtle ), Ubertip (Tooltip - Extended)
 {
@@ -15048,18 +14916,6 @@ STRING 3287
 // Units: n01A (Void Keeper), Ubertip (Tooltip - Extended)
 {
 |n|cffFFFF80Spawn Time:|r 34 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00400|r rng,|cffFFFF00 55|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00740|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Incinerate|r|nEach attack onto the same target deals 7 damage more than the one before. If the target dies, it explodes dealing 80 spell damage to enemies in 150 AoE and half of the damage to units in 200 AoE|n|n|cff80FF00Corruption Aura|r|nDecreases the armor of all enemies in 650 range by 4
-}
-
-STRING 3288
-// Units: n024 (Adamant Golem), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffFFFF80Attack:|r Hero (|cffFFFF00melee|r,|cffFFFF00 92|r dps)|n|cffFFFF80Armor:|r Divine (|cffFFFF0015|r)|n|cffFFFF80Hitpoints: |cffFFFF00950|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Extreme Spell Resistance|r|nReduces Spell Damage by 90%|n|n|cff80FF00Bash|r|n50% chance on each attack to stun for 2 seconds and deal 100 extra damage|n|n|cff80FF00Pulverize|r|nGrants a 40% chance on each attack to hit all enemies in 150 range for 150 damage and all units in 250 for half of the damage
-}
-
-STRING 3289
-// Units: n02J (Goliath), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffffff80Attack:|r Chaos (|cffffff00500rng|r,|cffffff00 100|r dps)|n|cffffff80Armor:|r Heavy (|cffffff0020|r)|nHitpoints: |cffffff001950|r|n|cffffff80Abilities:|r|n|n|cff80ff00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80ff00Extreme Spell Resistance|r|nReduces Spell Damage by 90%|n|n|cff80ff00Goliath's Fury|r|nAll units attacking the Goliath will ignite, which deals 15 damage per second over 20 seconds and slows down their attacks by 25%.
 }
 
 STRING 3292
@@ -15104,12 +14960,6 @@ STRING 3299
 |n|cffFFFF80Spawn Time:|r 22 seconds|n|n|cffFFFF80Attack:|r Pierce (|cffFFFF00500|r rng,|cffFFFF00 22|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF000|r)|n|cffFFFF80Hitpoints: |cffFFFF00270|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Critical Strike|r|n10% chance on each attack to hit for 1.5 times of the normal damage
 }
 
-STRING 3300
-// Units: h00W (Wizard), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00650|r rng,|cffFFFF00 55|r dps)|n|cffFFFF80Armor:|r Unarmored (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00800|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Healing Wave|r|nCasts a healing wave onto an ally that hits up to 6 targets. Heals 300 hitpoints on the first target and 30% less on each bounce|n|cff8080FFCooldown: |r12|n|cff8080FFMana cost: |r70|n|n|cff80FF00Chain Lightning|r|nHas a 30% chance on each attack to cast a chainlighting that hits up to 7 enemies, dealing 230 damage to the first one and 20% less per bounce|n|n|cff80FF00Firebolt|r|nCasts a Firebolt onto a random enemy unit or building every 3 seconds. The Firebolt deals 75 spell damage upon impact. The target burns for 4 seconds taking 25 additional damage per second. 
-}
-
 STRING 3301
 // Units: h02W (Lesser Elemental of Water), Ubertip (Tooltip - Extended)
 {
@@ -15126,12 +14976,6 @@ STRING 3303
 // Units: h03A (Defender), Ubertip (Tooltip - Extended)
 {
 |n|cffFFFF80Spawn Time:|r 28 seconds|n|n|cffFFFF80Attack:|r Normal (|cffFFFF00melee|r,|cffFFFF00 38|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF007|r)|n|cffFFFF80Hitpoints: |cffFFFF00575|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Evade|r|n15% chance to evade an attack|n|n|cff80FF00Defend|r|nReduces the damage taken from ranged attacks by 30% and the damage taken from spells by 25%
-}
-
-STRING 3304
-// Units: h03V (Master Of Elements), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffffff80Attack:|r Magic (|cffffff00500 rng|r,|cffffff00 30|r dps)|n|cffffff80Armor:|r Unarmored (|cffffff008|r)|nHitpoints: |cffffff001200|r|n|cffffff80Abilities:|r|n|n|cff80ff00Legendary Spell Resistance|r|nSpell damage dealt to this unit is reduced by 70%|n|n|cff80ff00Knowledge of Elements|r|nThe standard attack hits units in a line behind the target. Each target is struck with an additional explosion of frost (20 damage + slow) or fire (100 damage over 5 seconds).|n|n|cff80ff00Spear of Light|r|nCalls forth a fast travelling spear out of pure energy that inflicts 200 damage to either air units or ground units.|n|cff8080ffCooldown: |r8
 }
 
 STRING 3305
@@ -15254,12 +15098,6 @@ STRING 3365
 Divine Strike Effect
 }
 
-STRING 3388
-// Abilities: A057 (COR: Well Of Pain), Ubertip (Tooltip - Normal - Extended)
-{
-Deals 160 spell damage to a random enemy unit. Can save mana to release a burst of touches.
-}
-
 STRING 3389
 // Items: I006 (Thundergod's Embrace), Description (Description)
 {
@@ -15272,34 +15110,10 @@ STRING 3390
 Thundergod's Embrace
 }
 
-STRING 3391
-// Items: I006 (Thundergod's Embrace), Tip (Tooltip - Basic)
-{
-Buy Thundergod's Embrace [|cffffcc00D|r]
-}
-
 STRING 3392
 // Items: I006 (Thundergod's Embrace), Ubertip (Tooltip - Extended)
 {
 Allows your worker to fire a chainlightning at target enemy unit once every minute. The chainlightning hits |cffffcc0010|r targets, dealing |cffffcc001000|r damage each.
-}
-
-STRING 3393
-// Units: h02D (Ancient of Wonders), Ubertip (Tooltip - Extended)
-{
-|cffFF8204Legendary Building|r|n|n|cffFFFF80Ability:|cffFFFF00 Call of Nature:|r|nSummons forest spirits which attack enemy units with 50% chance to stun. Whenever a wisp dies, it expodes, causing 200 damage within a range of 500.|n|n|cffFFFF80Cooldown:|cffFFFF00 40 |rseconds
-}
-
-STRING 3394
-// Abilities: A0BS (NAT: Ancient of Wonders (dummy)), Ubertip (Tooltip - Normal - Extended)
-{
-Summon forest spirits which attacks enemy units with 50% chance to stun it and whenever wisp dies it expode causing 200 damage in 500 range|n|n|cffFFFF80Cooldown:|cffFFFF00 40 |rseconds
-}
-
-STRING 3395
-// Units: e00C (Ancient Keeper ), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00550|r rng|r,|cffFFFF00 69|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF007|r)|n|cffFFFF80Hitpoints: |cffFFFF001000|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Abolish Magic|r|nHas 100% chance to dispell positive buff from enemy on hit|n|n|cff80FF00Spell Immune|r|nAncient Keeper is immune to all kind of spells|n|n|cff80FF00Natures Aura|r|nGrants 15 hp regeneration to all allied units within 1000 radius|n|n|cff80FF00Incorporeal|r|nGives 25% chance to evade attack|n|n|cff80FF00Treant Sprout|r|nAncient Keeper summons 5 trees that surround his position, protecting him from melee attacks. After 3 seconds, the trees transforms into Treants which attack-moves to enemy base|n|cff8080FFCooldown: |r30|n|cff8080FFMana cost: |r200
 }
 
 STRING 3401
@@ -15314,12 +15128,6 @@ STRING 3402
 |n|cffFFFF80Spawn Time:|r 37 seconds|n|n|cffFFFF80Attack:|r Siege (|cffFFFF00450|r rng,|cffFFFF00 57|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00850|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Ground Only|r|nThis unit can't attack flying enemies|n|n|cff80FF00Line Damage|r|nDeals 60 additional spell damage on each attack to all enemies in a line |n|n|cff80FF00Detonate|r|nDeals up to 150 damage to enemies in 275 range. Targets farther away take less damage
 }
 
-STRING 3405
-// Units: h01L (Haunted Mine), Ubertip (Tooltip - Extended)
-{
-|cffFFFF80Trains: |cffFFFF00Banshee|n|n|cffFFAC00Banshee:|r|n|cffFFFF80Attack:|r Magic (|cffFFFF00350|r rng,|cffFFFF00 48|r dps)|n|cffFFFF80Armor:|r Divine (|cffFFFF000|r)|n|cffFFFF80Hitpoints: |cffFFFF00280|r|n|cffFFFF80Abilities:|r|n-Fear Aura (|cffFFFF00-15% dmg|r)|n-Astral Chains (|cffFFFF0030% slow|r)
-}
-
 STRING 3408
 // Items: I00E (Skurje's Diabolical Horn), Description (Description)
 {
@@ -15330,12 +15138,6 @@ STRING 3410
 // Units: h071 (Enigma), Ubertip (Tooltip - Extended)
 {
 |cffFFFF80Trains: Visioneer|n|n|cffffac00Visioneer |r|n|cffffff80Attack:|r Chaos (|cffffff001000 rng|r,|cffffff00 35|r dps)|n|cffffff80Attack2 :|r Magic (|cffffff00500 rng|r,|cffffff00 100|r dps)|n|cffffff80Armor:|r Unarmored (|cffffff008|r)|nHitpoints: |cffffff00900|r|n|cffffff80Abilities:|r|n-Clear Vision (True Sight)|n-Destruct (3x damage vs. buildings)|n-Extra Regeneration (5 hp/sec)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
-}
-
-STRING 3411
-// Units: h04K (Well of Pain), Ubertip (Tooltip - Extended)
-{
-|cffFFFF80Ability:|cffFFFF00 Touch of Pain|r|nDeals 160 spell damage to a random enemy unit. Can save mana to release a burst of touches.|n|n|cffFFFF80Cooldown:|cffFFFF00 0.1 |rsecond
 }
 
 STRING 3413
@@ -15362,12 +15164,6 @@ STRING 3416
 Skurje's Diabolical Horn
 }
 
-STRING 3417
-// Items: I00E (Skurje's Diabolical Horn), Tip (Tooltip - Basic)
-{
-Buy Skurje's Diabolical Horn [|cffffcc00U|r]
-}
-
 STRING 3418
 // Items: I003 (OvM's Vicious Drums of Annihilation), Name (Name)
 {
@@ -15384,12 +15180,6 @@ STRING 3420
 // Items: I00A (Rise's Cloudy Saxophone), Name (Name)
 {
 Rise's Cloudy Saxophone
-}
-
-STRING 3421
-// Items: I00A (Rise's Cloudy Saxophone), Tip (Tooltip - Basic)
-{
-Buy Rise's Cloudy Saxophone [|cffffcc00W|r]
 }
 
 STRING 3422
@@ -15420,12 +15210,6 @@ STRING 3429
 // Units: n028 (Furbolg Elder Shaman ), Ubertip (Tooltip - Extended)
 {
 |n|cffFFFF80Spawn Time:|r 35 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00450|r rng|r,|cffFFFF00 40|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF003|r)|n|cffFFFF80Hitpoints: |cffFFFF00650|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Rejuvenation|r|nHeals 400 hp over 10 seconds|n|cff8080FFCooldown: |r14|n|cff8080FFMana cost: |r50|n|n|cff80FF00Manaburn|r|nHas 50% chance to burn up to 80 mana on hit and deal damage equal to amount of burned mana
-}
-
-STRING 3430
-// Units: u00D (Lich King), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00500|r rng,|cffFFFF00 66|r dps)|n|cffFFFF80Armor:|r Unarmored (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00900|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Decaying Attack|r|nHas a 15% chance on attack to steal the soul of its target, killing it instantly and gaining 50% of its health or a 10% chance to cast Death and Decay onto a 300 AoE around its target. Death and Decay lasts 5 seconds, draining 8% of enemy's max life per second|n|n|cff80FF00Raise Ultimate Dead|r|nRaises 2 greater skeletons. Skeletons raised this way have 3 bonus armor and 12 bonus damage|n|cff8080FFCooldown: |r25|n|cff8080FFMana cost: |r100
 }
 
 STRING 3431
@@ -15462,12 +15246,6 @@ STRING 3436
 // Units: n00K (Murloc Assassin), Ubertip (Tooltip - Extended)
 {
 |n|cffFFFF80Spawn Time:|r 40 seconds|n|n|cffFFFF80Attack:|r Normal (|cffFFFF00melee|r,|cffFFFF00 50|r dps)|n|cffFFFF80Armor:|r Unarmored (|cffFFFF008|r)|n|cffFFFF80Hitpoints: |cffFFFF00750|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Bash|r|n15% chance on each attack to stun for 2 seconds and deal 25 extra damage|n|n|cff80FF00Critical Strike|r|n20% chance on each attack to hit for 2 times of the normal damage|n|n|cff80FF00Evade|r|n15% chance to evade an attack|n|n|cff80FF00Feedback|r|nEach attack burns up to 25 mana dealing the same amount of damage|n|n|cff80FF00Cleaving Attack|r|nEach hit deals 30% of the normal damage to all enemies in 200 range in front of this unit
-}
-
-STRING 3438
-// Units: h02Z (Elemental Of Fire), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 25 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00400|r rng|r,|cffFFFF00 34|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00625|r
 }
 
 STRING 3439
@@ -15603,7 +15381,7 @@ Buy 6X Damage [|cffffcc00X|r]
 }
 
 STRING 3468
-// Abilities: A0HS (Range Check 950), Hotkey (Hotkey - Normal)
+// Abilities: A0HK (Range Check 950), Hotkey (Hotkey - Normal)
 {
 X
 }
@@ -15747,15 +15525,9 @@ Upgrade to Rocket Tank Factory [|cffffcc00W|r]
 }
 
 STRING 3496
-// Abilities: A0HI (Range Check 600), Hotkey (Hotkey - Normal)
+// Abilities: IBA7 (Channel), Hotkey (Hotkey - Normal)
 {
 W
-}
-
-STRING 3497
-// Units: u001 (Banshee), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 30 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00350|r rng,|cffFFFF00 48|r dps)|n|cffFFFF80Armor:|r Divine (|cffFFFF001|r)|n|cffFFFF80Hitpoints: |cffFFFF00280|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Fear Aura|r|nDecreases the damage output of all enemies in 450 range by 15%|n|n|cff80FF00Astral Chains|r|nReduces movement and attack speed of target enemy by 30% for 35 seconds|n|cff8080FFCooldown: |r10|n|cff8080FFMana cost: |r25
 }
 
 STRING 3500
@@ -15834,12 +15606,6 @@ STRING 3518
 // Units: n01V (Lunatic Goblin), Ubertip (Tooltip - Extended)
 {
 |n|cffFFFF80Spawn Time:|r 25 seconds|n|n|cffFFFF80Armor:|r Unarmored (|cffFFFF000|r)|n|cffFFFF80Hitpoints: |cffFFFF00175|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Suicide|r|nSuicides, dealing 275 damage to ground enemies in 150 range and 125 damage to enemies in 300 range. Buildings receive only 75% of the damage.
-}
-
-STRING 3519
-// Units: h045 (Altar of Fire), Ubertip (Tooltip - Extended)
-{
-|cffFFFF80Trains: |cffFFFF00Elemental Of Fire|n|cffFFFF80Upgrades: |cffFFFF002|n|n|cffFFAC00Elemental Of Fire:|r|n|cffFFFF80Attack:|r Chaos (|cffFFFF00400|r rng|r,|cffFFFF00 34|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00625
 }
 
 STRING 3523
@@ -15980,18 +15746,6 @@ STRING 3554
 |cffFFFF80Trains: |cffFFFF00Marksman|n|n|cffFFAC00Marksman:|r|n|cffFFFF80Attack:|r Pierce (|cffFFFF00800|r rng,|cffFFFF00 69|r dps)|n|cffFFFF80Attack:|r Pierce (|cffFFFF00500|r rng,|cffFFFF00 28|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF001|r)|n|cffFFFF80Hitpoints: |cffFFFF00450|r|n|cffFFFF80Abilities:|r|n-Can't attack Ground|n-Air Critical Strike (|cffFFFF0040%, 2x|r)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
 }
 
-STRING 3555
-// Units: e00A (Avatar of Vengeance), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 38 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00melee|r,|cffFFFF00 77|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF008|r)|n|cffFFFF80Hitpoints: |cffFFFF00700|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Spell Reduction|r|nReduces the duration of negative Spells cast onto this unit and makes it immune to certain spells|n|n|cff80FF00Corrosive Attack|r|nOn attack, reduces the armor of the attacked unit by 7 for 1.5 seconds|n|n|cff80FF00Evade|r|n35% chance to evade an attack|n|n|cff80FF00Heal on Kill|r|nEvery time this units kills an enemy it is healed by 20%.|n|n|cff80FF00Revenge|r|nUpon death, this unit deals 350 chaos damage to its killer. Does not damage buildings.
-}
-
-STRING 3556
-// Units: h07N (Scorched Mansion), Ubertip (Tooltip - Extended)
-{
-|cffFFFF80Trains: |cffFFFF00Avatar of Vengeance|n|n|cffFFAC00Avatar of Vengeance:|r|n|cffFFFF80Attack:|r Magic (|cffFFFF00melee|r,|cffFFFF00 77|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF008|r)|n|cffFFFF80Hitpoints: |cffFFFF00700|r|n|cffFFFF80Abilities:|r|n-Spell Reduction|n-Corrosive Attack (|cffFFFF00-7 armor|r)|n-Evade (|cffFFFF0035%|r)|n-Heal on Kill (|cffFFFF0020%|r)|n-Revenge (|cffFFFF00350 dmg|r)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
-}
-
 STRING 3561
 // Abilities: A0IG (Harpoon), Name (Name)
 {
@@ -16004,34 +15758,10 @@ STRING 3562
 Harpoon Ensnare
 }
 
-STRING 3566
-// Units: n02O (Lord Buriza Do Kyanon), Name (Name)
-{
-Lord Buriza Do Kyanon
-}
-
-STRING 3567
-// Units: n02O (Lord Buriza Do Kyanon), Tip (Tooltip - Basic)
-{
-Hire Lord Buriza Do Kyanon
-}
-
 STRING 3571
 // Abilities: A0II (Spell Book), EditorSuffix (Editor Suffix)
 {
 (shared builder purchase mercenary)
-}
-
-STRING 3572
-// Abilities: A0IJ (Buy Lord Buriza Do Kyanon), Tip (Tooltip - Normal)
-{
-Lord Buriza Do Kyanon
-}
-
-STRING 3574
-// Abilities: A0IJ (Buy Lord Buriza Do Kyanon), Name (Name)
-{
-Buy Lord Buriza Do Kyanon
 }
 
 STRING 3576
@@ -16107,7 +15837,7 @@ STRING 3587
 }
 
 STRING 3588
-// Abilities: A0HB (Range Check 180), Hotkey (Hotkey - Normal)
+// Abilities: A0EK (Channel), Hotkey (Hotkey - Normal)
 {
 Q
 }
@@ -16161,7 +15891,7 @@ Build Golden Fountain [|cffffcc00W|r]
 }
 
 STRING 3597
-// Abilities: A0HO (Range Check 600), Hotkey (Hotkey - Normal)
+// Abilities: A0GS (Sacrifice), Hotkey (Hotkey - Normal)
 {
 W
 }
@@ -16182,12 +15912,6 @@ STRING 3600
 // Abilities: A09U (Moon Glaive), Ubertip (Tooltip - Normal - Extended)
 {
 The attacks of this unit bounce 2 times, dealing 30% less damage after each bounce.|n In addition, this tower has a 15% chance to release a chainlightning on each attack, which hits 8 targets, dealing 50 damage to the first one. Each successive target receives 15% less damage.
-}
-
-STRING 3601
-// Units: n02A (Emerald Dragon ), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 30 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00400|r rng|r,|cffFFFF00 46|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00700|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Corrosive Breath|r|nReduces enemies armor per hit by 2 (-6 max)|n|n|cff80FF00Splash|r|nDeals splash damage in 150 AoE
 }
 
 STRING 3602
@@ -16227,12 +15951,6 @@ STRING 3607
 // Items: I005 (Invigorating Scroll of Stone), Name (Name)
 {
 Invigorating Scroll of Stone
-}
-
-STRING 3608
-// Items: I005 (Invigorating Scroll of Stone), Tip (Tooltip - Basic)
-{
-Buy Invigorating Scroll of Stone [|cffffcc00E|r]
 }
 
 STRING 3609
@@ -16313,20 +16031,6 @@ STRING 3624
 // Units: h054 (Graveyard), Ubertip (Tooltip - Extended)
 {
 |cffFFFF80Trains: |cffFFFF00Vampire Lord|n|n|cffFFAC00Vampire Lord:|r|n|cffFFFF80Attack:|r Pierce (|cffFFFF00melee|r,|cffFFFF00 88|r dps)|n|cffFFFF80Armor:|r Hero (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00650|r|n|cffFFFF80Abilities:|r|n-Raise Vampire (on kill)|n-Vampiric Aura (|cffFFFF0030%|r)|n-Vampire Attack (|cffFFFF0070%|r)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
-}
-
-STRING 3625
-// Units: n02O (Lord Buriza Do Kyanon), Ubertip (Tooltip - Extended)
-{
-"You will learn to fear me."|n
-|cffFFFF80Attack:|r Pierce (|cffFFFF00800|r rng,|cffFFFF00 200|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF0010|r)|n|cffFFFF80Hitpoints: |cffFFFF001000|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%.|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects.|n|n|cff80FF00Harpoon of Precision|r|nPulls a vulnerable enemy unit to Lord Buriza and ensnares them.|n|n|cff80FF00Health Regeneration|r|nPassively regenerates 10 hp per second.
-}
-
-STRING 3626
-// Abilities: A0IJ (Buy Lord Buriza Do Kyanon), Ubertip (Tooltip - Normal - Extended)
-{
-"You will learn to fear me."|n
-|cffFFFF80Attack:|r Pierce (|cffFFFF00800|r rng,|cffFFFF00 200|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF0010|r)|n|cffFFFF80Hitpoints: |cffFFFF001000|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%.|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects.|n|n|cff80FF00Harpoon of Precision|r|nPulls a vulnerable enemy unit to Lord Buriza and ensnares them.|n|n|cff80FF00Health Regeneration|r|nPassively regenerates 10 hp per second.
 }
 
 STRING 3627
@@ -16453,22 +16157,10 @@ STRING 3648
 Neptun's Trident
 }
 
-STRING 3649
-// Items: I001 (Neptun's Trident), Tip (Tooltip - Basic)
-{
-Buy Neptun's Trident [|cffffcc00R|r]
-}
-
 STRING 3650
 // Units: e003 (Ranger), Ubertip (Tooltip - Extended)
 {
 |n|cffFFFF80Spawn Time:|r 32 seconds|n|n|cffFFFF80Attack:|r Pierce (|cffFFFF00425|r rng,|cffFFFF00 60|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF003|r)|n|cffFFFF80Hitpoints: |cffFFFF00500|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Multi Shot|r|nShoots at 3 targets simultaneously|n|n|cff80FF00Evade|r|n15% chance to evade an attack
-}
-
-STRING 3651
-// Units: e004 (Amazon), Ubertip (Tooltip - Extended)
-{
-|n|cffFFFF80Spawn Time:|r 52 seconds|n|n|cffFFFF80Attack:|r Pierce (|cffFFFF00460|r rng,|cffFFFF00 110|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00900|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Multi Shot|r|nShoots at 7 targets simultaneously|n|n|cff80FF00Evade|r|n25% chance to evade an attack
 }
 
 STRING 3654
@@ -16494,5 +16186,740 @@ STRING 3659
 {
 "Cage? What cage?"|n
 |cffFFFF80Attack:|r Siege (|cffFFFF00250|r rng,|cffFFFF00 80|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF0010|r)|n|cffFFFF80Hitpoints: |cffFFFF002000|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%.|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects.|n|n|cff80FF00Infinity Cannon|r|n5% chance on attack to send a shockwave towards the opposing Castle, destroying everything in its wake.
+}
+
+STRING 3660
+// Units: h079 (Bastion of Hell), Name (Name)
+{
+Bastion of Hell
+}
+
+STRING 3661
+// Units: h079 (Bastion of Hell), Tip (Tooltip - Basic)
+{
+Upgrade to Bastion of Hell [|cffffcc00R|r]
+}
+
+STRING 3663
+// Abilities: A0GU (Sacrifice), Hotkey (Hotkey - Normal)
+{
+R
+}
+
+STRING 3664
+// Units: h025 (Fountain of Blood), Ubertip (Tooltip - Extended)
+{
+|cffFFFF80Trains: |cffFFFF00Blood Fiend|n|cffFFFF80Upgrades: |cffFFFF001|n|n|cffFFAC00Blood Fiend:|r|n|cffFFFF80Attack:|r Chaos (|cffFFFF00melee|r,|cffFFFF00 45|r dps)|n|cffFFFF80Armor:|r Differs (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00570|r|n|cffFFFF80Abilities:|r|n-Present of Chaos (random ability)
+
+}
+
+STRING 3670
+// Units: u001 (Banshee), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 30 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00350|r rng,|cffFFFF00 48|r dps)|n|cffFFFF80Armor:|r Divine (|cffFFFF002|r)|n|cffFFFF80Hitpoints: |cffFFFF00310|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Fear Aura|r|nDecreases the damage output of all enemies in 450 range by 15%|n|n|cff80FF00Astral Chains|r|nReduces movement and attack speed of target enemy by 30% for 35 seconds|n|cff8080FFCooldown: |r10|n|cff8080FFMana cost: |r25
+}
+
+STRING 3671
+// Units: h01L (Haunted Mine), Ubertip (Tooltip - Extended)
+{
+|cffFFFF80Trains: |cffFFFF00Banshee|n|n|cffFFAC00Banshee:|r|n|cffFFFF80Attack:|r Magic (|cffFFFF00350|r rng,|cffFFFF00 48|r dps)|n|cffFFFF80Armor:|r Divine (|cffFFFF002|r)|n|cffFFFF80Hitpoints: |cffFFFF00310|r|n|cffFFFF80Abilities:|r|n-Fear Aura (|cffFFFF00-15% dmg|r)|n-Astral Chains (|cffFFFF0030% slow|r)
+}
+
+STRING 3674
+// Abilities: A0IN (Fire Elemental Split 1), Name (Name)
+{
+Fire Elemental Split 1
+}
+
+STRING 3675
+// Units: u00N (Dummy Fire Elemental 1), Name (Name)
+{
+Dummy Fire Elemental 1
+}
+
+STRING 3676
+// Units: h02Z (Elemental of Fire), Name (Name)
+{
+Elemental of Fire
+}
+
+STRING 3677
+// Units: h02Z (Elemental of Fire), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 25 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00400|r rng|r,|cffFFFF00 34|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00625|r|n|cffFFFF80Abilities:|n|n|cff80FF00Split|r|nHas a 1% chance per attack to summon another Elemental of Fire.
+}
+
+STRING 3678
+// Units: h045 (Altar of Fire), Ubertip (Tooltip - Extended)
+{
+|cffFFFF80Trains: |cffFFFF00Elemental Of Fire|n|cffFFFF80Upgrades: |cffFFFF002|n|n|cffFFAC00Elemental Of Fire:|r|n|cffFFFF80Attack:|r Chaos (|cffFFFF00400|r rng|r,|cffFFFF00 34|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00625|r|n|cffFFFF80Abilities:|r|n-Summon fire elemental|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
+}
+
+STRING 3679
+// Units: e004 (Amazon), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffFFFF80Attack:|r Pierce (|cffFFFF00460|r rng,|cffFFFF00 110|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00900|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Multi Shot|r|nShoots at 7 targets simultaneously|n|n|cff80FF00Evade|r|n25% chance to evade an attack
+}
+
+STRING 3680
+// Units: e00C (Ancient Keeper ), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00550|r rng|r,|cffFFFF00 69|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF007|r)|n|cffFFFF80Hitpoints: |cffFFFF001000|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Abolish Magic|r|nHas 100% chance to dispell positive buff from enemy on hit|n|n|cff80FF00Spell Immune|r|nAncient Keeper is immune to all kind of spells|n|n|cff80FF00Natures Aura|r|nGrants 15 hp regeneration to all allied units within 1000 radius|n|n|cff80FF00Incorporeal|r|nGives 25% chance to evade attack|n|n|cff80FF00Treant Sprout|r|nAncient Keeper summons 5 trees that surround his position, protecting him from melee attacks. After 3 seconds, the trees transforms into Treants which attack-moves to enemy base|n|cff8080FFCooldown: |r30|n|cff8080FFMana cost: |r200
+}
+
+STRING 3681
+// Units: h00W (Wizard), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00650|r rng,|cffFFFF00 55|r dps)|n|cffFFFF80Armor:|r Unarmored (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00800|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Healing Wave|r|nCasts a healing wave onto an ally that hits up to 6 targets. Heals 300 hitpoints on the first target and 30% less on each bounce|n|cff8080FFCooldown: |r12|n|cff8080FFMana cost: |r70|n|n|cff80FF00Chain Lightning|r|nHas a 30% chance on each attack to cast a chainlighting that hits up to 7 enemies, dealing 230 damage to the first one and 20% less per bounce|n|n|cff80FF00Firebolt|r|nCasts a Firebolt onto a random enemy unit or building every 3 seconds. The Firebolt deals 75 spell damage upon impact. The target burns for 4 seconds taking 25 additional damage per second. 
+}
+
+STRING 3682
+// Units: h03V (Master Of Elements), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffffff80Attack:|r Magic (|cffffff00500 rng|r,|cffffff00 30|r dps)|n|cffffff80Armor:|r Unarmored (|cffffff008|r)|nHitpoints: |cffffff001200|r|n|cffffff80Abilities:|r|n|n|cff80ff00Legendary Spell Resistance|r|nSpell damage dealt to this unit is reduced by 70%|n|n|cff80ff00Knowledge of Elements|r|nThe standard attack hits units in a line behind the target. Each target is struck with an additional explosion of frost (20 damage + slow) or fire (100 damage over 5 seconds).|n|n|cff80ff00Spear of Light|r|nCalls forth a fast travelling spear out of pure energy that inflicts 200 damage to either air units or ground units.|n|cff8080ffCooldown: |r8
+}
+
+STRING 3683
+// Units: h074 (Holy Warrior), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|cffffff80|nAttack:|r Hero (|cffffff00melee|r,|cffffff00 87|r dps)|n|cffffff80Armor:|r Heavy (|cffffff0012|r)|nHitpoints: |cffffff001400|r|n|cffffff80Abilities:|r|n|n|cff80ff00Prayer|r|nBlesses Warior and nearby units, can return non-legendary allied units back to life, heals 50 hitpoints and restores 50 mana, adds 20% damage and 3 armor for 7 seconds, resurrects up to 3 units|n|cff8080ffCooldown: |r20|n|cff80ff00|nCleaving Attack|r|nEach hit deals 40% of the normal damage to all enemies|n|n|cff80ff00Protection Aura|r|nIncreases the armor of allies in 400 range by 7|n|cff80ff00|nBash|r|n50% chance on each attack to stun for 1 seconds and deal 100 extra damage|n|n|cff80ff00Legendary Spell Resistance|r|nSpell damage dealt to this unit is reduced by 70%
+}
+
+STRING 3684
+// Units: n01P (Ancient Hydra), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00500|r rng,|cffFFFF00 133|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF009|r)|n|cffFFFF80Hitpoints: |cffFFFF001750|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Splash Damage|r|nThis unit's attacks hit all units in a 250 AoE around its target. Units farther away from the target receive less damage|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Poison Attack|r|nDeals 4 damage per second and slows attack and movementspeed by 35%. Lasts 2 seconds|n|n|cff80FF00Split|r|nSplits upon death into 2 hydras, which will split again upon death
+}
+
+STRING 3685
+// Units: n024 (Adamant Golem), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffFFFF80Attack:|r Hero (|cffFFFF00melee|r,|cffFFFF00 92|r dps)|n|cffFFFF80Armor:|r Divine (|cffFFFF0015|r)|n|cffFFFF80Hitpoints: |cffFFFF00950|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Extreme Spell Resistance|r|nReduces Spell Damage by 90%|n|n|cff80FF00Bash|r|n50% chance on each attack to stun for 2 seconds and deal 100 extra damage|n|n|cff80FF00Pulverize|r|nGrants a 40% chance on each attack to hit all enemies in 150 range for 150 damage and all units in 250 for half of the damage
+}
+
+STRING 3686
+// Units: n027 (Corrupted Annihilator), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffFFFF80Attack:|r Normal (|cffFFFF00melee|r,|cffFFFF00 111|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF006|r)|n|cffFFFF80Hitpoints: |cffFFFF001800|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Cleaving Attack|r|nEach hit deals 40% of the normal damage to all enemies in 225 range in front of this unit|n|n|cff80FF00Critical Strike|r|n15% chance on each attack to deal 2 times the normal damage|n|n|cff80FF00Weakening Attack|r|nThe attacks of this unit decrease damage by 100% for 20 seconds|n|n|cff80FF00Fan of Spikes|r|nImpales ground units in a cone in front of the Annihilator dealing 250 spell damage and stunning them for 3.5 seconds.|n|cff8080FFCooldown: |r15|n|cff8080FFMana cost: |r40
+}
+
+STRING 3687
+// Units: n02G (Forest Troll Trapper), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffFFFF80Attack:|r Normal (|cffFFFF00525|r rng,|cffFFFF00 100|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF0010|r)|n|cffFFFF80Hitpoints: |cffFFFF001600|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Critical Strike|r|n15% chance on each attack to deal 2 times the normal damage|n|n|cff80FF00Troll Regeneration |r|nThis unit has 5 hit points per second regeneration rate.|n|n|cff80FF00Mass Ensnare|r|nEnsnares up to 10 enemy air units in a small area, binding them to the ground so that they can be attacked by melee units. Lasts 16 seconds|n|cff8080FFCooldown: |r8|n|n|cff80FF00Berserk|r|nWhenever this unit kills an enemy it goes into a rampage, gaining 200% attack speed, 25% movement speed, but also takes 10% more damage. Rampage lasts 6 seconds
+}
+
+STRING 3688
+// Units: n02I (Angry Hrimthrusa), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffffff80Attack:|r Pierce (|cffffff00400|r rng,|cffffff00 100|r dps)|n|cffffff80Armor:|r Heavy (|cffffff0010|r)|nHitpoints: |cffffff001600|r|n|cffffff80Abilities:|r|n|cff80ff00|nLegendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80ff00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80ff00Triple Shot|n|rAble to attack 3 targets at once|n|n|cff80ff00Frost Attack|r|nEach attack against ground units has a 10% chance to freeze the target to the ground for 7 seconds, dealing 15 damage per second
+}
+
+STRING 3689
+// Units: n02J (Goliath), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffffff80Attack:|r Chaos (|cffffff00500rng|r,|cffffff00 100|r dps)|n|cffffff80Armor:|r Heavy (|cffffff0020|r)|nHitpoints: |cffffff001950|r|n|cffffff80Abilities:|r|n|n|cff80ff00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80ff00Extreme Spell Resistance|r|nReduces Spell Damage by 90%|n|n|cff80ff00Goliath's Fury|r|nAll units attacking the Goliath will ignite, which deals 15 damage per second over 20 seconds and slows down their attacks by 25%.
+}
+
+STRING 3690
+// Units: u00D (Lich King), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00500|r rng,|cffFFFF00 66|r dps)|n|cffFFFF80Armor:|r Unarmored (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00900|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Decaying Attack|r|nHas a 15% chance on attack to steal the soul of its target, killing it instantly and gaining 50% of its health or a 10% chance to cast Death and Decay onto a 300 AoE around its target. Death and Decay lasts 5 seconds, draining 8% of enemy's max life per second|n|n|cff80FF00Raise Ultimate Dead|r|nRaises 2 greater skeletons. Skeletons raised this way have 3 bonus armor and 12 bonus damage|n|cff8080FFCooldown: |r25|n|cff8080FFMana cost: |r100
+}
+
+STRING 3692
+// Units: u00M (bastionOfHellUnit), Name (Name)
+{
+bastionOfHellUnit
+}
+
+STRING 3694
+// Units: h079 (Bastion of Hell), Ubertip (Tooltip - Extended)
+{
+|cffFF8204Legendary Building|r|n|cffFFFF80Trains: |cffFFFF00Random Legendary Unit|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).  This building cannot be synced to another.|r
+}
+
+STRING 3695
+// Units: h026 (Greater Demon Cage), Ubertip (Tooltip - Extended)
+{
+|cfff0e68cTrains:|r |cffffff00Quill Demon|r|n|cffffff80Upgrades: |r|cffffff001|r|n|n|cffffac00Quill Demon:|r|n|cffffff80Attack: |rNormal|cffffff80 |r(|cffffff00310|r rng,|cffffff00 57|r dps)|n|cffffff80Armor:|r Light (|cffffff004|r)|nHitpoints: |cffffff00700|r|n|cffffff80Abilities:|r|n-Bouncing Attack (|cffffff002 targets|r)|n-Quill Aura (|cffffff0010%|r)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
+}
+
+STRING 3696
+// Units: z000 (Quill Demon), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 32 seconds|n|n|cffFFFF80Attack:|r Normal (|cffFFFF00310|r rng,|cffFFFF00 57|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00700|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Bouncing Attack|r|nThis unit's attacks can hit up to 2 enemies, dealing 50% less damage on each bounce|n|n|cff80FF00Quill Aura|r|nAll friendly units in 500 range gain a damage shield that reflects 10% melee damage
+}
+
+STRING 3703
+// Abilities: IBA5 (Channel), Hotkey (Hotkey - Normal)
+{
+Q
+}
+
+STRING 3704
+// Abilities: A0HG (Range Check 700), Hotkey (Hotkey - Normal)
+{
+R
+}
+
+STRING 3711
+// Abilities: A0IO (Chaos: Creature of the Universe (thorns)), Name (Name)
+{
+Chaos: Creature of the Universe (thorns)
+}
+
+STRING 3721
+// Units: u00M (bastionOfHellUnit), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffFFFF80Attack:|r Various|n|cffFFFF80Armor:|r Various|n|cffFFFF80Hitpoints:|r Various|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects
+}
+
+STRING 3723
+// Units: u00M (bastionOfHellUnit), Tip (Tooltip - Basic)
+{
+Trains Random Legendary Unit
+}
+
+STRING 3725
+// Units: h04K (Well of Pain), Ubertip (Tooltip - Extended)
+{
+|cffFFFF80Ability:|cffFFFF00 Touch of Pain|r|nDeals 200 spell damage to a random enemy unit. Can save mana to release a burst of touches.|n|n|cffFFFF80Cooldown:|cffFFFF00 0.1 |rsecond
+}
+
+STRING 3726
+// Abilities: A057 (COR: Well Of Pain), Ubertip (Tooltip - Normal - Extended)
+{
+Deals 200 spell damage to a random enemy unit. Can save mana to release a burst of touches.
+}
+
+STRING 3727
+// Units: e00B (Avenging Spirit), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 26 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00melee|r,|cffFFFF00 37|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00425|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Corrosive Attack|r|nOn attack, reduces the armor of the attacked unit by 4 for 1.5 seconds|n|n|cff80FF00Evade|r|n30% chance to evade an attack|n|n|cff80FF00Heal on Kill|r|nEvery time this units kills an enemy it is healed by 14%.
+}
+
+STRING 3728
+// Units: e00A (Avatar of Vengeance), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 38 seconds|n|n|cffFFFF80Attack:|r Magic (|cffFFFF00melee|r,|cffFFFF00 77|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF008|r)|n|cffFFFF80Hitpoints: |cffFFFF00700|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Corrosive Attack|r|nOn attack, reduces the armor of the attacked unit by 7 for 1.5 seconds|n|n|cff80FF00Evade|r|n35% chance to evade an attack|n|n|cff80FF00Heal on Kill|r|nEvery time this units kills an enemy it is healed by 20%.|n|n|cff80FF00Revenge|r|nUpon death, this unit deals 350 chaos damage to its killer. Does not damage buildings.
+}
+
+STRING 3729
+// Units: h07N (Scorched Mansion), Ubertip (Tooltip - Extended)
+{
+|cffFFFF80Trains: |cffFFFF00Avatar of Vengeance|n|n|cffFFAC00Avatar of Vengeance:|r|n|cffFFFF80Attack:|r Magic (|cffFFFF00melee|r,|cffFFFF00 77|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF008|r)|n|cffFFFF80Hitpoints: |cffFFFF00700|r|n|cffFFFF80Abilities:|r|n-Corrosive Attack (|cffFFFF00-7 armor|r)|n-Evade (|cffFFFF0035%|r)|n-Heal on Kill (|cffFFFF0020%|r)|n-Revenge (|cffFFFF00350 dmg|r)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
+}
+
+STRING 3730
+// Units: h07O (Pillaged Hut), Ubertip (Tooltip - Extended)
+{
+|cffFFFF80Trains: |cffFFFF00Avenging Spirit|n|cffFFFF80Upgrades: |cffFFFF001|n|n|cffFFAC00Avenging Spirit:|r|n|cffFFFF80Attack:|r Magic (|cffFFFF00melee|r,|cffFFFF00 37|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00425|r|n|cffFFFF80Abilities:|r|n-Corrosive Attack (|cffFFFF00-4 armor|r)|n-Evade (|cffFFFF0030%|r)|n-Heal on Kill (|cffFFFF0014%|r)
+}
+
+STRING 3731
+// Abilities: A0IP (Parasite), EditorSuffix (Editor Suffix)
+{
+ (creature universe)
+}
+
+STRING 3732
+// Units: z004 (Universal Creature), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 40 seconds|n|n|cffFFFF80Attack:|r Mixed (|cffFFFF00500|r rng,|cffFFFF00 80|r dps)|n|cffFFFF80Armor:|r Light (|cffFFFF006|r)|n|cffFFFF80Hitpoints: |cffFFFF001200|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Celestial Strike|r|nA star falls from the sky, dealing 100 spell damage in 150 aoe.|n|n|cff80FF00Mixed Attack|r|nAttacks with a random attack type on every hit.|n|n|cff80FF00Ricochet Attack|r|nAttacks immediately after changing targets.|n|n|cff80FF00Quill Aura|r|nAll friendly units in 1000 range gain a damage shield that reflects 25% melee damage.
+}
+
+STRING 3740
+// Abilities: A0GR (Sacrifice), Hotkey (Hotkey - Normal)
+{
+Q
+}
+
+STRING 3741
+// Abilities: A0HN (Range Check 700), Hotkey (Hotkey - Normal)
+{
+R
+}
+
+STRING 3742
+// Units: h07E (Lightforge), Name (Name)
+{
+Lightforge
+}
+
+STRING 3748
+// Items: I001 (Neptun's Trident), Tip (Tooltip - Basic)
+{
+Buy Neptun's Trident [|cffffcc00W|r]
+}
+
+STRING 3749
+// Items: I004 (Cheese), Tip (Tooltip - Basic)
+{
+Buy Cheese [|cffffcc00F|r]
+}
+
+STRING 3750
+// Items: I005 (Invigorating Scroll of Stone), Tip (Tooltip - Basic)
+{
+Buy Invigorating Scroll of Stone [|cffffcc00Q|r]
+}
+
+STRING 3751
+// Items: I006 (Thundergod's Embrace), Tip (Tooltip - Basic)
+{
+Buy Thundergod's Embrace [|cffffcc00R|r]
+}
+
+STRING 3752
+// Items: I009 (Rune of Repair), Tip (Tooltip - Basic)
+{
+Buy Rune of Repair [|cffffcc00E|r]
+}
+
+STRING 3753
+// Items: I00A (Rise's Cloudy Saxophone), Tip (Tooltip - Basic)
+{
+Buy Rise's Cloudy Saxophone [|cffffcc00S|r]
+}
+
+STRING 3754
+// Items: I00E (Skurje's Diabolical Horn), Tip (Tooltip - Basic)
+{
+Buy Skurje's Diabolical Horn [|cffffcc00D|r]
+}
+
+STRING 3755
+// Abilities: A0HI (Range Check 600), Hotkey (Hotkey - Normal)
+{
+W
+}
+
+STRING 3756
+// Abilities: IBA4 (Channel), Hotkey (Hotkey - Normal)
+{
+F
+}
+
+STRING 3757
+// Abilities: A0IQ (Ascension), Tip (Tooltip - Normal)
+{
+Ascension
+}
+
+STRING 3758
+// Buffs/Effects: B02V (), Buffubertip (Tooltip - Extended)
+{
+This unit has ascended.  It deals additional true damage.
+}
+
+STRING 3759
+// Abilities: A0IQ (Ascension), Name (Name)
+{
+Ascension
+}
+
+STRING 3760
+// Buffs/Effects: B02V (), Bufftip (Tooltip)
+{
+Ascension
+}
+
+STRING 3761
+// Units: h07E (Lightforge), Tip (Tooltip - Basic)
+{
+Upgrade to Lightforge [|cffffcc00R|r]
+}
+
+STRING 3763
+// Items: I001 (Neptun's Trident), Ubertip (Tooltip - Extended)
+{
+Launches one magic projectile per second at a random nearby enemy. Projectiles deal 60 spell damage.  This item provides income when purchased.
+}
+
+STRING 3766
+// Abilities: A0HH (Range Check 180), Hotkey (Hotkey - Normal)
+{
+Q
+}
+
+STRING 3767
+// Abilities: IBA0 (Channel), Hotkey (Hotkey - Normal)
+{
+Z
+}
+
+STRING 3768
+// Abilities: A0HL (Range Check 800), Hotkey (Hotkey - Normal)
+{
+S
+}
+
+STRING 3769
+// Abilities: A0HM (Range Check 750), Hotkey (Hotkey - Normal)
+{
+A
+}
+
+STRING 3771
+// Abilities: A0HO (Range Check 600), Hotkey (Hotkey - Normal)
+{
+W
+}
+
+STRING 3772
+// Abilities: A0HQ (Range Check 900), Hotkey (Hotkey - Normal)
+{
+F
+}
+
+STRING 3773
+// Abilities: A0HJ (Range Check 675), Hotkey (Hotkey - Normal)
+{
+E
+}
+
+STRING 3774
+// Abilities: A0HS (Range Check 950), Hotkey (Hotkey - Normal)
+{
+X
+}
+
+STRING 3775
+// Abilities: IBA9 (Channel), Hotkey (Hotkey - Normal)
+{
+D
+}
+
+STRING 3776
+// Abilities: A0HB (Range Check 180), Hotkey (Hotkey - Normal)
+{
+Q
+}
+
+STRING 3777
+// Abilities: A0IJ (Hire Harpoonist), Hotkey (Hotkey - Normal)
+{
+Q
+}
+
+STRING 3778
+// Units: h027 (Emerald Drake Roost), Name (Name)
+{
+Emerald Drake Roost
+}
+
+STRING 3779
+// Units: h027 (Emerald Drake Roost), Tip (Tooltip - Basic)
+{
+Build Emerald Drake Roost [|cffffcc00A|r]
+}
+
+STRING 3780
+// Units: h027 (Emerald Drake Roost), Ubertip (Tooltip - Extended)
+{
+|cffFFFF80Trains: |cffFFFF00Emerald Drake |n|n|cffFFAC00Emerald Drake |r|n|cffFFFF80Attack:|r Chaos (|cffFFFF00250|r rng|r,|cffFFFF00 46|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00600|r|n|cffFFFF80Abilities:|r|n-Splash
+}
+
+STRING 3781
+// Units: n02A (Emerald Drake), Name (Name)
+{
+Emerald Drake
+}
+
+STRING 3782
+// Units: n02A (Emerald Drake), Tip (Tooltip - Basic)
+{
+Trains Emerald Drake
+}
+
+STRING 3783
+// Units: h03I (Azure Nest), Ubertip (Tooltip - Extended)
+{
+|cffFFFF80Trains: |cffFFFF00Azure Drake|n|n|cffFFAC00Azure Drake:|r|n|cffFFFF80Attack:|r Chaos (|cffFFFF00250|r rng,|cffFFFF00 33|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00550|r|n|cffFFFF80Abilities:|r|n-Flying|n-Splash Damage|n-Chilling Attack
+}
+
+STRING 3784
+// Units: h05E (Trapper's Hut), Tip (Tooltip - Basic)
+{
+Build Trapper's Hut [|cffffcc00E|r]
+}
+
+STRING 3785
+// Units: h05E (Trapper's Hut), Ubertip (Tooltip - Extended)
+{
+|cffFFFF80Trains: |cffFFFF00Troll Trapper|n|cffFFFF80Upgrades: |cffFFFF001|n|n|cffFFAC00Troll Trapper:|r|n|cffFFFF80Attack:|r Normal (|cffFFFF00325|r rng,|cffFFFF00 38|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF004|r)|n|cffFFFF80Hitpoints: |cffFFFF00600|r|n|cffFFFF80Abilities:|r|n-Ensnare|n-Berserk (|cffFFFF00+200%|r)
+}
+
+STRING 3786
+// Abilities: A0HR (Range Check 675), Hotkey (Hotkey - Normal)
+{
+E
+}
+
+STRING 3790
+// Units: n02Q (Light Archer), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 50 seconds|n|n|cffFFFF80Attack:|r True (|cffFFFF00600|r rng|r,|cffFFFF00 200|r dps)|n|cffFFFF80Armor:|r Unarmored (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF001200|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects|n|n|cff80FF00Heavenly Strike|r|nThis unit deals true damage, which cannot be reduced by armor or resistances.  Deals 50% damage to legendary units and buildings.|n|n|cff80FF00Ascension|r|nEmpowers an allied unit to deal additional true damage.
+}
+
+STRING 3792
+// Units: n02A (Emerald Drake), Ubertip (Tooltip - Extended)
+{
+|n|cffFFFF80Spawn Time:|r 30 seconds|n|n|cffFFFF80Attack:|r Chaos (|cffFFFF00400|r rng|r,|cffFFFF00 46|r dps)|n|cffFFFF80Armor:|r Heavy (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF00600|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Corrosive Breath|r|nReduces enemies armor per hit by 2 (-6 max)|n|n|cff80FF00Splash|r|nDeals splash damage in 150 AoE
+}
+
+STRING 3793
+// Abilities: A0IR (AbilitySilverGladeFirstStage), Name (Name)
+{
+AbilitySilverGladeFirstStage
+}
+
+STRING 3794
+// Buffs/Effects: B02W (), Bufftip (Tooltip)
+{
+Moonshine Blessing
+}
+
+STRING 3795
+// Buffs/Effects: B02W (), Buffubertip (Tooltip - Extended)
+{
+This unit will be healed when attacked.
+}
+
+STRING 3796
+// Buffs/Effects: B02W (), EditorSuffix (Editor Suffix)
+{
+(First Stage)
+}
+
+STRING 3797
+// Abilities: A0IS (Decay), EditorSuffix (Editor Suffix)
+{
+(City of Decay)
+}
+
+STRING 3799
+// Buffs/Effects: B02Y (), Buffubertip (Tooltip - Extended)
+{
+This unit is plagued. It takes damage over time.
+}
+
+STRING 3801
+// Abilities: A05R (Plague), Tip (Tooltip - Normal)
+{
+Plague
+}
+
+STRING 3802
+// Buffs/Effects: B02X (), EditorSuffix (Editor Suffix)
+{
+(City of Decay)
+}
+
+STRING 3803
+// Abilities: A05R (Plague), EditorSuffix (Editor Suffix)
+{
+(Plague Bearer)
+}
+
+STRING 3804
+// Abilities: A0IS (Decay), Ubertip (Tooltip - Normal - Extended)
+{
+Deals 14 spell damage per second to all organic enemy units. Cannot kill units.  Does not stack.
+}
+
+STRING 3805
+// Abilities: A0IS (Decay), Tip (Tooltip - Normal)
+{
+Decay
+}
+
+STRING 3806
+// Abilities: A0IS (Decay), Name (Name)
+{
+Decay
+}
+
+STRING 3807
+// Buffs/Effects: B003 (), Bufftip (Tooltip)
+{
+Plague
+}
+
+STRING 3808
+// Buffs/Effects: B02X (), Bufftip (Tooltip)
+{
+Decay
+}
+
+STRING 3809
+// Buffs/Effects: B02Y (), Bufftip (Tooltip)
+{
+Plague
+}
+
+STRING 3811
+// Buffs/Effects: B02Y (), EditorSuffix (Editor Suffix)
+{
+(Plague Bearer)
+}
+
+STRING 3812
+// Buffs/Effects: B02X (), Buffubertip (Tooltip - Extended)
+{
+This unit is decaying. It takes damage over time.
+}
+
+STRING 3813
+// Units: h02D (Ancient of Wonders), Ubertip (Tooltip - Extended)
+{
+|cffFF8204Legendary Building|r|n|n|cffFFFF80Ability:|cffFFFF00 Call of Nature:|r|nSummons forest spirits which attack enemy units with 50% chance to stun. Whenever a wisp dies, it expodes, causing 200 damage within a range of 350.|n|n|cffFFFF80Cooldown:|cffFFFF00 40 |rseconds
+}
+
+STRING 3814
+// Abilities: A0BS (NAT: Ancient of Wonders (dummy)), Ubertip (Tooltip - Normal - Extended)
+{
+Summon forest spirits which attacks enemy units with 50% chance to stun it and whenever wisp dies it expode causing 200 damage in 350 range|n|n|cffFFFF80Cooldown:|cffFFFF00 40 |rseconds
+}
+
+STRING 3815
+// Units: h07E (Lightforge), Ubertip (Tooltip - Extended)
+{
+|cffFFFF80Trains: |cffFFFF00Light Archer|n|n|cffFFAC00Light Archer|r|n|cffFFFF80Attack:|r True (|cffFFFF00600|r rng,|cffFFFF00 200|r dps)|n|cffFFFF80Armor:|r Unarmored (|cffFFFF005|r)|n|cffFFFF80Hitpoints: |cffFFFF001200|r|n|cffFFFF80Abilities:|r|n-Legendary Spell Resistance (|cffFFFF0070%|r)|n-Immune|n-Heavenly Strike|n-Ascension|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
+}
+
+STRING 3816
+// Units: n02Q (Light Archer), Name (Name)
+{
+Light Archer
+}
+
+STRING 3817
+// Units: n02Q (Light Archer), Tip (Tooltip - Basic)
+{
+Trains Light Archer
+}
+
+STRING 3818
+// Units: h07A (Universal Cube), Name (Name)
+{
+Universal Cube
+}
+
+STRING 3819
+// Units: h07A (Universal Cube), Tip (Tooltip - Basic)
+{
+Upgrade to Universal Cube [|cffffcc00R|r]
+}
+
+STRING 3820
+// Units: h07A (Universal Cube), Ubertip (Tooltip - Extended)
+{
+|cfff0e68cSummons:|r |cffffff00Universal Creature|r|n|n|cffffac00Universal Creature:|r|n|cffffff80Attack: |rMixed|cffffff80 |r(|cffffff00500|r rng,|cffffff00 80|r dps)|n|cffffff80Armor:|r Light (|cffffff006|r)|n|cffFFFF80Hitpoints: |cffFFFF001200|r|n|cffffff80Abilities:|r|n-Celestial Strike|n-Mixed Attack|n-Ricochet Attack|n-Quill Aura (|cffffff0025%|r)|n|n|cfffc7500Use the hotkey to upgrade (or turn off unit production).|r
+}
+
+STRING 3821
+// Units: z004 (Universal Creature), Name (Name)
+{
+Universal Creature
+}
+
+STRING 3822
+// Units: z004 (Universal Creature), Tip (Tooltip - Basic)
+{
+Summons Universal Creature
+}
+
+STRING 3827
+// Abilities: A0IT (Gold), Name (Name)
+{
+Gold
+}
+
+STRING 3828
+// Items: I00I (Gold), Tip (Tooltip - Basic)
+{
+Buy Gold [|cffffcc00C|r]
+}
+
+STRING 3832
+// Items: I000 (Gold (Other)), Name (Name)
+{
+Gold (Other)
+}
+
+STRING 3839
+// Items: I00I (Gold), Description (Description)
+{
+Trade lumber for gold.
+}
+
+STRING 3840
+// Items: I00I (Gold), Ubertip (Tooltip - Extended)
+{
+Trade lumber for gold.
+}
+
+STRING 3841
+// Abilities: A0BM (NAT: Banish (dummy)), Unhotkey (Hotkey - Turn Off)
+{
+C
+}
+
+STRING 3842
+// Abilities: A0IT (Gold), EditorSuffix (Editor Suffix)
+{
+(Item)
+}
+
+STRING 3846
+// Abilities: A0IU (Channel), Tip (Tooltip - Normal)
+{
+Gold
+}
+
+STRING 3847
+// Abilities: A0IU (Channel), Ubertip (Tooltip - Normal - Extended)
+{
+Trade lumber for gold.
+}
+
+STRING 3848
+// Units: n02O (Harpoonist), Name (Name)
+{
+Harpoonist
+}
+
+STRING 3849
+// Units: n02O (Harpoonist), Tip (Tooltip - Basic)
+{
+Hire Harpoonist
+}
+
+STRING 3850
+// Abilities: A0IJ (Hire Harpoonist), Tip (Tooltip - Normal)
+{
+Harpoonist
+}
+
+STRING 3851
+// Abilities: A0IJ (Hire Harpoonist), Name (Name)
+{
+Hire Harpoonist
+}
+
+STRING 3852
+// Units: n02O (Harpoonist), Ubertip (Tooltip - Extended)
+{
+"You will learn to fear me."|n
+|cffFFFF80Attack:|r Pierce (|cffFFFF00800|r rng,|cffFFFF00 200|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF0010|r)|n|cffFFFF80Hitpoints: |cffFFFF001000|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%.|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects.|n|n|cff80FF00Harpoon of Precision|r|nPulls a vulnerable enemy unit closer and ensnares them.|n|n|cff80FF00Health Regeneration|r|nPassively regenerates 10 hp per second.|n|n|cfffc7500Mercenaries provide income when purchased.|r
+}
+
+STRING 3853
+// Abilities: A0IJ (Hire Harpoonist), Ubertip (Tooltip - Normal - Extended)
+{
+"You will learn to fear me."|n
+|cffFFFF80Attack:|r Pierce (|cffFFFF00800|r rng,|cffFFFF00 200|r dps)|n|cffFFFF80Armor:|r Medium (|cffFFFF0010|r)|n|cffFFFF80Hitpoints: |cffFFFF001000|r|n|cffFFFF80Abilities:|r|n|n|cff80FF00Legendary Spell Resistance|r|nSpell damage done to this unit is reduced by 70%.|n|n|cff80FF00Immune|r|nThis unit is immune to certain negative effects.|n|n|cff80FF00Harpoon of Precision|r|nPulls a vulnerable enemy unit closer and ensnares them.|n|n|cff80FF00Health Regeneration|r|nPassively regenerates 10 hp per second.
 }
 
