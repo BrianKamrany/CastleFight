@@ -429,8 +429,20 @@ namespace War3Map.Template.Source
             int idAttacker = GetUnitTypeId(uAttacker);
             unit uVictim = GetTriggerUnit();
             int idVictim = GetUnitTypeId(uVictim);
+            attacktype attacktype = BlzGetEventAttackType();
+            damagetype damagetype = BlzGetEventDamageType();
+            weapontype weapontype = BlzGetEventWeaponType();
+            float eventdamage = GetEventDamage();
 
-            if (idAttacker == ID4.LightArcher)
+            if (idAttacker == ID4.creatureOfTheUniverse && MathRound(eventdamage) == 1)
+            {
+                player p = GetOwningPlayer(uAttacker);
+                PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
+
+                attacktype attackType = ID4.attackTypes[GetRandomInt(0, ID4.attackTypes.Length - 1)];
+                UnitDamageTarget(uAttacker, uVictim, 200f, false, false, attackType, DAMAGE_TYPE_UNKNOWN, WEAPON_TYPE_WHOKNOWS);
+            }
+            else if (idAttacker == ID4.LightArcher && MathRound(eventdamage) == 1)
             {
                 if (lastAttackerDamagerAscended != null && lastAttackerDamagerAscended == uAttacker)
                     return;
@@ -452,9 +464,7 @@ namespace War3Map.Template.Source
                     SetUnitLifeBJ(uVictim, GetUnitStateSwap(UNIT_STATE_LIFE, uVictim) - damage);
                 } else
                 {
-                    player p = GetOwningPlayer(uAttacker);
-                    PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
-                    UnitDamageTarget(pInfo.BlzBuilder, uVictim, 1000, true, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_DIVINE, WEAPON_TYPE_WHOKNOWS);
+                    UnitDamageTarget(uAttacker, uVictim, 1000, false, false, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_DIVINE, WEAPON_TYPE_WHOKNOWS);
                 }
 
                 General.InvokeDelayed(() =>
@@ -462,8 +472,13 @@ namespace War3Map.Template.Source
                     lastAttackerDamagerAscended = null;
                 }, 0.1f);
             }
-            else if (UnitHasBuffBJ(uAttacker, ID4.AscensionBuff))
+            else if (UnitHasBuffBJ(uAttacker, ID4.AscensionBuff) && MathRound(eventdamage) != 0 && MathRound(eventdamage) != 1000)
             {
+                /*General.Error("" + attacktype);
+                General.Error("" + damagetype);
+                General.Error("" + weapontype);
+                General.Error("" + eventdamage);*/
+
                 if (lastAttackerDamagerAscended2 != null && lastAttackerDamagerAscended2 == uAttacker)
                     return;
 
@@ -482,9 +497,7 @@ namespace War3Map.Template.Source
                 }
                 else
                 {
-                    player p = GetOwningPlayer(uAttacker);
-                    PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
-                    UnitDamageTarget(pInfo.BlzBuilder, uVictim, 1000, true, true, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_DIVINE, WEAPON_TYPE_WHOKNOWS);
+                    UnitDamageTarget(uAttacker, uVictim, 1000, false, false, ATTACK_TYPE_CHAOS, DAMAGE_TYPE_DIVINE, WEAPON_TYPE_WHOKNOWS);
                 }
 
                 General.InvokeDelayed(() =>
@@ -551,12 +564,6 @@ namespace War3Map.Template.Source
                 {
                     IssueImmediateOrder(uVictim, "spiritwolf");
                 }
-            }
-            else if (idAttacker == ID4.creatureOfTheUniverse)
-            {
-                attacktype attackType = ID4.attackTypes[GetRandomInt(0, ID4.attackTypes.Length - 1)];
-                UnitDamageTarget(uAttacker, uVictim, 80f, false, true, attackType, DAMAGE_TYPE_UNKNOWN, WEAPON_TYPE_WHOKNOWS);
-                UnitInfo.ReorderUnitDelayed(uAttacker);
             }
             else if (idAttacker == ID.Keeper && !(idAttacker == ID2.Tentacle || idVictim == ID2.Tentacle))
             {
@@ -878,11 +885,9 @@ namespace War3Map.Template.Source
             else if (id == ID4.creatureOfTheUniverse)
             {
                 unit uTarget = GetSpellTargetUnit();
-                int uTargetType = GetUnitTypeId(uTarget);
-                float x = GetUnitX(uTarget);
-                float y = GetUnitY(uTarget);
-                Explosion.Spawn(u, 100, x, y, 150, effectModel1: Models.Starfall);
-                UnitInfo.ReorderUnitDelayed(u);
+                player p = GetOwningPlayer(u);
+                Buff.CastOnTarget(uTarget, ID4.celestialStrike, asPlayer: p, EnergyShieldApplies: false, missileOriginUnit: u);
+                UnitInfo.ReorderUnit(u);
             }
             else if(id == ID.HolyWarrior)
             {

@@ -10,8 +10,8 @@ namespace War3Map.Template.Source
 {
     class General
     {
-        //public static bool DebugMode = false;
-        public static bool DebugMode = true;
+        public static bool DebugMode = false;
+        //public static bool DebugMode = true;
 
         public static readonly float CliffHeight = 128f;
         public static readonly float PI = (float)System.Math.PI;
@@ -126,6 +126,16 @@ namespace War3Map.Template.Source
         {
             var timer = CreateTimer();
             TimerStart(timer, delay, false, () =>
+            {
+                DestroyTimer(timer);
+                func();
+            });
+        }
+
+        public static void InvokeDelayedHardcoded(System.Action func)
+        {
+            var timer = CreateTimer();
+            TimerStart(timer, 0.10f, false, () =>
             {
                 DestroyTimer(timer);
                 func();

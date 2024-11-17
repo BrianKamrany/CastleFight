@@ -501,6 +501,17 @@ namespace War3Map.Template.Source
                     UnitAddAbility(AllTrainedUnits[i], ID.AbilityPP20PercDmg);
                 }
             }
+            if (id == ID2.RepairGoblin)
+            {
+                for (int i = AllTrainedUnits.Count - 1; i >= 0; i--)
+                {
+                    UnitApplyTimedLife(AllTrainedUnits[i], ID2.BuffTimedLife, 99f);
+                }
+            }
+            if (id == ID4.amazon)
+            {
+                MapInit.turnToNight();
+            }
 
             /*if (id == ID.Giant)
             {
@@ -524,7 +535,8 @@ namespace War3Map.Template.Source
                     Sync.OnStructureFinishedTraining(u, tempList);
                 }, 2f);
             }
-            else*/ if (id == ID.Assassin1 || id == ID.Assassin2)
+            else*/
+            if (id == ID.Assassin1 || id == ID.Assassin2)
             {
                 for (int i = AllTrainedUnits.Count - 1; i >= 0; i--)
                 {
@@ -537,17 +549,6 @@ namespace War3Map.Template.Source
                         UnitInfo.ReorderUnitMove(temp);
                     }, 1f);
                 }
-            }
-            else if (id == ID2.RepairGoblin)
-            {
-                for (int i = AllTrainedUnits.Count - 1; i >= 0; i--)
-                {
-                    UnitApplyTimedLife(AllTrainedUnits[i], ID2.BuffTimedLife, 99f);
-                }
-            }
-            else if (id == ID4.amazon)
-            {
-                MapInit.turnToNight();
             }
             else
             {

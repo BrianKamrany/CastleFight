@@ -280,11 +280,25 @@ namespace War3Map.Template.Source
                     General.Debug("NumActivePlayers " + PlayerInfo.NumActivePlayers, 10f);
                     General.Debug("NumInvolvedPlayers " + PlayerInfo.NumInvolvedPlayers, 10f);*/
 
-                    string blzId = "n02O";
+                    string blzId = "n02Q";
                     for (int i = 0; i < 1; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);
+                        unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3800, 1000, 0f);
+                        //unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3250, 450, 0f);
+                        UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
+                        /*General.InvokeDelayed(() =>
+                        {
+                            Buff.CastOnTarget(unit, ID4.AscensionBuff);
+                        }, 1f);*/
+                    }
+
+                    string blzId2 = "hfoo";
+                    for (int i = 0; i < 2; i++)
+                    {
+                        General.Debug("Spawning " + blzId2, 5f);
+                        int unitBlzId = FourCC(blzId2);
                         unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3800, 1000, 0f);
                         //unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3250, 450, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
@@ -302,20 +316,20 @@ namespace War3Map.Template.Source
                         //unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3250, 450, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }*/
-                    string blzId2 = "n01O";
+                    string blzId3 = "hfoo";
                     for (int i = 0; i < 2; i++)
                     {
-                        General.Debug("Spawning " + blzId2, 5f);
-                        int unitBlzId = FourCC(blzId2);
+                        General.Debug("Spawning " + blzId3, 5f);
+                        int unitBlzId = FourCC(blzId3);
                         //unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2100, -450, 0f);
                         unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2800, 1000, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }/**/
-                     string blzId3 = "h09T";
+                     string blzId4 = "h09T";
                      for (int i = 0; i < 10; i++)
                      {
-                         General.Debug("Spawning " + blzId3, 5f);
-                         int unitBlzId = FourCC(blzId3);
+                         General.Debug("Spawning " + blzId4, 5f);
+                         int unitBlzId = FourCC(blzId4);
                          unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2400, 1000, 0f);
                          //unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3250, 450, 0f);
                          UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);

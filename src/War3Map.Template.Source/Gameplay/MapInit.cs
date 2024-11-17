@@ -212,14 +212,18 @@ namespace War3Map.Template.Source
 
         public static void turnToNight()
         {
-            SetTimeOfDay(0);
-            SuspendTimeOfDay(true);
+            General.InvokeDelayedHardcoded(new Action(() => {
+                SetTimeOfDay(0);
+                SuspendTimeOfDay(true);
+            }));
         }
 
         public static void turnToDay()
         {
-            SetTimeOfDay(12.1f);
-            SuspendTimeOfDay(true);
+            General.InvokeDelayedHardcoded(new Action(() => {
+                SetTimeOfDay(12.1f);
+                SuspendTimeOfDay(true);
+            }));
         }
     }
 }

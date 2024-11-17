@@ -620,6 +620,7 @@ namespace War3Map.Template.Source
 
         static public readonly Dictionary<int, int> AbilityToOrderId = new Dictionary<int, int>()
         {
+            { ID4.celestialStrike, OrderId("firebolt") },
             { ID4.AbilitySilverGladeFirstStage, OrderId("bloodlust") },
             { ID.AbilityGjallarhornBloodlust, OrderId("bloodlust") },
             { ID.AbilityPrayerDummy1, OrderId("purge") },
@@ -796,6 +797,7 @@ namespace War3Map.Template.Source
         static public readonly int bastionOfHellUnit = FourCC("u00M");
         static public readonly int UniversalCube = FourCC("h07A");
         static public readonly int creatureOfTheUniverse = FourCC("z004");
+        static public readonly int celestialStrike = FourCC("A0IV");
         static public readonly int greaterDemonCage = FourCC("h026");
         static public readonly int mountainGiant = FourCC("e00F");
         static public readonly int mortar = FourCC("hmtm");
