@@ -93,11 +93,15 @@ namespace War3Map.Template.Source
             }
             else if (id == ID.AvengingSpirit1)
             {
-                SetUnitLifeBJ(uKiller, GetUnitStateSwap(UNIT_STATE_MAX_LIFE, uKiller) * 1.14f);
+                float currentLife = GetUnitStateSwap(UNIT_STATE_LIFE, uKiller);
+                float adjustment = GetUnitStateSwap(UNIT_STATE_MAX_LIFE, uKiller) * .14f;
+                SetUnitLifeBJ(uKiller, currentLife + adjustment);
             }
             else if (id == ID.avatarofVengeance)
             {
-                SetUnitLifeBJ(uKiller, GetUnitStateSwap(UNIT_STATE_MAX_LIFE, uKiller) * 1.2f);
+                float currentLife = GetUnitStateSwap(UNIT_STATE_LIFE, uKiller);
+                float adjustment = GetUnitStateSwap(UNIT_STATE_MAX_LIFE, uKiller) * .2f;
+                SetUnitLifeBJ(uKiller, currentLife + adjustment);
             }
             else if (id == ID2.Vampire)
             {

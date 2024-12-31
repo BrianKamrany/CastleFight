@@ -281,7 +281,7 @@ namespace War3Map.Template.Source
                     General.Debug("NumInvolvedPlayers " + PlayerInfo.NumInvolvedPlayers, 10f);*/
 
                     string blzId = "n02Q";
-                    for (int i = 0; i < 1; i++)
+                    for (int i = 0; i < 0; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);

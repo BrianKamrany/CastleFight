@@ -71,7 +71,7 @@ namespace War3Map.Template.Source
             {
                 unit u = GetManipulatingUnit();
                 player p = GetOwningPlayer(u);
-                AdjustPlayerStateBJ(200, p, PLAYER_STATE_RESOURCE_GOLD);
+                AdjustPlayerStateBJ(150, p, PLAYER_STATE_RESOURCE_GOLD);
                 RemoveItem(it);
             }
             else if (itemID == ID2.ItemLightningOrb)
