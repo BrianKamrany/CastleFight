@@ -289,6 +289,7 @@ namespace War3Map.Template.Source
             {FourCC("h071"), FourCC("e00G")},
             {FourCC("h02P"), FourCC("o009")},
             {FourCC("h04S"), FourCC("n01G")},
+            {FourCC("h07F"), FourCC("n02R")},
             {FourCC("h029"), FourCC("o002")},
             {FourCC("h06D"), FourCC("n02G")},
             {FourCC("h025"), FourCC("n00L")},
@@ -692,6 +693,7 @@ namespace War3Map.Template.Source
         };
 
         static public readonly Dictionary<int, int> StructureUpgradesTo_R = new Dictionary<int, int>() {
+            {FourCC("h04S"), FourCC("h07F")},
             {FourCC("h08Y"), FourCC("h07E")},
             {FourCC("h05X"), FourCC("h09J")},
             {FourCC("n02C"), FourCC("h002")},
@@ -813,6 +815,8 @@ namespace War3Map.Template.Source
         static public readonly int AbilityCityofDecay = FourCC("A0IS"); // old A01T
         static public readonly int amazon = FourCC("e004");
         static public readonly int ItemGold = FourCC("I00I");
+        static public readonly int fellhound = FourCC("n01G");
+        static public readonly int hellhound = FourCC("n02R");
     }
 
     static class LightningCode

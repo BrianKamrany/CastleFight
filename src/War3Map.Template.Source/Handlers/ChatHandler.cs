@@ -280,8 +280,8 @@ namespace War3Map.Template.Source
                     General.Debug("NumActivePlayers " + PlayerInfo.NumActivePlayers, 10f);
                     General.Debug("NumInvolvedPlayers " + PlayerInfo.NumInvolvedPlayers, 10f);*/
 
-                    string blzId = "n02Q";
-                    for (int i = 0; i < 0; i++)
+                    string blzId = "n02R";
+                    for (int i = 0; i < 1; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);
@@ -295,7 +295,7 @@ namespace War3Map.Template.Source
                     }
 
                     string blzId2 = "hfoo";
-                    for (int i = 0; i < 2; i++)
+                    for (int i = 0; i < 3; i++)
                     {
                         General.Debug("Spawning " + blzId2, 5f);
                         int unitBlzId = FourCC(blzId2);
@@ -316,8 +316,8 @@ namespace War3Map.Template.Source
                         //unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3250, 450, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }*/
-                    string blzId3 = "hfoo";
-                    for (int i = 0; i < 2; i++)
+                    string blzId3 = "n01Y";
+                    for (int i = 0; i < 3; i++)
                     {
                         General.Debug("Spawning " + blzId3, 5f);
                         int unitBlzId = FourCC(blzId3);
