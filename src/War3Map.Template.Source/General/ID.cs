@@ -376,6 +376,7 @@ namespace War3Map.Template.Source
             {FourCC("h039"), FourCC("h03A")},
             {FourCC("h031"), FourCC("o005")},
             {FourCC("h00J"), FourCC("n004")},
+            {FourCC("h07G"), FourCC("n02S")},
             {FourCC("h04Z"), FourCC("n01K")},
             {FourCC("h05X"), FourCC("h06T")},
             {FourCC("h01K"), FourCC("u005")},
@@ -753,7 +754,8 @@ namespace War3Map.Template.Source
             {FourCC("h00F"), FourCC("h032")},
             {FourCC("h002"), FourCC("h00Q")},
             {FourCC("h00Q"), FourCC("h00R")},
-            {FourCC("h00J"), FourCC("h05F")},
+            {FourCC("h00J"), FourCC("h07G")},
+            {FourCC("h07G"), FourCC("h05F")},
             {FourCC("h04Z"), FourCC("h03M")},
             {FourCC("h01K"), FourCC("h04B")},
             {FourCC("h04B"), FourCC("h055")},
@@ -815,8 +817,9 @@ namespace War3Map.Template.Source
         static public readonly int AbilityCityofDecay = FourCC("A0IS"); // old A01T
         static public readonly int amazon = FourCC("e004");
         static public readonly int ItemGold = FourCC("I00I");
-        static public readonly int fellhound = FourCC("n01G");
+        static public readonly int felhound = FourCC("n01G");
         static public readonly int hellhound = FourCC("n02R");
+        static public readonly int snapdragon = FourCC("n02S");
     }
 
     static class LightningCode
