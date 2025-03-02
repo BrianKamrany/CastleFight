@@ -352,15 +352,15 @@ namespace War3Map.Template.Source
                         unit building = CreateUnit(PlayerInfo.Players[0].BlzPlayer, buildingBlzId, -3800, 1000, 0f);
                         IssueImmediateOrderById(building, ID.StructureTrainUnit[buildingBlzId]);
                     }*/
-                    string blzId = "h04I";
-                    for (int i = 0; i < 0; i++)
+                    string blzId = "o00F";
+                    for (int i = 0; i < 2; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);
                         unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3800, 1000, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }/**/
-                    string blzId2 = "h03C";
+                    string blzId2 = "hfoo";
                     //string blzId2 = "h03A";
                     for (int i = 0; i < 10; i++)
                     {
