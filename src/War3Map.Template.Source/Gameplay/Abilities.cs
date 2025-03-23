@@ -2145,9 +2145,15 @@ namespace War3Map.Template.Source
             {
                 summonedToRealUnit(unitSummoned);
             }
+            else if (idSummoned == ID.GreaterWaterElemental)
+            {
+                unit newUnit = summonedToRealUnit(unitSummoned);
+                UnitRemoveAbility(newUnit, ID.AbilityWaterIllusions);
+                //UnitInfo.ReorderUnit(newUnit);
+            }
         }
 
-        public void summonedToRealUnit(unit unitSummoned)
+        public unit summonedToRealUnit(unit unitSummoned)
         {
             player player = GetOwningPlayer(unitSummoned);
             float x = GetUnitX(unitSummoned);
@@ -2155,6 +2161,7 @@ namespace War3Map.Template.Source
             RemoveUnit(unitSummoned);
             unit unitReplacement = CreateUnit(player, GetUnitTypeId(unitSummoned), x, y, 0f);
             UnitInfo.registerNewAdhocUnit(unitReplacement, summoned: true);
+            return unitReplacement;
         }
     }
 }

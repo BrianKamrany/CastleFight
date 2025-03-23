@@ -115,7 +115,7 @@ namespace War3Map.Template.Source
             NumRaceBans = 0;
             TimeLimit = 2100;
             string col = "|cffffcc00";
-            General.MsgAll("Default modes: " + col + "2 rounds, Unique random races, 35min time limit.|r");
+            //General.MsgAll("Default modes: " + col + "2 rounds, Unique random races, 35min time limit.|r");
             if (SkipTimer)
             {
                 MapInit.Instance.TimeElapsedModeSelection();
@@ -152,7 +152,7 @@ namespace War3Map.Template.Source
                 if (tokens[i] == "artillery")
                 {
                     //NoArtillery = false;
-                    General.MsgAll("Note: " + col + "Artillery is not currently supported.|r");
+                    //General.MsgAll("Note: " + col + "Artillery is not currently supported.|r");
                     //General.MsgAll("Mode: " + col + "Artillery|r");
                     //AnyModesEntered = true;
                 }
@@ -163,25 +163,25 @@ namespace War3Map.Template.Source
                 }
                 else if (tokens[i] == "desync")
                 {
-                    General.MsgAll("Mode: " + col + "buildings cannot be synced|r");
+                    //General.MsgAll("Mode: " + col + "buildings cannot be synced|r");
                     desync = true;
                     AnyModesEntered = true;
                 }
                 else if (tokens[i] == "noulti")
                 {
-                    General.MsgAll("Mode: " + col + "no ultimate builder|r");
+                    //General.MsgAll("Mode: " + col + "no ultimate builder|r");
                     noulti = true;
                     AnyModesEntered = true;
                 }
                 else if (tokens[i] == "ur")
                 {
-                    General.MsgAll("Mode: " + col + "Unique races|r");
+                    //General.MsgAll("Mode: " + col + "Unique races|r");
                     UniqueRaces = true;
                     AnyModesEntered = true;
                 }
                 else if (tokens[i] == "treasurebox")
                 {
-                    General.MsgAll("Mode: " + col + "Treasure boxes|r");
+                    //General.MsgAll("Mode: " + col + "Treasure boxes|r");
                     NoTreasureBox = false;
                     AnyModesEntered = true;
                 }
@@ -193,7 +193,7 @@ namespace War3Map.Template.Source
                 }*/
                 else if (tokens[i] == "hu")
                 {
-                    General.MsgAll("Mode: " + col + "Enemy ultimate builder structures hidden|r");
+                    //General.MsgAll("Mode: " + col + "Enemy ultimate builder structures hidden|r");
                     KnownUlti = false;
                     AnyModesEntered = true;
                 }
@@ -202,7 +202,7 @@ namespace War3Map.Template.Source
                     AnyModesEntered = true;
                     RandomRaces = true;
                     AllUlti = false;
-                    General.MsgAll("Mode: "+ col + "Random races|r");
+                    //General.MsgAll("Mode: "+ col + "Random races|r");
                     tokens[i] = tokens[i].Remove(0, 2).Trim();
                     int temp;
                     if (int.TryParse(tokens[i], out temp) && temp > 0)
@@ -212,7 +212,7 @@ namespace War3Map.Template.Source
                             temp = 9;
                         }
                         NumRounds = temp;
-                        General.MsgAll(col + NumRounds + " rounds.");
+                        //General.MsgAll(col + NumRounds + " rounds.");
                     }
                 }
                 else if (tokens[i].StartsWith("pr") || tokens[i].StartsWith("dr"))
@@ -220,7 +220,7 @@ namespace War3Map.Template.Source
                     AnyModesEntered = true;
                     RandomRaces = false;
                     AllUlti = false;
-                    General.MsgAll("Mode: "+ col + "Pick races|r");
+                    //General.MsgAll("Mode: "+ col + "Pick races|r");
                     tokens[i] = tokens[i].Remove(0, 2).Trim();
                     int temp;
                     if (int.TryParse(tokens[i], out temp) && temp > 0)
@@ -230,14 +230,14 @@ namespace War3Map.Template.Source
                             temp = 9;
                         }
                         NumRounds = temp;
-                        General.MsgAll(col + NumRounds + " rounds.");
+                        //General.MsgAll(col + NumRounds + " rounds.");
                     }
                 }
                 else if (tokens[i].StartsWith("blti") || tokens[i].StartsWith("ulti"))
                 {
                     AnyModesEntered = true;
                     AllUlti = true;
-                    General.MsgAll("Mode: " + col + "Only ultimate builders|r");
+                    //General.MsgAll("Mode: " + col + "Only ultimate builders|r");
                     tokens[i] = tokens[i].Remove(0, 4).Trim();
                     int temp;
                     if (int.TryParse(tokens[i], out temp) && temp > 0)
@@ -247,14 +247,14 @@ namespace War3Map.Template.Source
                             temp = 9;
                         }
                         NumRounds = temp;
-                        General.MsgAll(col + NumRounds + " rounds.");
+                        //General.MsgAll(col + NumRounds + " rounds.");
                     }
                 }
                 else if (tokens[i].StartsWith("um"))
                 {
                     AnyModesEntered = true;
                     AllUlti = true;
-                    General.MsgAll("Mode: " + col + "Only ultimate builders|r");
+                    //General.MsgAll("Mode: " + col + "Only ultimate builders|r");
                     tokens[i] = tokens[i].Remove(0, 2).Trim();
                     int temp;
                     if (int.TryParse(tokens[i], out temp) && temp > 0)
@@ -264,7 +264,7 @@ namespace War3Map.Template.Source
                             temp = 9;
                         }
                         NumRounds = temp;
-                        General.MsgAll(col + NumRounds + " rounds.");
+                        //General.MsgAll(col + NumRounds + " rounds.");
                     }
                 }
                 else if (tokens[i].StartsWith("ban"))
@@ -281,19 +281,19 @@ namespace War3Map.Template.Source
                         }
                         NumRaceBans = temp;
                     }
-                    General.MsgAll(col + NumRaceBans + " |rraces will be banned per team.");
+                    //General.MsgAll(col + NumRaceBans + " |rraces will be banned per team.");
                 }
                 else if (tokens[i].StartsWith("nomerc") || tokens[i].StartsWith("nm"))
                 {
                     AnyModesEntered = true;
                     noMercenaries = true;
-                    General.MsgAll("No mercenaries.");
+                    //General.MsgAll("No mercenaries.");
                 }
                 else if (tokens[i].StartsWith("ht"))
                 {
                     AnyModesEntered = true;
                     highTaxes = true;
-                    General.MsgAll("High taxes.");
+                    //General.MsgAll("High taxes.");
                 }
                 else if (tokens[i].StartsWith("it"))
                 {
@@ -311,7 +311,7 @@ namespace War3Map.Template.Source
                         }
                         AnyModesEntered = true;
                         IncomeInterval = temp;
-                        General.MsgAll("Income interval set to " + col + IncomeInterval + "|r");
+                        //General.MsgAll("Income interval set to " + col + IncomeInterval + "|r");
                     }
                 }
                 else if (tokens[i].StartsWith("mp"))
@@ -328,7 +328,7 @@ namespace War3Map.Template.Source
                         mp = temp;
                         ExtraPlayersWest = mp - 1;
                         ExtraPlayersEast = mp - 1;
-                        General.MsgAll("Extra players added (both sides): " + col + ExtraPlayersWest + "|r");
+                        //General.MsgAll("Extra players added (both sides): " + col + ExtraPlayersWest + "|r");
                     }
                 }
                 else if (tokens[i].StartsWith("addwest"))
@@ -343,7 +343,7 @@ namespace War3Map.Template.Source
                         }
                         AnyModesEntered = true;
                         ExtraPlayersWest = temp;
-                        General.MsgAll("Extra players added (west side): " + col + ExtraPlayersWest + "|r");
+                        //General.MsgAll("Extra players added (west side): " + col + ExtraPlayersWest + "|r");
                     }
                 }
                 else if (tokens[i].StartsWith("addeast"))
@@ -358,7 +358,7 @@ namespace War3Map.Template.Source
                         }
                         AnyModesEntered = true;
                         ExtraPlayersEast = temp;
-                        General.MsgAll("Extra players added (east side): " + col + ExtraPlayersEast + "|r");
+                        //General.MsgAll("Extra players added (east side): " + col + ExtraPlayersEast + "|r");
                     }
                 }
                 else if (tokens[i].StartsWith("srg"))
@@ -369,7 +369,7 @@ namespace War3Map.Template.Source
                     {
                         AnyModesEntered = true;
                         StartGold = temp;
-                        General.MsgAll("Starting gold set to " + col + StartGold + "|r");
+                        //General.MsgAll("Starting gold set to " + col + StartGold + "|r");
                     }
                 }
                 else if (tokens[i].StartsWith("srl"))
@@ -380,7 +380,7 @@ namespace War3Map.Template.Source
                     {
                         AnyModesEntered = true;
                         StartLumber = temp;
-                        General.MsgAll("Starting lumber set to " + col + StartLumber + "|r");
+                        //General.MsgAll("Starting lumber set to " + col + StartLumber + "|r");
                     }
                 }
                 else if (tokens[i].StartsWith("sru"))
@@ -395,7 +395,7 @@ namespace War3Map.Template.Source
                         }
                         AnyModesEntered = true;
                         StartFood = temp;
-                        General.MsgAll("Starting legendary limit set to " + col + StartFood + "|r");
+                        //General.MsgAll("Starting legendary limit set to " + col + StartFood + "|r");
                     }
                 }
                 else if (tokens[i].StartsWith("gld"))
@@ -409,12 +409,12 @@ namespace War3Map.Template.Source
                         {
                             temp = 9999;
                         }
-                        General.MsgAll("Time limit: " + col + temp + " minutes|r");
+                        //General.MsgAll("Time limit: " + col + temp + " minutes|r");
                         TimeLimit = temp * 60f;
                     }
                     else
                     {
-                        General.MsgPlayer(ModeSelectionPlayer.BlzPlayer, "Correct format is: "+col+"-gld[15,9999]|r   for example  "+col+"-gld35|r  for max. 35 minutes per round.");
+                        //General.MsgPlayer(ModeSelectionPlayer.BlzPlayer, "Correct format is: "+col+"-gld[15,9999]|r   for example  "+col+"-gld35|r  for max. 35 minutes per round.");
                     }
                 }
             }
