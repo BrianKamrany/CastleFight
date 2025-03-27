@@ -488,7 +488,7 @@ namespace War3Map.Template.Source
 
                 lastAttackerDamagerAscended2 = uAttacker;
 
-                float damage = 100;
+                float damage = 150;
                 if (IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) || GetUnitAbilityLevel(uVictim, ID.LegendaryAbility) > 0)
                 {
                     damage = damage / 2;
