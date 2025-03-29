@@ -17,7 +17,7 @@ namespace War3Map.Template.Source
         static public bool NoTreasureBox = true;
         static public bool RandomRaces = true;
         static public bool desync = false;
-        static public bool noulti = false;
+        static public bool noulti = true;
         static public bool UniqueRaces = false;
         //static public bool Taxes = true;
         static public bool Statues = false;
@@ -167,10 +167,10 @@ namespace War3Map.Template.Source
                     desync = true;
                     AnyModesEntered = true;
                 }
-                else if (tokens[i] == "noulti")
+                else if (tokens[i] == "ult")
                 {
                     //General.MsgAll("Mode: " + col + "no ultimate builder|r");
-                    noulti = true;
+                    noulti = false;
                     AnyModesEntered = true;
                 }
                 else if (tokens[i] == "ur")

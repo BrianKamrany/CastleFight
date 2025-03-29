@@ -54,7 +54,7 @@ namespace War3Map.Template.Source
                 "|cffffcc00-hu|r: Ultimate builder information is hidden for enemies.\n" +
                 "|cffffcc00-skip|r: Skip the remaining waiting time & begin game.\n" +
                 "|cffffcc00-desync|r: buildings cannot be synced.\n" +
-                "|cffffcc00-noulti|r: no ultimate builder.\n" +
+                "|cffffcc00-ult|r: Enables the ultimate builder.\n" +
                 "|cffffcc00-mp2|r: Add one player on both sides (team controlled).\n" +
                 "|cffffcc00-mp3|r: Add two players on both sides (team controlled).\n" +
                 "|cffffcc00-addwestX|r: Add X players on west side (team controlled).\n" +
