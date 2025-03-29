@@ -820,6 +820,9 @@ namespace War3Map.Template.Source
         static public readonly int felhound = FourCC("n01G");
         static public readonly int hellhound = FourCC("n02R");
         static public readonly int snapdragon = FourCC("n02S");
+        static public readonly int ancientHydra = FourCC("n01P");
+        static public readonly int twoHydra = FourCC("n01Q");
+        static public readonly int threeHydra = FourCC("n01R");
     }
 
     static class LightningCode

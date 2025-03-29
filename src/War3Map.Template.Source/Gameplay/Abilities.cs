@@ -2145,6 +2145,14 @@ namespace War3Map.Template.Source
             {
                 summonedToRealUnit(unitSummoned);
             }
+            else if (idSummoned == ID4.twoHydra)
+            {
+                summonedToRealUnit(unitSummoned);
+            }
+            else if (idSummoned == ID4.threeHydra)
+            {
+                summonedToRealUnit(unitSummoned);
+            }
             else if (idSummoned == ID.GreaterWaterElemental)
             {
                 unit newUnit = summonedToRealUnit(unitSummoned);
