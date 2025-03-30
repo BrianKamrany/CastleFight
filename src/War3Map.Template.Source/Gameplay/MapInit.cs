@@ -104,7 +104,7 @@ namespace War3Map.Template.Source
             General.MsgAll("1) Replaced syncing with stashing.  Units get stored in structures and then released.  Production is not lost!", duration);
             General.MsgAll("2) Structures can be upgraded using a hotkey.  No need to cancel production first!", duration);
             General.MsgAll("3) Added an unholy aura item.  Orb of Lightning now has global range!", duration);
-            General.MsgAll("4) Added one legendary unit, one legendary special, and three new units.  More to come!", duration);
+            General.MsgAll("4) Added 1 legendary unit, 1 legendary special, and 5 new units.  More to come!", duration);
             General.MsgAll("5) Ultimate builders always roll 1 legendary unit, 1 legendary special, and 2 specials.", duration);
             General.MsgAll(" ");
             General.MsgAll(" ");

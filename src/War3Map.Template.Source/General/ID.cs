@@ -823,6 +823,7 @@ namespace War3Map.Template.Source
         static public readonly int ancientHydra = FourCC("n01P");
         static public readonly int twoHydra = FourCC("n01Q");
         static public readonly int threeHydra = FourCC("n01R");
+        static public readonly int tank = FourCC("h06T");
     }
 
     static class LightningCode

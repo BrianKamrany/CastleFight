@@ -400,11 +400,20 @@ namespace War3Map.Template.Source
             if (uTrained == null)
             {
                 General.Error("Trained unit was null");
+                return;
             }
-            else
+
+            if (id == ID2.RepairGoblin)
             {
-                UnitInfo.RegisterNewUnit(uTrained);
+                SetUnitInvulnerable(uTrained, true);
+                UnitAddAbility(uTrained, ID.AbilityRallypoint);
+                UnitApplyTimedLife(uTrained, ID2.BuffTimedLife, 40f);
+                UnitInfo.ReorderUnit(uTrained);
+                IssueImmediateOrderById(u, id);
+                return;
             }
+
+            UnitInfo.RegisterNewUnit(uTrained);
 
             bool sacrificedUnit = Sacrifice.SacrificeUnit(uTrained, p);
             Sync.ReleaseWaitingUnitsForStructure(u);
@@ -430,6 +439,7 @@ namespace War3Map.Template.Source
             {
                 SetUnitInvulnerable(uTrained, false);
             }
+
             ShowUnitShow(uTrained);
 
             //Unit info register is called first so we do all these unit replacements here
@@ -499,13 +509,6 @@ namespace War3Map.Template.Source
                     UnitAddAbility(AllTrainedUnits[i], ID.AbilityPPItemHP);
                     UnitAddAbility(AllTrainedUnits[i], ID.AbilityPPItem2Armor);
                     UnitAddAbility(AllTrainedUnits[i], ID.AbilityPP20PercDmg);
-                }
-            }
-            if (id == ID2.RepairGoblin)
-            {
-                for (int i = AllTrainedUnits.Count - 1; i >= 0; i--)
-                {
-                    UnitApplyTimedLife(AllTrainedUnits[i], ID2.BuffTimedLife, 99f);
                 }
             }
             if (id == ID4.amazon)
