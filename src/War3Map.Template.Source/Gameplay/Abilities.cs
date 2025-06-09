@@ -438,7 +438,12 @@ namespace War3Map.Template.Source
             weapontype weapontype = BlzGetEventWeaponType();
             float eventdamage = GetEventDamage();
 
-            if (idAttacker == ID4.creatureOfTheUniverse && MathRound(eventdamage) == 1)
+            if (idVictim == ID.GreaterWindElemental && eventdamage > 0)
+            {
+                float mana = GetUnitStateSwap(UNIT_STATE_MANA, uVictim);
+                SetUnitManaBJ(uVictim, mana + eventdamage);
+            }
+            else if (idAttacker == ID4.creatureOfTheUniverse && MathRound(eventdamage) == 1)
             {
                 player p = GetOwningPlayer(uAttacker);
                 PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
@@ -453,7 +458,7 @@ namespace War3Map.Template.Source
 
                 lastAttackerDamagerAscended = uAttacker;
 
-                float damage = 600;
+                float damage = 300;
                 if (IsUnitType(uVictim, UNIT_TYPE_STRUCTURE) || GetUnitAbilityLevel(uVictim, ID.LegendaryAbility) > 0)
                 {
                     damage = damage / 2;

@@ -325,6 +325,7 @@ namespace War3Map.Template.Source
             {FourCC("h03J"), FourCC("o00A")},
             {FourCC("h04F"), FourCC("n018")},
             {FourCC("h03U"), FourCC("n011")},
+            {FourCC("h07J"), FourCC("n02T")},
             {FourCC("h06I"), FourCC("o00F")},
             {FourCC("h02K"), FourCC("o007")},
             {FourCC("h05F"), FourCC("n01P")},
@@ -731,7 +732,8 @@ namespace War3Map.Template.Source
             {FourCC("h03T"), FourCC("h043")},
             {FourCC("h03K"), FourCC("h03J")},
             {FourCC("h04F"), FourCC("h03W")},
-            {FourCC("h03U"), FourCC("h06L")},
+            {FourCC("h03U"), FourCC("h07J")},
+            {FourCC("h07J"), FourCC("h06L")},
             {FourCC("h02K"), FourCC("h092")},
             {FourCC("h01I"), FourCC("h026")},
             {FourCC("h05U"), FourCC("h06Z")},
@@ -824,6 +826,7 @@ namespace War3Map.Template.Source
         static public readonly int twoHydra = FourCC("n01Q");
         static public readonly int threeHydra = FourCC("n01R");
         static public readonly int tank = FourCC("h06T");
+        static public readonly int icicleWarrior = FourCC("n02T");
     }
 
     static class LightningCode

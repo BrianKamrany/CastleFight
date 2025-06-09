@@ -407,7 +407,7 @@ namespace War3Map.Template.Source
             {
                 SetUnitInvulnerable(uTrained, true);
                 UnitAddAbility(uTrained, ID.AbilityRallypoint);
-                UnitApplyTimedLife(uTrained, ID2.BuffTimedLife, 40f);
+                UnitApplyTimedLife(uTrained, ID2.BuffTimedLife, 100f);
                 UnitInfo.ReorderUnit(uTrained);
                 IssueImmediateOrderById(u, id);
                 return;
