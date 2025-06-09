@@ -274,32 +274,40 @@ namespace War3Map.Template.Source
                 }
                 else if (s.StartsWith("x")) //xbri
                 {
-                    string blzId = "o00E";
+                    string blzId = "o00G";
                     for (int i = 0; i < 1; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
                         int unitBlzId = FourCC(blzId);
                         unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3800, 1000, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
-                        
+
                     }
-                    string blzId3 = "h016";
-                    for (int i = 0; i < 30; i++)
+                    string blzId3 = "n016";
+                    for (int i = 0; i < 10; i++)
                     {
                         General.Debug("Spawning " + blzId3, 5f);
                         int unitBlzId = FourCC(blzId3);
                         unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2800, 1000, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }/**/
-                    /*string blzId4 = "h09T";
-                    for (int i = 0; i < 10; i++)
+                    string blzId4 = "h016";
+                    for (int i = 0; i < 0; i++)
                     {
                         General.Debug("Spawning " + blzId4, 5f);
                         int unitBlzId = FourCC(blzId4);
+                        unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2800, 1000, 0f);
+                        UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
+                    }/**/
+                    string blzId5 = "h09T";
+                    for (int i = 0; i < 10; i++)
+                    {
+                        General.Debug("Spawning " + blzId5, 5f);
+                        int unitBlzId = FourCC(blzId5);
                         unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2400, 1000, 0f);
                         //unit unit = CreateUnit(PlayerInfo.Players[0].BlzPlayer, unitBlzId, -3250, 450, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
-                   }*/
+                    }/**/
                     //SetPlayerColorBJ(PlayerInfo.Players[0].BlzPlayer, PLAYER_COLOR_LIGHT_GRAY, true);
                 }
                 else if (s.StartsWith("y"))

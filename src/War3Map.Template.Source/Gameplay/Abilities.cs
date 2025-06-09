@@ -1755,6 +1755,18 @@ namespace War3Map.Template.Source
                     }
                 });
             }
+            else if (id == ID4.orcishSiegeDecimator)
+            {
+                player p = GetOwningPlayer(u);
+
+                unit uTarget = Buff.FindTargetUnit(0, relativeTo: p, allowDoubleBuff: true, allied: false, structuresOnly: true);
+                if (uTarget != null)
+                {
+                    float xTarget = GetUnitX(uTarget);
+                    float yTarget = GetUnitY(uTarget);
+                    Buff.CastOnLocation(xTarget, yTarget, ID4.osdShockwave, asPlayer: p, missileOriginUnit: u);
+                }
+            }
             else if (id == ID3.MasterOfElements)
             {
                 player p = GetOwningPlayer(u);

@@ -624,6 +624,7 @@ namespace War3Map.Template.Source
         static public readonly Dictionary<int, int> AbilityToOrderId = new Dictionary<int, int>()
         {
             { ID4.celestialStrike, OrderId("firebolt") },
+            { ID4.osdShockwave, OrderId("shockwave") },
             { ID4.AbilitySilverGladeFirstStage, OrderId("bloodlust") },
             { ID.AbilityGjallarhornBloodlust, OrderId("bloodlust") },
             { ID.AbilityPrayerDummy1, OrderId("purge") },
@@ -797,6 +798,7 @@ namespace War3Map.Template.Source
         static public readonly int huntress = FourCC("e001");
         static public readonly int ranger = FourCC("e003");
         static public readonly int orcishSiegeDecimator = FourCC("o00G");
+        static public readonly int osdShockwave = FourCC("A0IZ");
         static public readonly int powerPlantTeleport = FourCC("h09V");
         static public readonly int itemBlastStaff = FourCC("I001");
         static public readonly int bastionOfHell = FourCC("h079");
