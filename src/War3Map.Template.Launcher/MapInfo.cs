@@ -16,8 +16,8 @@ namespace War3Map.Template.Launcher
     {
         public const string MapName = "Castle_Fight_X";
         public const string MapNameSpaces = "Castle Fight X";
-        public const string MapVersion = "v17.1";
-        public const string ReleaseMonth = "June"; // January February March April May June
+        public const string MapVersion = "v18.1";
+        public const string ReleaseMonth = "July"; // January February March April May June July
         public const string ReleaseYear = "2025";
 
         public static MapInfo GetMapInfo()
@@ -53,7 +53,10 @@ namespace War3Map.Template.Launcher
             string downloadDescription = "Download: https://www.kamrany.xyz/cf.html";
             string discordDescription = "Discord: Castle Fight Union\r\nhttps://discord.gg/3FHHHEE\r\n\r\nFor tournaments and balance discussions, join us in the discord!";
             //string discordDescription = "Discord: Castle Fight Union\r\nhttps://discord.gg/3FHHHEE\r\n\r\nFor tournaments and balance discussions, join us in the discord.\r\n\r\nTournament: 3v3 Ultimate Builders (May 27)";
-            string description = "Released: " + ReleaseMonth + " " + ReleaseYear + "\r\n" + downloadDescription + "\r\n\r\n" + discordDescription;
+            string description = "Released: " + ReleaseMonth + " " + ReleaseYear + "\r\n" + "https://www.kamrany.xyz/cf.html" + "\r\n\r\n" + "https://discord.gg/3FHHHEE";
+
+            string loadingScreenDescription = "Released: " + ReleaseMonth + " " + ReleaseYear + "\r\n" + downloadDescription + "\r\n\r\n" + discordDescription;
+
             info.MapDescription = description;
             info.RecommendedPlayers = "3v3";
 
@@ -93,7 +96,7 @@ namespace War3Map.Template.Launcher
             int worldMapLoadingScreen = 99;
             info.LoadingScreenBackgroundNumber = worldMapLoadingScreen;
 
-            info.LoadingScreenText = "\r\n\r\n\r\n\r\n\r\n" + "\r\n\r\n\r\n\r\n\r\n" + description;
+            info.LoadingScreenText = "\r\n\r\n\r\n\r\n\r\n" + "\r\n\r\n\r\n\r\n\r\n" + loadingScreenDescription;
 
             info.GameDataSet = GameDataSet.Unset;
 

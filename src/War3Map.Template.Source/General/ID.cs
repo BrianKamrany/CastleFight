@@ -565,7 +565,8 @@ namespace War3Map.Template.Source
         };
         static public readonly Dictionary<int, int> AbilityBuyToMerc = new Dictionary<int, int>()
         {
-            { FourCC("A0IJ"), FourCC("n02O") } //Lord Buriza
+            { FourCC("A0IJ"), FourCC("n02O") }, //Lord Buriza
+            { FourCC("A0J0"), FourCC("o00G") } //Decimator
         };
         static public readonly Dictionary<int, int> ItemToCost = new Dictionary<int, int>()
         {
@@ -583,7 +584,8 @@ namespace War3Map.Template.Source
         };
         static public readonly Dictionary<int, int> MercToCost = new Dictionary<int, int>()
         {
-            { FourCC("n02O"), 225 } // Lord Buriza
+            { FourCC("n02O"), 225 }, // Lord Buriza
+            { FourCC("o00G"), 325 } // Decimator
         };
 
         static public readonly List<int> BloodFiendVariantsUnique = new List<int>() { FourCC("n00M"), FourCC("n00R"), FourCC("n00N"), FourCC("n00Q"), FourCC("n00O"), FourCC("n00P") };
@@ -828,6 +830,7 @@ namespace War3Map.Template.Source
         static public readonly int twoHydra = FourCC("n01Q");
         static public readonly int threeHydra = FourCC("n01R");
         static public readonly int tank = FourCC("h06T");
+        static public readonly int hrimthrusa = FourCC("n011");
         static public readonly int icicleWarrior = FourCC("n02T");
     }
 

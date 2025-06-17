@@ -421,7 +421,14 @@ namespace War3Map.Template.Source
 
                 SetUnitX(u.BlzUnit, u.IsTeamWest ? x : x + 250);
                 SetUnitY(u.BlzUnit, u.IsTeamWest ? y + 300 : y + 300);
-                //SetUnitFacing(u.BlzUnit, u.IsTeamWest ? 0f : 180.0f);
+            }
+            else if (id == ID4.orcishSiegeDecimator)
+            {
+                float x = GetUnitX(u.BlzUnit);
+                float y = GetUnitY(u.BlzUnit);
+
+                SetUnitX(u.BlzUnit, u.IsTeamWest ? x : x + 250);
+                SetUnitY(u.BlzUnit, u.IsTeamWest ? y + 300 : y + 300);
             }
         }
 
@@ -443,7 +450,7 @@ namespace War3Map.Template.Source
                 float mana = GetUnitStateSwap(UNIT_STATE_MANA, uVictim);
                 SetUnitManaBJ(uVictim, mana + eventdamage);
             }
-            else if (idAttacker == ID4.creatureOfTheUniverse && MathRound(eventdamage) == 1)
+            else /*if (idAttacker == ID4.creatureOfTheUniverse && MathRound(eventdamage) == 1)
             {
                 player p = GetOwningPlayer(uAttacker);
                 PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
@@ -451,7 +458,7 @@ namespace War3Map.Template.Source
                 attacktype attackType = ID4.attackTypes[GetRandomInt(0, ID4.attackTypes.Length - 1)];
                 UnitDamageTarget(uAttacker, uVictim, 200f, false, false, attackType, DAMAGE_TYPE_UNKNOWN, WEAPON_TYPE_WHOKNOWS);
             }
-            else if (idAttacker == ID4.LightArcher && MathRound(eventdamage) == 1)
+            else*/ if (idAttacker == ID4.LightArcher && MathRound(eventdamage) == 1)
             {
                 if (lastAttackerDamagerAscended != null && lastAttackerDamagerAscended == uAttacker)
                     return;
@@ -932,7 +939,7 @@ namespace War3Map.Template.Source
                 float hp = GetUnitStateSwap(UNIT_STATE_LIFE, uTarget);
                 bool injured = (maxHp == 0) ? true : (hp / maxHp) < 0.8;
                 bool legendary = GetUnitAbilityLevel(uTarget, ID.LegendaryAbility) > 0;
-                bool mercenary = uTargetType == ID.lordBurizaHarpoonist;
+                bool mercenary = uTargetType == ID.lordBurizaHarpoonist || uTargetType == ID4.orcishSiegeDecimator;
                 bool ignoreUnit = assassin || heavyArmor || injured || legendary || mercenary || uTargetType == ID2.Magnataur;
 
                 /*General.InvokeDelayed(() =>
@@ -1764,7 +1771,7 @@ namespace War3Map.Template.Source
                 {
                     float xTarget = GetUnitX(uTarget);
                     float yTarget = GetUnitY(uTarget);
-                    Buff.CastOnLocation(xTarget, yTarget, ID4.osdShockwave, asPlayer: p, missileOriginUnit: u);
+                    Buff.CastOnLocation(xTarget, yTarget, ID4.osdShockwave, asPlayer: p, missileOriginUnit: u, uniqueDummy: true);
                 }
             }
             else if (id == ID3.MasterOfElements)

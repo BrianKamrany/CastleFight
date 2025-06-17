@@ -388,6 +388,15 @@ namespace War3Map.Template.Source
                 PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
                 pInfo.income += (float)goldCost / IncIncreaseGoldCostThreshold;
             }
+            else if (unitId == ID4.orcishSiegeDecimator)
+            {
+                UnitInfo.registerNewAdhocUnit(unit);
+
+                player p = GetOwningPlayer(unit);
+                int goldCost = GetUnitGoldCost(unitId);
+                PlayerInfo pInfo = PlayerInfo.FromBlzPlayer(p);
+                pInfo.income += (float)goldCost / IncIncreaseGoldCostThreshold;
+            }
         }
 
         public void OnTrainedUnit()

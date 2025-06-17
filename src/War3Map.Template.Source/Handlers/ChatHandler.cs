@@ -274,7 +274,7 @@ namespace War3Map.Template.Source
                 }
                 else if (s.StartsWith("x")) //xbri
                 {
-                    string blzId = "o00G";
+                    string blzId = "n005";
                     for (int i = 0; i < 1; i++)
                     {
                         General.Debug("Spawning " + blzId, 5f);
@@ -283,16 +283,16 @@ namespace War3Map.Template.Source
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
 
                     }
-                    string blzId3 = "n016";
-                    for (int i = 0; i < 10; i++)
+                    string blzId3 = "h02X";
+                    for (int i = 0; i < 1; i++)
                     {
                         General.Debug("Spawning " + blzId3, 5f);
                         int unitBlzId = FourCC(blzId3);
                         unit unit = CreateUnit(PlayerInfo.Players[3].BlzPlayer, unitBlzId, -2800, 1000, 0f);
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }/**/
-                    string blzId4 = "h016";
-                    for (int i = 0; i < 0; i++)
+                    string blzId4 = "h02Y";
+                    for (int i = 0; i < 1; i++)
                     {
                         General.Debug("Spawning " + blzId4, 5f);
                         int unitBlzId = FourCC(blzId4);
@@ -300,7 +300,7 @@ namespace War3Map.Template.Source
                         UnitInfo info = UnitInfo.registerNewAdhocUnit(unit);
                     }/**/
                     string blzId5 = "h09T";
-                    for (int i = 0; i < 10; i++)
+                    for (int i = 0; i < 0; i++)
                     {
                         General.Debug("Spawning " + blzId5, 5f);
                         int unitBlzId = FourCC(blzId5);
@@ -312,7 +312,7 @@ namespace War3Map.Template.Source
                 }
                 else if (s.StartsWith("y"))
                 {
-                    for (int i = 0; i < 2; i++)
+                    for (int i = 0; i < 1; i++)
                     {
                         string blzId = "n01U";
                         General.Debug("Spawning " + blzId, 5f);
