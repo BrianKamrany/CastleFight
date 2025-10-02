@@ -652,7 +652,11 @@ namespace War3Map.Template.Source
             {
                 if (PlayerInfo.Players[i].Involved && PlayerInfo.Players[i].TeamWest)
                 {
-                    CastleWest = CreateUnit(PlayerInfo.Players[i].BlzPlayer, ID.Castle, PlayerConstants.CastleWest.X, PlayerConstants.CastleWest.Y, 270f);
+                    if (!Modes.noItems)
+                        CastleWest = CreateUnit(PlayerInfo.Players[i].BlzPlayer, ID.Castle, PlayerConstants.CastleWest.X, PlayerConstants.CastleWest.Y, 270f);
+                    else
+                        CastleWest = CreateUnit(PlayerInfo.Players[i].BlzPlayer, ID.CastleNI, PlayerConstants.CastleWest.X, PlayerConstants.CastleWest.Y, 270f);
+                    
                     if (!Modes.noMercenaries)
                         MercenaryCampWest = CreateUnit(Player(GetPlayerNeutralPassive()), ID.MercenaryCamp, PlayerConstants.MercenaryCampWest.X, PlayerConstants.MercenaryCampWest.Y, 270f);
                     break;
@@ -662,7 +666,11 @@ namespace War3Map.Template.Source
             {
                 if (PlayerInfo.Players[i].Involved && !PlayerInfo.Players[i].TeamWest)
                 {
-                    CastleEast = CreateUnit(PlayerInfo.Players[i].BlzPlayer, ID.Castle, PlayerConstants.CastleEast.X, PlayerConstants.CastleEast.Y, 270f);
+                    if (!Modes.noItems)
+                        CastleEast = CreateUnit(PlayerInfo.Players[i].BlzPlayer, ID.Castle, PlayerConstants.CastleEast.X, PlayerConstants.CastleEast.Y, 270f);
+                    else
+                        CastleEast = CreateUnit(PlayerInfo.Players[i].BlzPlayer, ID.CastleNI, PlayerConstants.CastleEast.X, PlayerConstants.CastleEast.Y, 270f);
+
                     if (!Modes.noMercenaries)
                         MercenaryCampEast = CreateUnit(Player(GetPlayerNeutralPassive()), ID.MercenaryCamp, PlayerConstants.MercenaryCampEast.X, PlayerConstants.MercenaryCampEast.Y, 270f);
                     break;
@@ -698,7 +706,8 @@ namespace War3Map.Template.Source
                     SetCameraPositionForPlayer(PlayerInfo.Players[i].BlzPlayer, x, y);
                     if (!PlayerInfo.Players[i].Active || PlayerInfo.Players[i].AFK)
                     {
-                        UnitAddAbility(PlayerInfo.Players[i].BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
+                        if (!Modes.noItems)
+                            UnitAddAbility(PlayerInfo.Players[i].BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
                         UnitAddAbility(PlayerInfo.Players[i].BlzBuilder, ID2.AbilitySharedBuilderBuyMercenary);
                     }
                     if (!General.DebugMode)
@@ -878,7 +887,8 @@ namespace War3Map.Template.Source
                         General.MsgAll(PlayerInfo.Players[i].PlayerColor + PlayerInfo.Players[i].Name + "|r is AFK. Allies took control over his builder.", 3f);
                         if (PlayerInfo.Players[i].BlzBuilder != null)
                         {
-                            UnitAddAbility(PlayerInfo.Players[i].BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
+                            if (!Modes.noItems)
+                                UnitAddAbility(PlayerInfo.Players[i].BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
                             UnitAddAbility(PlayerInfo.Players[i].BlzBuilder, ID2.AbilitySharedBuilderBuyMercenary);
                         }
                         PlayerInfo.Players[i].UpdateAllyControl(true);

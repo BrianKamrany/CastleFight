@@ -31,7 +31,8 @@ namespace War3Map.Template.Source
                     General.MsgAll(pInfo.PlayerColor + pInfo.Name + "|r is no longer AFK.", 3f);
                     if (pInfo.BlzBuilder != null)
                     {
-                        UnitRemoveAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
+                        if (!Modes.noItems)
+                            UnitRemoveAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
                         UnitRemoveAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuyMercenary);
                     }
                     pInfo.UpdateAllyControl(false);

@@ -229,7 +229,7 @@ namespace War3Map.Template.Source
             Abilities.OnUnitEntersMap(info);
             info.PreviousX = GetUnitX(BlzUnit);
             LastUnitRegisterDebugVar = 5;
-            if (info.IsStructure && id != ID.Castle && id != ID.MercenaryCamp && id != ID2.SacrificialStatue)
+            if (info.IsStructure && id != ID.Castle && id != ID.CastleNI && id != ID.MercenaryCamp && id != ID2.SacrificialStatue)
             {
                 AddUnitToTargetingLists(info);
                 //Otherwise Sync will take care of it.

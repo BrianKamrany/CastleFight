@@ -92,7 +92,8 @@ namespace War3Map.Template.Source
                     General.MsgAll(pInfo.PlayerColor + pInfo.Name + "|r is AFK. Allies took control over his builder.", 3f);
                     if (pInfo.BlzBuilder != null)
                     {
-                        UnitAddAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
+                        if (!Modes.noItems)
+                            UnitAddAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
                         UnitAddAbility(pInfo.BlzBuilder, ID2.AbilitySharedBuilderBuyMercenary);
                     }
                     pInfo.UpdateAllyControl(true);

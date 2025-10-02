@@ -10,6 +10,7 @@ namespace War3Map.Template.Source
         static public readonly int SelectorRaceBan = FourCC("h09W");
         static public readonly int SelectorRace = FourCC("h033");
         static public readonly int Castle = FourCC("hcas");
+        static public readonly int CastleNI = FourCC("h05Z");
         static public readonly int MercenaryCamp = FourCC("n02P");
         static public List<unit> addBackDivineStrikes_temp;
 

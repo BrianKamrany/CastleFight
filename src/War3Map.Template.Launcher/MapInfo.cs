@@ -16,8 +16,8 @@ namespace War3Map.Template.Launcher
     {
         public const string MapName = "Castle_Fight_X";
         public const string MapNameSpaces = "Castle Fight X";
-        public const string MapVersion = "v18.2";
-        public const string ReleaseMonth = "July"; // January February March April May June July
+        public const string MapVersion = "v18.3";
+        public const string ReleaseMonth = "October"; // January February March April May June July August September October November December
         public const string ReleaseYear = "2025";
 
         public static MapInfo GetMapInfo()

@@ -28,7 +28,8 @@ namespace War3Map.Template.Source
                     p.UpdateAllyControl(true);
                     if (p.BlzBuilder != null)
                     {
-                        UnitAddAbility(p.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
+                        if (!Modes.noItems)
+                            UnitAddAbility(p.BlzBuilder, ID2.AbilitySharedBuilderBuySpellbook);
                         UnitAddAbility(p.BlzBuilder, ID2.AbilitySharedBuilderBuyMercenary);
                     }
                     break;
