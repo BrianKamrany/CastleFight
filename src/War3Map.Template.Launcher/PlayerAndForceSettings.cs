@@ -22,8 +22,10 @@ namespace War3Map.Template.Launcher
                 playerData.Race = PlayerRace.Human;
                 playerData.StartPosition = PlayerConstants.SpawnWest;
                 playerData.Flags = PlayerFlags.FixedStartPosition;
-                playerData.AllyLowPriorityFlags = new Bitmask32();
-                playerData.AllyHighPriorityFlags = new Bitmask32();
+                playerData.AllyLowPriorityFlags = new Bitmask32(0);
+                playerData.AllyHighPriorityFlags = new Bitmask32(0);
+                playerData.EnemyLowPriorityFlags = new Bitmask32(0);
+                playerData.EnemyHighPriorityFlags = new Bitmask32(0);
 
                 team0Players[i] = playerData;
             }
@@ -38,8 +40,10 @@ namespace War3Map.Template.Launcher
                 playerData.Race = PlayerRace.Human;
                 playerData.StartPosition = PlayerConstants.SpawnEast;
                 playerData.Flags = PlayerFlags.FixedStartPosition;
-                playerData.AllyLowPriorityFlags = new Bitmask32();
-                playerData.AllyHighPriorityFlags = new Bitmask32();
+                playerData.AllyLowPriorityFlags = new Bitmask32(0);
+                playerData.AllyHighPriorityFlags = new Bitmask32(0);
+                playerData.EnemyLowPriorityFlags = new Bitmask32(0);
+                playerData.EnemyHighPriorityFlags = new Bitmask32(0);
 
                 team1Players[i] = playerData;
             }

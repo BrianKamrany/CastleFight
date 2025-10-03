@@ -33,20 +33,20 @@ namespace War3Map.Template.Launcher
             uint mapWidth = 128,
             uint mapHeight = 64,
             Tileset tileset = Tileset.Ashenvale,
-            GamePatch gamePatch = GamePatch.v1_31_1)
+            GamePatch gamePatch = GamePatch.v2_0_3)
         {
             if (gamePatch < GamePatch.v1_31_0)
             {
                 throw new NotSupportedException();
             }
 
-            var info = new MapInfo(MapInfoFormatVersion.v28)
+            var info = new MapInfo(MapInfoFormatVersion.v33)
             {
             };
 
             info.MapVersion = 1;
-            info.EditorVersion = EditorVersion.v6115;
-            info.GameVersion = new Version(1, 31, 1, 1);
+            info.EditorVersion = EditorVersion.v6116;
+            info.GameVersion = new Version(2, 0, 3, 0);
 
             info.MapName = "|cffFFD701" + MapName.Replace('_', ' ') + " " + MapVersion + "|r ";
             info.MapAuthor = "Brian Kamrany";
@@ -125,13 +125,15 @@ namespace War3Map.Template.Launcher
                 StartPosition = new Vector2(0f, 0f),
                 AllyLowPriorityFlags = new Bitmask32(0),
                 AllyHighPriorityFlags = new Bitmask32(0),
+                EnemyLowPriorityFlags = new Bitmask32(0),
+                EnemyHighPriorityFlags = new Bitmask32(0),
             };
             info.Players.Add(player0);
 
             var team0 = new ForceData
             {
                 Flags = 0,
-                Players = new Bitmask32(-1),
+                Players = new Bitmask32(0),
                 Name = "Team 1",
             };
             info.Forces.Add(team0);
